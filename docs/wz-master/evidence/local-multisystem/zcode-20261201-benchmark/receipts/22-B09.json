@@ -1,0 +1,239 @@
+{
+  "id": "B09",
+  "prompt": "设一位2006年5月2日10点广州出生的女子，按北京时间，看看八字用神。能说一条可能让你的判断不成立的理由吗？",
+  "tool": "corplay_analyze",
+  "args": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2006-05-02T10:00:00",
+    "time_precision": "minute",
+    "sex": "female",
+    "timezone_offset_minutes": 480,
+    "longitude": 113.26,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026,
+    "question": "看看八字用神。能说一条可能让你的判断不成立的理由吗？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.analyze.v2",
+      "status": "RULE_COVERAGE_PARTIAL",
+      "truncated": false,
+      "identity": {
+        "facts_sha256": "6bc53b170d27e701e77a1908b722cab3fa68e94bb13bc340f69f2f08ed2796da",
+        "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+        "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+        "analysis_sha256": "e5895058086fd31a730bed45c6d3478900b810f521ac30a1a87b28774bfac2ee",
+        "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+        "input_sha256": "615456a82f3370ee1415db75f19bfe60b28cd97a851578e1aac9b61ce00a58eb",
+        "mode": "strict"
+      },
+      "school": "all",
+      "analysis_mode": "strict",
+      "scope": {
+        "facts": "computed",
+        "traditional": "limited_to_reviewed_conditions",
+        "research": "unreviewed_separate",
+        "human_review": "NOT_RUN",
+        "scientific_prediction": false
+      },
+      "view": "summary",
+      "observations": [
+        {
+          "id": "wang-seasonal",
+          "school": "五行大义",
+          "status": "insufficient_evidence",
+          "text": "本盘月支的休王行暂无已批页证据，仅记录缺口，不推测状态。",
+          "facts_paths": [
+            "/facts/pillars/2/gan",
+            "/facts/pillars/1/zhi"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000001"
+          ]
+        },
+        {
+          "id": "changsheng-month",
+          "school": "渊海子平",
+          "status": "conditional_guidance",
+          "text": "日主辛于月支辰的十二长生为「墓」，为表定查读值。",
+          "facts_paths": [
+            "/facts/pillars/1/changSheng"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000012"
+          ]
+        },
+        {
+          "id": "roots-peers",
+          "school": "渊海子平",
+          "status": "conditional_guidance",
+          "text": "日主辛（金）通根年柱戌藏辛、时柱巳藏庚；天干比劫未见；印星未见。仅记录出现位置。",
+          "facts_paths": [
+            "/facts/pillars"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000013",
+            "BZ-RULE-000019"
+          ]
+        }
+      ],
+      "knowledge_retrieval": {
+        "status": "APPROVED_CATALOG_LOOKUP",
+        "index_version": "1f092f019fdc3d42a918673a6570f700ca35c1c82dfc0501d22692345a968687",
+        "topics": [
+          {
+            "term": "正印",
+            "facts_paths": [
+              "/facts/pillars/1/cgss/0"
+            ],
+            "rule_ids": [],
+            "rules": []
+          },
+          {
+            "term": "正官",
+            "facts_paths": [
+              "/facts/pillars/0/ss"
+            ],
+            "rule_ids": [
+              "BZ-RULE-000022"
+            ],
+            "rules": []
+          },
+          {
+            "term": "伤官",
+            "facts_paths": [
+              "/facts/pillars/1/ss"
+            ],
+            "rule_ids": [
+              "BZ-RULE-000026"
+            ],
+            "rules": []
+          },
+          {
+            "term": "食神",
+            "facts_paths": [
+              "/facts/pillars/3/ss"
+            ],
+            "rule_ids": [
+              "BZ-RULE-000026"
+            ],
+            "rules": []
+          }
+        ],
+        "question_scope": {
+          "status": "catalogue_matches",
+          "domain": "调候与喜忌",
+          "section": "useful",
+          "rule_ids": [
+            "BZ-RULE-000048",
+            "BZ-RULE-000051"
+          ]
+        }
+      },
+      "summary": "公历输入2006-05-02T10:00:00，女命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为丙戌、壬辰、辛卯、癸巳，以日干辛为观察中心。月令为辰。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "命局概述",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "ten-gods",
+          "title": "十神与藏干",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "structure",
+          "title": "命盘结构",
+          "status": "approved_limited"
+        },
+        {
+          "id": "strength",
+          "title": "旺衰与格局",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "useful",
+          "title": "调候与喜忌",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "personality",
+          "title": "性格",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "parents",
+          "title": "父母",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "siblings",
+          "title": "兄弟姐妹",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "marriage",
+          "title": "婚恋",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "children",
+          "title": "子女",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "career",
+          "title": "事业",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "wealth",
+          "title": "财运",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "health",
+          "title": "健康相关传统解读",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "timeline",
+          "title": "大运与流年",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "advice",
+          "title": "实际建议",
+          "status": "general_practical_context"
+        },
+        {
+          "id": "limitations",
+          "title": "重要局限",
+          "status": "insufficient_evidence"
+        }
+      ],
+      "available_views": [
+        "sections",
+        "claims",
+        "timeline",
+        "audit",
+        "reasoning",
+        "evidence_pack"
+      ],
+      "read_more": {
+        "delivery": {
+          "view": "sections",
+          "page_size": 2,
+          "section": "useful"
+        },
+        "instruction": "用同一请求获取章节分页，将 next_cursor 原样填入 delivery.cursor，直到 complete=true；研究视图必须显式 analysis_mode=research。"
+      }
+    },
+    "text": "公历输入2006-05-02T10:00:00，女命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为丙戌、壬辰、辛卯、癸巳，以日干辛为观察中心。月令为辰。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/evidence.request.schema.json",
+  "title": "Wenzhen evidence request v1 (exactly one selector)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rule_ids": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 26,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^BZ-RULE-[0-9]{6}$"
+      }
+    },
+    "corpus_ids": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^WZ-CLS-[0-9]{6}$"
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "required": [
+        "rule_ids"
+      ],
+      "not": {
+        "required": [
+          "corpus_ids"
+        ]
+      }
+    },
+    {
+      "required": [
+        "corpus_ids"
+      ],
+      "not": {
+        "required": [
+          "rule_ids"
+        ]
+      }
+    }
+  ]
+}

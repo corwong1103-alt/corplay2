@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "task": "WZ-MASTER-001",
+  "verified_at_utc": "2026-11-12T09:31:34Z",
+  "status": "REVIEW_REQUIRED",
+  "delivery": "INSTALLABLE_CANDIDATE_READY",
+  "final_acceptance": "BLOCKED",
+  "tested_audit_commit": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+  "package_source_commit": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+  "source_tree": "961ef25d0ac9b85e956a7080c003bcdef0cc0050",
+  "package_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+  "artifact_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43189917023/artifacts/13929379439",
+  "artifact_id": 13929379439,
+  "artifact_expires_at": "2027-02-10T09:15:52Z",
+  "artifact_zip_sha256": "614df3cb097e524f6854e0980020546e8b027d6cc3c821b50b2affc8a9ff2e61",
+  "archive_readback": {
+    "status": "PASS",
+    "files": 89,
+    "header_normalization": "PASS",
+    "source_identity": "PASS",
+    "outer_hashes": "PASS",
+    "file_hashes": "PASS",
+    "storage": "RAM only"
+  },
+  "pinned_source_rebuild": {
+    "status": "PASS",
+    "workflow_run": 43191781875,
+    "expected_client_fixture": {
+      "case_id": "synthetic-2020-male-001",
+      "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+      "package_version": "1.3.6",
+      "package_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "commit_sha": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+      "source_tree": "961ef25d0ac9b85e956a7080c003bcdef0cc0050",
+      "audit_commit_sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+      "ci_merge_sha": "b8e059d39cd39b53cdb14c291215025aae838f18"
+    },
+    "explanation": "Actual source checkout/rebuild is 275efcd7; audit commit and CI merge differ. Hash matches originally downloaded artifact."
+  },
+  "runs": [
+    {
+      "id": 43191782009,
+      "name": "CI",
+      "head_sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43191782009"
+    },
+    {
+      "id": 43191781872,
+      "name": "WZ Installable Candidate",
+      "head_sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43191781872"
+    },
+    {
+      "id": 43191782032,
+      "name": "WZ Master",
+      "head_sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43191782032"
+    },
+    {
+      "id": 43191781875,
+      "name": "WZ Strict Product Release",
+      "head_sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43191781875"
+    }
+  ],
+  "strict_counts": {
+    "PASS": 39,
+    "BLOCKED": 2,
+    "N/A": 1
+  },
+  "strict_nonpass": [
+    {
+      "id": "two-real-agent-local-install",
+      "status": "BLOCKED",
+      "reason": "V5 本地可安装工具：需两种真实 Agent 各自启动独立 stdio 进程并调用（可共享已验证安装）；当前 Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+      "validation": {
+        "pass": false,
+        "actual_clients": 0,
+        "mcp_clients": 0,
+        "cli_only_records": 0,
+        "rows": [
+          {
+            "agent": "Codex",
+            "status": "NOT_RUN",
+            "client_type": null,
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          },
+          {
+            "agent": "Claude Code",
+            "status": "NOT_RUN",
+            "client_type": null,
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          },
+          {
+            "agent": "DSH",
+            "status": "NOT_RUN",
+            "client_type": null,
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          },
+          {
+            "agent": "official-typescript-sdk-1.32.2",
+            "status": "SIMULATED_PASS",
+            "client_type": null,
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          }
+        ],
+        "reason": "Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+        "human_review_required": true
+      }
+    },
+    {
+      "id": "production-authorization",
+      "status": "N/A",
+      "reason": "V5 产品形态变更为本地可安装 Agent 工具，公网部署不再是交付前提；历史远程要求保留在报告里，不改成 PASS"
+    },
+    {
+      "id": "normalized-start-second-independent-oracle",
+      "status": "BLOCKED",
+      "reason": "52 observed public cases verify start age years/months/days and displayed jiaoyun. Full qiyunarr tail semantics and normalized start seconds remain independently unverified; matching age triples cannot establish them."
+    }
+  ],
+  "master_jobs": [
+    {
+      "id": 131092648084,
+      "name": "unknown_time",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648312,
+      "name": "contract",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648318,
+      "name": "container",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648412,
+      "name": "baseline",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648472,
+      "name": "sdk",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648487,
+      "name": "tls",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 131092648546,
+      "name": "public_reference",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "remote_refs_before_evidence_commit": [
+    {
+      "kind": "engineering",
+      "repo": "bazi-offline",
+      "branch": "codex/wz-master-001",
+      "sha": "0c8a449e49fd92bf148ca54ddef34d72892e45ac"
+    },
+    {
+      "kind": "coordination",
+      "repo": "wenzhen",
+      "branch": "codex/wz-master-001-coordination",
+      "sha": "04b62352125b44f6395daf282e26c4da1ae2fcb8"
+    },
+    {
+      "kind": "frozen_candidate",
+      "repo": "bazi-offline",
+      "branch": "codex/wz-candidate-1.3.6-275efcd7",
+      "sha": "275efcd7ad09e2339c1f65c436e79344f04d433f"
+    }
+  ],
+  "report_readback": [
+    {
+      "id": "report",
+      "match": true,
+      "sha": "54066ffb529ae4fcfc3ea93e96d8069228f972ad",
+      "chars": 16619
+    },
+    {
+      "id": "guide",
+      "match": true,
+      "sha": "1715273f6579061f2459be711250fa3f95d98267",
+      "chars": 10339
+    },
+    {
+      "id": "pin",
+      "match": true,
+      "sha": "d370a0fc9c3dfbc2b2a828e6a48af823ae8ff9be",
+      "chars": 1257
+    },
+    {
+      "id": "handoff",
+      "match": true,
+      "sha": "efb052a592c7b69e253cdaa5e263f86507308c81",
+      "chars": 2723
+    },
+    {
+      "id": "coord-status",
+      "match": true,
+      "sha": "57d7f1f90a16f363071a29d920ec740c9b007ad8",
+      "chars": 13883
+    },
+    {
+      "id": "coord-handoff",
+      "match": true,
+      "sha": "924481945dc400c21875ee93402f442f559f1413",
+      "chars": 3002
+    }
+  ],
+  "quota": {
+    "source": "get_usage_limits",
+    "primary_remaining": 58,
+    "weekly_remaining": 63,
+    "primary_used": 42,
+    "weekly_used": 37
+  },
+  "disk": {
+    "intentional_local_persistent_engineering_files": 0,
+    "local_task_files_requiring_cleanup": 0,
+    "local_runtime_installed": false,
+    "other_agents_started": false,
+    "users_files_deleted": false,
+    "df_available_kib": 19818740,
+    "df_capacity_percent": 91,
+    "note": "Read-only snapshot, not attributed to task disk delta; no clone/package/cache/report written to Mac."
+  },
+  "formal_release_published": false,
+  "pr_merged": false,
+  "final_evidence_commit_note": "This JSON and raw final audit are documentation/evidence only. Commit uses [skip ci] to avoid rerunning unchanged code; tested head is explicitly recorded. Final actual Git refs are read back and posted to Issue #6 receipt."
+}

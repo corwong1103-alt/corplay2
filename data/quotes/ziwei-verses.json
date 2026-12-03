@@ -1,0 +1,1984 @@
+{
+ "book": "紫微斗數全書（引文层·口诀/格例）",
+ "meta": {
+  "source_id": "ZW-QS-WIKISOURCE-DUAL",
+  "system": "ziwei",
+  "edition": "卷二 oldid 1963110 + 卷三 oldid 2268626",
+  "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110",
+  "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+  "document_url_3": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+  "document_sha256_3": "ed327a68253a89a6e8b2962932a16f75546826ffcdd2e9e4ac419ad0f389b03b",
+  "license": "public_domain_classical_text",
+  "note": "安星口诀与格例句；五局表另经 tools/parse-ziwei-tables.mjs 结构化入库",
+  "stored_sha256": "9517f465df1b1199f16379410dbe72527efadc6fb0ed1f081c3e0079dd59761e"
+ },
+ "sections": [
+  {
+   "key": "ZW-ANSHEN-01",
+   "title": "卷二·安身命例",
+   "paras": [
+    "假如正月生子時就在寅宮安身命，丑時逆轉丑安命，順去卯安身。",
+    "又若閏月正月生者要在二月內起安身命，凡有閏月具要依此為例。"
+   ],
+   "locator": {
+    "section": "安身命例",
+    "anchor": "L8-10"
+   }
+  },
+  {
+   "key": "ZW-ZIWEI-SEQ-01",
+   "title": "卷二·紫微系诀",
+   "paras": [
+    "紫微天機逆行旁，隔一陽武天同當，又隔二位廉貞地，空三復見紫微郎，"
+   ],
+   "locator": {
+    "section": "安南北斗諸星訣",
+    "anchor": "L33"
+   }
+  },
+  {
+   "key": "ZW-TIANFU-SEQ-01",
+   "title": "卷二·天府系诀",
+   "paras": [
+    "天府太陰與貪狼，巨門天相及天梁，七殺空三破軍位，八星順數細推詳。"
+   ],
+   "locator": {
+    "section": "安南北斗諸星訣",
+    "anchor": "L34"
+   }
+  },
+  {
+   "key": "ZW-SIHUA-01",
+   "title": "卷二·生年四化诀",
+   "paras": [
+    "甲廉破武陽為伴，乙機梁紫月交侵，丙同機昌廉貞位，丁月同機巨門尋，",
+    "戊貪月弼機為主，己武貪梁曲最平，庚日武陰同為首，辛巨陽曲昌至臨，",
+    "壬梁紫府武宿是，癸破巨陰貪狼停。"
+   ],
+   "locator": {
+    "section": "安祿權科忌四星變化訣",
+    "anchor": "L77-81"
+   }
+  },
+  {
+   "key": "ZW-LUCUN-01",
+   "title": "卷二·禄存与羊陀",
+   "paras": [
+    "甲生祿存在寅宮，乙生在卯丙戊巳，丁己祿存停午方，庚祿居申辛祿酉，壬祿在亥癸祿子。",
+    "祿前擎羊後陀羅，夾限逢凶禍患多。"
+   ],
+   "locator": {
+    "section": "安祿存訣/安擎羊陀羅二星訣",
+    "anchor": "L64-70"
+   }
+  },
+  {
+   "key": "ZW-HUOLING-01",
+   "title": "卷二·火铃与空劫",
+   "paras": [
+    "寅午戌人丑卯方，申子辰人寅戌揚，巳酉丑人卯戌位，亥卯未人酉戌房。",
+    "亥上起子順安劫，逆向便是天空鄉。"
+   ],
+   "locator": {
+    "section": "安火鈴二星訣/天空地劫訣",
+    "anchor": "L72-90"
+   }
+  },
+  {
+   "key": "ZW-SZY-01",
+   "title": "卷二·石中隐玉格",
+   "paras": [
+    "身命居子午宮為石中隱玉格，更會科權祿，終身福厚，會羊陀火鈴化忌，若不夭折，男盜女娼。"
+   ],
+   "locator": {
+    "section": "巨門章",
+    "anchor": "L843"
+   }
+  },
+  {
+   "key": "ZW-V3-ZIFU-01",
+   "title": "卷三·紫府得辅弼",
+   "paras": [
+    "紫微天府全依輔弼之功　紫府得輔弼同垣，及三方拱照嘉會，終身富貴。"
+   ],
+   "locator": {
+    "section": "論諸星同垣",
+    "anchor": "L303"
+   }
+  },
+  {
+   "key": "ZW-V3-YANGTUO-01",
+   "title": "卷三·羊陀夹忌",
+   "paras": [
+    "羊陀夾忌為敗局　假如安命在申宮，又逢忌星，羊在酉陀在未夾之，餘皆仿此為例。命歲凶孤貧刑克。"
+   ],
+   "locator": {
+    "section": "論諸星同垣",
+    "anchor": "L547"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-01",
+   "title": "卷二·五财帛·紫微",
+   "paras": [
+    "紫微丰足仓箱，加羊陀火铃空劫不旺，破军同先难后易，天相同财帛蓄积，",
+    "天府同富足终身保守，加左右为财富之官，七杀同加吉财帛横发。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1409-1410"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-02",
+   "title": "卷二·五财帛·天机",
+   "paras": [
+    "天机劳心费力生财，巨门同闹中求取，天梁同机关巧计生外财，太阴同陷宫成败，加羊陀火铃空劫一生有成有败。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1411"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-03",
+   "title": "卷二·五财帛·太阳",
+   "paras": [
+    "太阳入庙丰足，陷宫劳碌不遂，太阴同加左右吉星发财不小，禄存同操心得财玫大富，巨门同早年成败中未充盈。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1412"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-04",
+   "title": "卷二·五财帛·武曲",
+   "paras": [
+    "武曲丰足化吉有巨万家资，无吉加闹中进财，破军同东来西去先无后有，天相同财帛丰盈，遇贵生财成家，",
+    "七杀同白手生财成家，贪狼同三十年后方发财，加羊陀火铃不聚极怕空亡。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1413-1414"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-05",
+   "title": "卷二·五财帛·天同",
+   "paras": [
+    "天同白手生财晚发，巨门同财气进退，天梁同财大旺，加四杀空劫或九流人生财成家。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1415"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-06",
+   "title": "卷二·五财帛·廉贞",
+   "paras": [
+    "廉贞在申寅宫闹中生财，陷宫先难后易，贪狼生横发横破，见羊火极生横进之财，",
+    "七杀同闹中取，天相同富足仓箱，如耗劫天空常在官府中破财。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1416-1417"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-07",
+   "title": "卷二·五财帛·天府",
+   "paras": [
+    "天府富足，见羊陀火铃空劫有成败，紫微同巨积，廉贞武曲同加权禄为富奢翁。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1418"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-08",
+   "title": "卷二·五财帛·太阴",
+   "paras": [
+    "太阴入庙富足仓箱，陷宫成败不聚，太阳同先少后多，天机同白手生财成家，天同同财旺生身，禄存兼左右同主大富。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1419"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-09",
+   "title": "卷二·五财帛·贪狼",
+   "paras": [
+    "贪狼庙旺横发，陷地贫穷，紫微同守现成，家计自后更丰盈，见火星三十年前成败，三十年后横发。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1420"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-10",
+   "title": "卷二·五财帛·巨门",
+   "paras": [
+    "巨门白手生财成家，宜闹中取，气高之人横破，",
+    "太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1421-1422"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-11",
+   "title": "卷二·五财帛·天相",
+   "paras": [
+    "天相富足，紫微同财气横进，武曲同加四杀百工生财，廉贞同商贾生财，加羊陀火铃空劫耗忌，成败无积聚。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1423"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-12",
+   "title": "卷二·五财帛·天梁",
+   "paras": [
+    "天梁富足入庙上等富贵，陷宫辛勤求财度日，天同同白手生财胜祖，",
+    "天机同劳心用力发财不多，更改方见成家，加羊陀火铃空劫，先难后易仅足度日。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1424-1425"
+   }
+  },
+  {
+   "key": "ZW-PALACE-WEALTH-14",
+   "title": "卷二·五财帛·破军",
+   "paras": [
+    "破军在子午宫，多有金银宝贝蓄积，辰戌旺宫亦财盛，陷宫破不祖聚，",
+    "武曲同守巳亥宫，东来西去，紫微同先去后生，廉贞同劳碌生财，先难后遂，加空劫极贫。"
+   ],
+   "locator": {
+    "section": "五财帛",
+    "anchor": "L1426-1427"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-01",
+   "title": "卷二·九官禄·紫微",
+   "paras": [
+    "紫微庙旺遇左右昌曲魁钺，轩胜位至封候伯，加羊陀火铃平常，天府同权贵名利两全，天相加内外权贵清正，破军同闹中安身。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1521"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-02",
+   "title": "卷二·九官禄·天机",
+   "paras": [
+    "天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1522"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-03",
+   "title": "卷二·九官禄·太阳",
+   "paras": [
+    "太阳入庙文武为良，不见羊陀火铃吉，太阴同贵显，左右昌曲魁钺同更君科禄权，定居一品之贵。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1523"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-04",
+   "title": "卷二·九官禄·武曲",
+   "paras": [
+    "武曲入庙与昌曲左右同宫，武职峥嵘，常人发福，会科权禄为财富之官，贪狼同为贪污之官，破军同军旅内出身，",
+    "与安身七杀同横立功名，陷宫及陀铃劫忌功名无分。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1524-1525"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-05",
+   "title": "卷二·九官禄·天同",
+   "paras": [
+    "天同入庙文武皆宜，无羊陀火铃吉，巨门同先小后大，太阳昌曲科权禄吉美天姿，同权贵太阴同，陷宫胥更论。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1526"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-06",
+   "title": "卷二·九官禄·廉贞",
+   "paras": [
+    "廉贞入庙武职权贵不耐久，贪狼同闹中权贵，紫微会三方文职谕，七杀同军旅出身，天相天府同衣锦富贵。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1527"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-07",
+   "title": "卷二·九官禄·天府",
+   "paras": [
+    "天府入庙文武皆吉，无羊陀火铃空耗全美，紫微同文武声名，廉贞武曲同权贵，见空劫平常。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1528"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-08",
+   "title": "卷二·九官禄·太阴",
+   "paras": [
+    "太阴入庙多贵，陷地气高横破难显达，会太阳昌曲左右三品之贵，天同同文武皆宜，天机同闹中进身吏员立脚。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1529"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-09",
+   "title": "卷二·九官禄·贪狼",
+   "paras": [
+    "贪狼入庙遇火铃武职掌大权，紫微同文武之职权贵非小，陷宫贪污之官，加羊陀空劫平常。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1530"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-10",
+   "title": "卷二·九官禄·巨门",
+   "paras": [
+    "巨门入庙武职权贵，文人不耐久，太阳同有进退，入庙久长，天机同在卯宫吉美，在酉宫虽美无始终，",
+    "陷宫遭悔吝，加羊陀火铃空劫更不美，退宫卸职。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1531-1532"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-11",
+   "title": "卷二·九官禄·天相",
+   "paras": [
+    "天相入庙文武皆宜食禄千钟，陷地成败，紫微同权贵，昌曲左右同权显荣贵，",
+    "武曲同边夷之职，廉贞同峥嵘权贵，加羊陀火铃空劫有贬谪。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1533-1534"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-12",
+   "title": "卷二·九官禄·天梁",
+   "paras": [
+    "天梁庙午会左右魁钺，文武之材天同同权贵不小，天机同峥嵘贵显，加羊陀火铃空劫平。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1535"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-13",
+   "title": "卷二·九官禄·七杀",
+   "paras": [
+    "七杀庙旺武职峥嵘权贵非小，不宜文人，武曲同权贵，廉贞同功名显达。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1536"
+   }
+  },
+  {
+   "key": "ZW-PALACE-CAREER-14",
+   "title": "卷二·九官禄·破军",
+   "paras": [
+    "破军庙旺武职轩胜，武曲同加权禄，文昌文曲显达，加羊陀火铃平常，紫微同宫名振扬，廉贞同文人不耐久，胥吏最美。"
+   ],
+   "locator": {
+    "section": "九官禄",
+    "anchor": "L1537"
+   }
+  },
+  {
+   "key": "ZW-PALACE-SOUL-01",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微土，南北斗化帝座，为官禄主。紫微面紫色或白青，腰背肥满，为人忠厚老成，谦恭耿直，其威制七杀降火铃。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L570"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-02",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L583"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-03",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微天中第一星，命身相遇福财兴，若逢相佐宫中会，富贵双全播令名。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L585"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-04",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微守命最为良，二杀逢之寿不长，羊陀火铃来相会，只好空门礼梵王。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L586"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-05",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微辰戌遇破军，富而不贵有虚名，若逢贪狼在卯酉，为臣失义不相应。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L587"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-06",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L590"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-07",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微女命守身宫，天府尊星同到宫，更得吉星同主照，金冠封赠福滔滔。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L592"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-08",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微女命守夫宫，三方吉拱便为荣，若逢杀破来冲破，衣禄盈余淫巧容。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L593"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-09",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L595"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-10",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微垣内吉星临，二限相逢福禄兴，常人得遇多财富，官员逢之职位升。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L597"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-11",
+   "title": "卷二·一 命宫·紫微",
+   "paras": [
+    "紫微入限本为祥，只恐三方杀破狼，常庶逢之多不利，官员降谪有惊伤。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L598"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-12",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁太阴巨门见羊陀火铃忌冲合财帛，淫贱偏房娼婢，否则伤夫克子。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L604"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-13",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲金，北斗化财，为财帛主。武曲性刚果决，心直无毒，形小声高而量大，有毛发之异。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L660"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-14",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L674"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-15",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲守命化为权，吉曜来临福寿全，志气峥嵘多出众，超凡入圣向人前。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L676"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-16",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲之星守命宫，吉星守照始荣昌，若加耗杀来冲破，任是财多毕竟空。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L677"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-17",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L679"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-18",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L684"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-19",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲临限化权星，最利求谋事有成，更遇吉星同会合，文人名显庶人兴。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L687"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-20",
+   "title": "卷二·一 命宫·武曲",
+   "paras": [
+    "武曲之星主官非，公吏逢之刑杖来，常庶遇之还负债，官员值此有惊怀。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L688"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-21",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同水，南斗化福，为福德主。天同入庙肥满清明，仁慈耿直。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L690"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-22",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L702"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-23",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同坐命性温良，福禄悠悠寿更长，若是福人居庙旺，定教食禄誉传扬。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L704"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-24",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同若与吉星逢，性格聪明百事通，男子定然食天禄，女人乐守绣房中。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L705"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-25",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同守命落闲宫，火铃杀凑更为凶，天机梁月来相会，只好空门度岁终。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L706"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-26",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L708"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-27",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同守命妇人身，性格聪明伶俐人，昌曲更来相会处，悠悠财禄自天伸。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L710"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-28",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同若与太阴同，女命逢之淫巧容，衣禄虽丰终不美，偏房侍妾与人通。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L711"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-29",
+   "title": "卷二·一 命宫·天同",
+   "paras": [
+    "天同入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L713"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-30",
+   "title": "卷二·一 命宫·天府",
+   "paras": [
+    "天府土，南斗化令星，为财帛主。为人面方圆，容红齿白，心性温和，聪明俊秀，博学机变，能解一切灾厄。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L752"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-31",
+   "title": "卷二·一 命宫·天府",
+   "paras": [
+    "天府入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L765"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-32",
+   "title": "卷二·一 命宫·天府",
+   "paras": [
+    "天府之星守命宫，加之权禄喜相逢，魁昌左右来相会，附凤攀龙上九重。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L767"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-33",
+   "title": "卷二·一 命宫·天府",
+   "paras": [
+    "天府入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L770"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-34",
+   "title": "卷二·一 命宫·天府",
+   "paras": [
+    "天府入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L775"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-35",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相水，南斗化印，为官禄主。为人相貌敦厚持重，清白好酒食，衣禄丰足。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L871"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-36",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L884"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-37",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相星辰贵等伦，照守身命喜无垠，为官必主居元宰，三合相逢福不轻。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L886"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-38",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相吉星为命主，必定斯人多克己，财官禄主旺家资，权压当时谁不美。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L887"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-39",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相之星武破同，羊陀火铃更为凶，或作技术经商辈，若在空门享福隆。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L888"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-40",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L890"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-41",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L895"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-42",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相之星敢主财，照临二限悉无灾，动作谋为皆遂意，悠游享福自然来。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L897"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-43",
+   "title": "卷二·一 命宫·天相",
+   "paras": [
+    "天相之星有几般，三方不喜恶星缠，羊陀空劫重相会，口舌官灾祸亦连。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L898"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-44",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁属土，南斗化荫，主寿星。厚重清秀，聪明耿直，心无私曲好济施，有寿。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L901"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-45",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L913"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-46",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁之曜数中强，形神稳重性温良，左右昌曲来会合，管教富贵列朝纲。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L915"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-47",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁星宿寿星逢，机日文昌左右同，子午寅申为入庙，官资清显至三公。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L916"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-48",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁遇火落闲宫，陀杀重逢更是凶，孤刑带疾破家财，空门技艺可营工。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L917"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-49",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L920"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-50",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁化荫吉星和，二限逢之福必多，若加吉曜逢庙地，贵极一品辅山河。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L922"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-51",
+   "title": "卷二·一 命宫·天梁",
+   "paras": [
+    "天梁守限寿延长，作事求谋更吉昌，若遇火铃羊陀合，须防一厄与家亡。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L924"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-52",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌金，南北斗，乃文魁星，眉目清秀分明，机巧多学多能，会阳梁禄存财官昭卓，富贵声扬，"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L987"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-53",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L996"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-54",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌坐命旺宫临，志大财高抵万金，文艺精华心壮大，须教平步上青云。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L998"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-55",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌守命亦非常，限不夭伤福寿长，只怕限冲逢火忌，须教夭折带刑伤。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L999"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-56",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1001"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-57",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌女命遇廉贞，陷地擎羊火忌星，若不为娼终寿夭，偏房犹得主人轻。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1004"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-58",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1006"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-59",
+   "title": "卷二·一 命宫·文昌",
+   "paras": [
+    "文昌之星最为清，斗数之中第二星，若遇太岁与二限，士人值此占科名。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1008"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-60",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲水，北斗，司科甲星。与文昌逢吉主科第，"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1011"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-61",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1023"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-62",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲守命最为良，相貌堂堂志气昂，士庶逢之应福厚，丈夫得此受金章。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1025"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-63",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲守垣逢火忌，不喜三方恶杀聚，此人虽巧口能言，惟在空门可遇贵。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1026"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-64",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1028"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-65",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1032"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-66",
+   "title": "卷二·一 命宫·文曲",
+   "paras": [
+    "文曲限遇廉陀羊，陷地非灾惹祸殃，更兼命里星辰弱，须知此岁入泉乡。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1035"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-67",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼水，南北斗善星，佐帝令。入庙厚重清秀耿直，心怀宽恕好施济，有机谋。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1057"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-68",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1062"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-69",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼天机上宰星，命逢重厚最聪明，若无火忌羊陀会，加吉财官冠世英。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1064"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-70",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼尊星入命宫，若还杀凑主常庸，羊陀空劫三方凑，须知带疾免灾凶。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1065"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-71",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1067"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-72",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼入限最为荣，入财兴旺必多能，官员迁擢僧道喜，士子攻书必显名。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1069"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-73",
+   "title": "卷二·一 命宫·右弼",
+   "paras": [
+    "右弼主限遇凶星，扫尽家资百不成，士遭伤败奴欺主，更教家破主伶仃。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1070"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-74",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊火金，北斗浮星，化气为刑。入庙权贵，身旺形粗破相，刚强果决，好勇斗狠，机谋狡诈，横立功名，能夺君子之权，"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1102"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-75",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1111"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-76",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊守命性刚强，四墓生人福寿长，若得紫府来会合，须知财谷富仓箱。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1114"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-77",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊一曜落闲宫，陀火冲兮便是凶，更若身命同劫杀，定然夭绝在途中。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1115"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-78",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊入女命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1117"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-79",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊入男命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1121"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-80",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊守限细推详，四墓生人免灾殃，若遇紫微昌府会，财官显达福悠长。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1123"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-81",
+   "title": "卷二·一 命宫·擎羊",
+   "paras": [
+    "擎羊加杀最为凶，二限休教落陷逢，克子刑妻卖田庄，徙流贬配去从戎。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1125"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-82",
+   "title": "卷二·一 命宫·火星",
+   "paras": [
+    "火星，南斗浮星。性刚强出众，唇齿四肢有伤，毛发有异，形容各别。诸宫不美，惟贪狼庙旺同度，指日立边功，为财官格，"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1151"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-83",
+   "title": "卷二·一 命宫·火星",
+   "paras": [
+    "火星入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1157"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-84",
+   "title": "卷二·一 命宫·火星",
+   "paras": [
+    "火星得地限宫逢，喜气盈门百事通，仕宦逢之皆发福，常人得此财丰隆。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1159"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-85",
+   "title": "卷二·一 命宫·火星",
+   "paras": [
+    "火星一宿最乖张，无事官灾闹一场，克害六亲应不免，破财艰苦免恓惶。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1160"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-86",
+   "title": "卷二·一 命宫·地劫",
+   "paras": [
+    "地劫火，乃劫杀之神，性恶作事疏狂，动静增恶，不行正道，为邪僻之事，有吉祸轻，三方四正加杀多者夭寿论。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1187"
+   },
+   "star": "地劫"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-87",
+   "title": "卷二·一 命宫·地劫",
+   "paras": [
+    "地劫入命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1191"
+   },
+   "star": "地劫"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-88",
+   "title": "卷二·一 命宫·地劫",
+   "paras": [
+    "地劫从来生发疾，命中相遇多啾唧，若遇羊火在其中，辛苦持家防内室。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1193"
+   },
+   "star": "地劫"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-89",
+   "title": "卷二·一 命宫·地劫",
+   "paras": [
+    "地劫入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1195"
+   },
+   "star": "地劫"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-90",
+   "title": "卷二·一 命宫·天空",
+   "paras": [
+    "天空乃空亡之神，性恶作事虚空，不行正道，成败多端不聚财，退祖荣昌，空多不吉，名曰断桥，"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1199"
+   },
+   "star": "天空"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-91",
+   "title": "卷二·一 命宫·天空",
+   "paras": [
+    "天空入命吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1205"
+   },
+   "star": "天空"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-92",
+   "title": "卷二·一 命宫·天空",
+   "paras": [
+    "天空入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1209"
+   },
+   "star": "天空"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-93",
+   "title": "卷二·一 命宫·天空",
+   "paras": [
+    "天空入限破田庄，妻子须防有损伤，财帛不惟多败失，更忧寿命入泉乡。"
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1211"
+   },
+   "star": "天空"
+  },
+  {
+   "key": "ZW-PALACE-SOUL-94",
+   "title": "卷二·一 命宫·地劫",
+   "paras": [
+    "地劫天空同入限吉凶诀："
+   ],
+   "locator": {
+    "section": "一 命宫",
+    "anchor": "L1213"
+   },
+   "star": "地劫"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-01",
+   "title": "卷二·三妻妾·紫微",
+   "paras": [
+    "紫微晚聘谐老性刚，天府同谐老，天相同年少，破军同刑剋，加羊陀火铃亦刑，贪狼同有吉星免刑。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1347"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-02",
+   "title": "卷二·三妻妾·武曲",
+   "paras": [
+    "武曲背克宜迟娶，同年夫妇也相当，加吉星因妻得财，凶娶因妻去产，贪狼同招迟无刑七杀同克二三妻，加羊陀火铃空劫更克。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1351"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-03",
+   "title": "卷二·三妻妾·天同",
+   "paras": [
+    "天同迟娶谐老，夫宜长妻宜少，加四杀欠和生离，巨门同加四杀亦克，太阴同助美容，天梁同极美夫妇。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1352"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-04",
+   "title": "卷二·三妻妾·天府",
+   "paras": [
+    "天府相生宠爱夫主贵，见羊陀火铃空劫迟娶免刑，晚娶得谐老。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1354"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-05",
+   "title": "卷二·三妻妾·天相",
+   "paras": [
+    "天相貌美贤淑夫宜年长，亲上成亲，紫微同谐老，武曲少和，廉贞同入庙免刑，加羊陀火铃空劫刑克。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1358"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-06",
+   "title": "卷二·三妻妾·天梁",
+   "paras": [
+    "天梁妻宜大美容，天同同和气，天机招美淑，加羊陀火铃空劫朵不和顺。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1359"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-07",
+   "title": "卷二·三妻妾·文昌",
+   "paras": [
+    "文昌妻少内助聪明，天机太阴同主美容，不宜陷地，加羊陀火铃空劫深忌。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1362"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-08",
+   "title": "卷二·三妻妾·文曲",
+   "paras": [
+    "文曲相生会太阴诸吉星谐老，同昌曲妻妾多，加羊陀火铃空劫忌星有克。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1363"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-MARRIAGE-09",
+   "title": "卷二·三妻妾·火星",
+   "paras": [
+    "火星铃星入庙加吉无刑，陷地刑克。"
+   ],
+   "locator": {
+    "section": "三妻妾",
+    "anchor": "L1367"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-01",
+   "title": "卷二·四子女·紫微",
+   "paras": [
+    "紫微庙旺男三女二，加左右昌曲有五人，加羊陀火铃空劫只一双，不然偏室生者多，或招祀子居长，破军同三人，"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1378"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-02",
+   "title": "卷二·四子女·天府",
+   "paras": [
+    "天府同加吉星四五人，加昌曲左右有贵子，若独守再加空劫孤君。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1379"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-03",
+   "title": "卷二·四子女·武曲",
+   "paras": [
+    "武曲主一子或成至生者多，破军同主刑，止有一人，加羊陀火铃空劫绝祀，贪狼晚招二子，天相同先招外子，后亲生一子，七杀同主孤或伤残之子。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1382"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-04",
+   "title": "卷二·四子女·天同",
+   "paras": [
+    "天同庙旺五子有贵，巨门同三人，太阴同五人，在午宫陷地减半，天梁同先女后男有二子，守在申宫只可留一子送终，"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1383"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-05",
+   "title": "卷二·四子女·天府",
+   "paras": [
+    "天府五人，武曲同二人，紫微同四五人，廉贞同三人，加羊陀火铃空劫止三人。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1386"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-06",
+   "title": "卷二·四子女·天相",
+   "paras": [
+    "天相无羊陀火铃同有二子成器，有杀先招祀子居长，亲生一二子，"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1391"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-07",
+   "title": "卷二·四子女·紫微",
+   "paras": [
+    "紫微同如昌曲左右有三四人，武曲同有三人，见羊陀火铃空劫必克，宜偏室生。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1392"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-08",
+   "title": "卷二·四子女·天梁",
+   "paras": [
+    "天梁庙旺二人，加羊陀火铃空劫早克，天同同加昌曲左右吉星有三人，天机同有二人，加羊陀火铃空劫全无。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1393"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-09",
+   "title": "卷二·四子女·右弼",
+   "paras": [
+    "右弼三人加吉星有贵子，见羊陀火铃空劫减半。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1397"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-10",
+   "title": "卷二·四子女·文昌",
+   "paras": [
+    "文昌三人，加吉星更多，有擎陀火铃空劫只可一子之分。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1398"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-11",
+   "title": "卷二·四子女·文曲",
+   "paras": [
+    "文曲庙旺有四人，陷地有二三人，加擎羊罗陀火铃子少。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1399"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-CHILDREN-12",
+   "title": "卷二·四子女·火星",
+   "paras": [
+    "火星逢吉同不孤，陷宫加杀刑伤。"
+   ],
+   "locator": {
+    "section": "四子女",
+    "anchor": "L1402"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-01",
+   "title": "卷二·十二父母·紫微",
+   "paras": [
+    "紫微无克，天府同亦无刑，加羊陀火铃空劫亦克，天相同无刑，贪狼同无杀加亦无刑，破军同早克。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1631"
+   },
+   "star": "紫微"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-02",
+   "title": "卷二·十二父母·武曲",
+   "paras": [
+    "武曲克早，退祖业不刑，贪狼同刑克，七杀同有刑，天相同加羊陀火铃空劫刑伤。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1636"
+   },
+   "star": "武曲"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-03",
+   "title": "卷二·十二父母·天同",
+   "paras": [
+    "天同独守庙旺无刑，加四杀重拜父母，巨门同欠和太阴同父母双全，天梁同无刑或退祖业，加羊陀火铃空劫父母不全。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1637"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-04",
+   "title": "卷二·十二父母·天府",
+   "paras": [
+    "天府父母双全，紫微同亦无刑，廉贞武曲同，在庙旺无刑，加羊陀火铃空劫主伤。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1639"
+   },
+   "star": "天府"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-05",
+   "title": "卷二·十二父母·天相",
+   "paras": [
+    "天相庙旺无刑，紫微同无刑克，廉贞同亦刑，加羊陀火铃空劫早刑。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1643"
+   },
+   "star": "天相"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-06",
+   "title": "卷二·十二父母·天梁",
+   "paras": [
+    "天梁陷地，加羊陀火铃孤克，弃祖入赘，更名寄人，保养免刑，"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1644"
+   },
+   "star": "天梁"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-07",
+   "title": "卷二·十二父母·天同",
+   "paras": [
+    "天同同加四杀有刑，无杀无刑，天机同无刑，太阳同克迟，加四杀空劫亦克早。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1645"
+   },
+   "star": "天同"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-08",
+   "title": "卷二·十二父母·文昌",
+   "paras": [
+    "文昌加吉星入庙无刑，加羊陀火铃有刑，或退祖二姓延生。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1648"
+   },
+   "star": "文昌"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-09",
+   "title": "卷二·十二父母·文曲",
+   "paras": [
+    "文曲独守入庙无刑，加羊陀火铃空劫父母俱不周全。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1649"
+   },
+   "star": "文曲"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-10",
+   "title": "卷二·十二父母·右弼",
+   "paras": [
+    "右弼独守无刑，加吉星得父母庇荫，见羊陀火铃凑，离祖二姓安居。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1651"
+   },
+   "star": "右弼"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-11",
+   "title": "卷二·十二父母·擎羊",
+   "paras": [
+    "擎羊刑克早会日月重重退祖，加吉星众免刑。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1653"
+   },
+   "star": "擎羊"
+  },
+  {
+   "key": "ZW-PALACE-PARENTS-12",
+   "title": "卷二·十二父母·火星",
+   "paras": [
+    "火星独守孤克，二姓延生，加吉星平和。"
+   ],
+   "locator": {
+    "section": "十二父母",
+    "anchor": "L1655"
+   },
+   "star": "火星"
+  },
+  {
+   "key": "ZW-YS-01",
+   "title": "卷三·论安命行限吉凶原则",
+   "paras": [
+    "如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。若限内有擎羊陀罗火铃空劫忌星为伴，成败不一。"
+   ],
+   "locator": {
+    "section": "论安命行限吉凶原则",
+    "anchor": "L107"
+   }
+  },
+  {
+   "key": "ZW-YS-02",
+   "title": "卷三·论二限太岁吉凶",
+   "paras": [
+    "须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。如岁限俱凶则凶。又看大限与小限相逢吉凶何如，大限逢太岁吉凶何如，小限逢太岁吉凶何如，祸福所定。"
+   ],
+   "locator": {
+    "section": "论二限太岁吉凶",
+    "anchor": "L110"
+   }
+  },
+  {
+   "key": "ZW-YS-03",
+   "title": "卷三·论流年太岁吉凶星杀",
+   "paras": [
+    "凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。"
+   ],
+   "locator": {
+    "section": "论流年太岁吉凶星杀",
+    "anchor": "L118"
+   }
+  }
+ ]
+}

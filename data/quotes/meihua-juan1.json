@@ -1,0 +1,70 @@
+{
+ "book": "梅花易數・卷一（引文层）",
+ "meta": {
+  "source_id": "ZW-QS-WIKISOURCE-13881655",
+  "system": "meihua",
+  "edition": "维基文库 oldid 13881655",
+  "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655",
+  "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+  "license": "public_domain_classical_text",
+  "note": "原文层：逐条 quote 与节锚，供引擎解读层引用；繁体原文不转写",
+  "stored_sha256": "d1ad300159c45f9b0702ca434e3c530e864e28c2a69e2a85ede1828c02acbbce"
+ },
+ "sections": [
+  {
+   "key": "MH-DONGYAO-01",
+   "title": "卷一·動爻訣",
+   "paras": [
+    "凡起動爻，以重卦總數除六，以餘數作動爻。如不滿六，止用此數為動爻，不必再除。如過六數，則除之一六，不盡再除二六、三六，直至除盡，以餘數作動爻。若一爻動，則看此一爻，是陽爻則變陰爻，陰爻則變陽爻。取爻當以時加之。"
+   ],
+   "locator": {
+    "section": "動爻訣",
+    "anchor": "L49"
+   }
+  },
+  {
+   "key": "MH-HUGUA-01",
+   "title": "卷一·互卦起例",
+   "paras": [
+    "互卦只用八卦，不必取六十四卦名。互卦以重卦去了初爻及第六爻，以中間四爻分作兩卦，看得何卦。"
+   ],
+   "locator": {
+    "section": "互卦起例",
+    "anchor": "L51-52"
+   }
+  },
+  {
+   "key": "MH-WUSHU-01",
+   "title": "卷一·物數占例",
+   "paras": [
+    "凡見有可數之物，即以此數起作上卦，以時數配作下卦。即以卦數並時數總除六取動爻。"
+   ],
+   "locator": {
+    "section": "物數占例",
+    "anchor": "L59-60"
+   }
+  },
+  {
+   "key": "MH-GUANMEI-01",
+   "title": "卷一·觀梅占·斷曰（體用用例）",
+   "paras": [
+    "右兌金為體，離火克之。互中巽木，複三起離火，則克體之卦氣盛。兌為少女，因知女子之被傷，而互中巽木，又逢乾金兌金克之，則巽木被傷，而巽為股，故有傷股之應。幸變為艮土，兌金得生，知女子但被傷，而不至凶危也。"
+   ],
+   "locator": {
+    "section": "觀梅占",
+    "anchor": "L156"
+   }
+  },
+  {
+   "key": "MH-MUDAN-01",
+   "title": "卷一·牡丹占·斷曰（體用用例）",
+   "paras": [
+    "巽木為體，乾金克之，互卦又見重乾，克體之卦多矣，卦中無生意，固知牡丹必為踐毀。所謂馬者，乾為馬也。午時者，離明之象，是以知之也。"
+   ],
+   "locator": {
+    "section": "牡丹占",
+    "anchor": "L158"
+   }
+  }
+ ]
+}

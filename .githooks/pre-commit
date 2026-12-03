@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# .githooks/pre-commit —— 暂存区卫生检查（提交前跑，几毫秒）
+#
+# 拦：命例数据 / reports/ / .env / 私钥、冲突标记、debugger、测试 .only(、超大文件。
+# 不跑全量门禁（那是 pre-push 与 CI 的事），保证提交手感不被打断。
+set -uo pipefail
+
+HOOK_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
+[ -n "$REPO_ROOT" ] || REPO_ROOT="$(cd "$HOOK_DIR/.." && pwd)"
+TOOLS="$REPO_ROOT/tools"
+[ -f "$TOOLS/check-staged.js" ] || TOOLS="$(cd "$HOOK_DIR/.." && pwd)/tools"
+
+if [ ! -f "$TOOLS/check-staged.js" ]; then
+  echo "⚠ pre-commit：找不到 tools/check-staged.js，跳过检查（跳过不是通过）" >&2
+  exit 0
+fi
+
+node "$TOOLS/check-staged.js" --repo "$REPO_ROOT"

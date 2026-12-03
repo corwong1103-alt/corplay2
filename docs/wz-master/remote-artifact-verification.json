@@ -1,0 +1,12 @@
+{
+  "status": "REMOTE_ARTIFACT_VERIFIED",
+  "execution": {
+    "commit_sha": "2b6d648bb30fe7fac8b13e755bbd71bece4a9d6f",
+    "mode": "github-actions-synthetic",
+    "run_id": "43085432787",
+    "run_attempt": "1",
+    "case_id": "synthetic-2020-male-002"
+  },
+  "sha256": "0181c084dcdc9538e53fca05c84b62ee5752681a6a143fd433d997f2de6bb1ab",
+  "fingerprint": "af0510d1dad1c5b6e1fbe027334dff6125a071c064173004f1924a03372f7b21"
+}

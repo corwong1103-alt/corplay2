@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# .githooks/commit-msg —— 约定式提交检查（git commit 时自动跑）
+#
+# 拦：`update stuff`、`fix bug`、`改了` 这类三个月后查不回来的提交信息。
+# 规则与 type 取值见 tools/check-commits.js 与 docs/git-workflow.md §2。
+#
+# 安装：bash tools/install-hooks.sh   （等价于 git config core.hooksPath .githooks）
+# 临时绕过：git commit --no-verify（须在提交信息里写 DoD waivers 说明原因）
+set -uo pipefail
+
+msg="${1:-}"
+if [ -z "$msg" ]; then
+  echo "commit-msg: 缺少提交信息文件参数" >&2
+  exit 2
+fi
+
+HOOK_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
+[ -n "$REPO_ROOT" ] || REPO_ROOT="$(cd "$HOOK_DIR/.." && pwd)"
+TOOLS="$REPO_ROOT/tools"
+[ -f "$TOOLS/check-commits.js" ] || TOOLS="$(cd "$HOOK_DIR/.." && pwd)/tools"
+
+if [ ! -f "$TOOLS/check-commits.js" ]; then
+  echo "⚠ commit-msg：找不到 tools/check-commits.js，跳过检查（跳过不是通过）" >&2
+  exit 0
+fi
+
+if [ ! -f "$msg" ] && [ -f "$REPO_ROOT/$msg" ]; then
+  msg="$REPO_ROOT/$msg"
+fi
+
+node "$TOOLS/check-commits.js" --message-file "$msg"

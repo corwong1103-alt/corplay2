@@ -1,0 +1,470 @@
+{
+  "package": "wenzhen-1.3.6.tar.gz",
+  "version": "1.3.6",
+  "source_commit": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+  "source_tree": "961ef25d0ac9b85e956a7080c003bcdef0cc0050",
+  "node": "v22.23.5",
+  "zlib": "1.3.1-e00f703",
+  "extractor_sha256": "d7d181639ac130533d7a8a8d69030f6e2b53343843a2a044838b64654aa440b1",
+  "files": 89,
+  "installed_bytes": 2954560,
+  "file_manifest": [
+    {
+      "path": "README.md",
+      "bytes": 5935,
+      "sha256": "589c9a84f0c62778db7da0ba5a17b23fd01b8e7040331fc12581155bc414b537"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 4171,
+      "sha256": "a00ae18876600e4b422417d9447af5e64b7b39cfef56987a234da938bb4c564d"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 319,
+      "sha256": "60ca987a93900a028bcc6599da3e5e800c563603eba4fca74db740602aecf5d9"
+    },
+    {
+      "path": "bin/wenzhen.mjs",
+      "bytes": 2418,
+      "sha256": "15b7e810ff304b03fa70569b67289dfffc3b9b501699d6d675061c9d1e559030"
+    },
+    {
+      "path": "contracts/v1/analyze.response.schema.json",
+      "bytes": 1799,
+      "sha256": "33bd2d1c989de391c4774f9d67a1dd7a3da855413f719c9c3bab451369cd270a"
+    },
+    {
+      "path": "contracts/v1/error.schema.json",
+      "bytes": 1524,
+      "sha256": "aba4d6307fc6c56a40dc525b7f1d03d0b113ae78e865025a320a3144d6a24ef0"
+    },
+    {
+      "path": "contracts/v1/evidence.request.schema.json",
+      "bytes": 1029,
+      "sha256": "607f1aeb0e6be0d146c63297f85852a0fa4d2fde0eaa6856e6ee798e7d43fb2b"
+    },
+    {
+      "path": "contracts/v1/evidence.response.schema.json",
+      "bytes": 1852,
+      "sha256": "041177d9316450f928df92aa33c09db110a76faba0b1d01d2826b09ee1f906ba"
+    },
+    {
+      "path": "contracts/v1/knowledge.defs.schema.json",
+      "bytes": 61447,
+      "sha256": "fd5b13e87b142d507910fe10e38d9fb523ed9b9998d0af74651b2f575c0bc692"
+    },
+    {
+      "path": "contracts/v1/paipan.request.schema.json",
+      "bytes": 3133,
+      "sha256": "6bb163abaf003c493dacfec594365ddc54eeadcbc1deb75f00cb88a1a8b681e5"
+    },
+    {
+      "path": "contracts/v1/paipan.response.schema.json",
+      "bytes": 6353,
+      "sha256": "f2467aa9a9e6ed3b5213822bc9aa833b6f60e235384b0344fe312ea73c880871"
+    },
+    {
+      "path": "contracts/v1/report.response.schema.json",
+      "bytes": 1947,
+      "sha256": "3e8301bf53acbe4da5a5cb45896d376552887e1ae400115c5b0ce8cba5376766"
+    },
+    {
+      "path": "data/classics/qiongtong.json",
+      "bytes": 3825,
+      "sha256": "4337ad903c6e38e698f031a18bcfe1956874c1ed881983e69a659544533e0c6a"
+    },
+    {
+      "path": "data/eqtime.json",
+      "bytes": 19723,
+      "sha256": "6cba374b28fd62ca9f4d2c22da8f7ae6e1e50e6807ab441190d30ceba32dbfda"
+    },
+    {
+      "path": "data/jieqi/jieqi-1900-2100.json",
+      "bytes": 161151,
+      "sha256": "98a728c4abffa28f2cd57f9ea22b6f68289147bd79aeccd1b085326ed961e5c7"
+    },
+    {
+      "path": "data/jieqi/overrides-wz.json",
+      "bytes": 446,
+      "sha256": "6875f33f38fdc8abe162f723eb67a68769771aa0179b1565aac495acd59ffe88"
+    },
+    {
+      "path": "data/rules/01-调候用神-穷通宝鉴-120.json",
+      "bytes": 2950,
+      "sha256": "9b7c85595497e6cb2201b170ea7c79d91a52f06c7702700476851f2f45932d57"
+    },
+    {
+      "path": "data/rules/02-神煞查法-78条.json",
+      "bytes": 25599,
+      "sha256": "a932807996ec14b27bafeef053660ce00a8c5f109e8120e96d3b782d95af0346"
+    },
+    {
+      "path": "data/rules/03-神煞顺序-59名.json",
+      "bytes": 780,
+      "sha256": "25179e5f8528564266af2ee5b6fa40ef03b8d651edc129948d5dc260ca57b8c8"
+    },
+    {
+      "path": "data/rules/04-干支关系-87条.json",
+      "bytes": 7726,
+      "sha256": "f0ef205280323f715a8e5cde244d41e8c50517351095bd2bca50351e33ba0d7d"
+    },
+    {
+      "path": "data/rules/05-人元司令-6家.json",
+      "bytes": 3695,
+      "sha256": "51f10ef9f5679ac1943229137e874c7bd179ebaec4e620083f152cd2a6a0cb9e"
+    },
+    {
+      "path": "data/rules/06-格局取法规则.json",
+      "bytes": 2153,
+      "sha256": "a68c7d8e8d96e05912eea4088189c57e25e29933833217ff3a305239d7f67f7d"
+    },
+    {
+      "path": "data/rules/07-地支藏干默认.json",
+      "bytes": 569,
+      "sha256": "617b7c0f7812aa0b161146bd2106b483cb8e683d07407a86c310e7ba6aca2e2a"
+    },
+    {
+      "path": "data/rules/08-断语库-十神长生纳音神煞.json",
+      "bytes": 147996,
+      "sha256": "0cc67abf3eb7df975f4f0da2ea4e8ed778e2c1faeec01d79ddcdffb52fb22fa3"
+    },
+    {
+      "path": "data/rules/09-朱鹊桥-解释判据.json",
+      "bytes": 1499935,
+      "sha256": "196c49eeba5d2598a9e7db11ee6537478842e6fcdd77e92b3408a244dfaad2f1"
+    },
+    {
+      "path": "data/wenzhen/交运-144盘.json",
+      "bytes": 30467,
+      "sha256": "51b3cdbf9d1bd0c6c85174edd0a205aaac21dba13fcd3afb2d69a68e8744e56a"
+    },
+    {
+      "path": "data/wenzhen/十二长生.json",
+      "bytes": 2202,
+      "sha256": "a99f95007c9173714ff5e01e7a63195e714a1cca65cdf0745da758d57360c8ce"
+    },
+    {
+      "path": "data/wenzhen/十神-日干对照.json",
+      "bytes": 2032,
+      "sha256": "bc28e13145182fcbab9c70800e9ea4c7e29b9ecc06a01a83fc03ca833bd9a5d9"
+    },
+    {
+      "path": "data/wenzhen/命宫身宫-144盘.json",
+      "bytes": 12088,
+      "sha256": "dbec94a8f5cb1fe5ad9ddf5987e9933f58e92a5e6ce669db9be7bbf878f08cae"
+    },
+    {
+      "path": "data/wenzhen/地支藏干.json",
+      "bytes": 410,
+      "sha256": "fcd10435ddcab427f9029335b549cc8733620718804d613ef2c7bcb76717da27"
+    },
+    {
+      "path": "data/wenzhen/纳音-六十甲子.json",
+      "bytes": 1442,
+      "sha256": "5b4e8f26cea976073a6a6ba9f3b3b5e8d0e24677804e3365838b7499a4ccb706"
+    },
+    {
+      "path": "gateway/adapters.mjs",
+      "bytes": 441,
+      "sha256": "a5d96ac37b60ac693414adaf539fcf2ed5a8b2759a68c69a18a125adea71bd41"
+    },
+    {
+      "path": "gateway/complete.mjs",
+      "bytes": 1552,
+      "sha256": "1bd4530d3fdacc1eafe8468918701f2fb1e3dd0e70175792e1189e78a774d8ea"
+    },
+    {
+      "path": "gateway/conflict-lock.json",
+      "bytes": 3017,
+      "sha256": "aa677fc4a097320a0933bfa96d1e1aa2ee051091604d902826840cd782d0370a"
+    },
+    {
+      "path": "gateway/corpus-lock.json",
+      "bytes": 2356,
+      "sha256": "d2ebdfd942076359c5f1fd0ca56a096556424b531512aeb920b91ea15a67d7f4"
+    },
+    {
+      "path": "gateway/errors.mjs",
+      "bytes": 869,
+      "sha256": "ef9e6d993699ebf7e5c81fc705b7e290604edbd47cd29ce89fef5ab0c9fddc11"
+    },
+    {
+      "path": "gateway/knowledge-lock.json",
+      "bytes": 23034,
+      "sha256": "2af51967b8ac95e3604d1e664dbbe08028ffb19fb5887a9d8d7b0a5b8557900a"
+    },
+    {
+      "path": "gateway/mcp-stdio.mjs",
+      "bytes": 5195,
+      "sha256": "acdfdbc760b826ed012a2f35ce0af4b959c67bd9681490b1cd8ed684a0648128"
+    },
+    {
+      "path": "gateway/paipan.mjs",
+      "bytes": 6670,
+      "sha256": "dbd516780fdfea01b61a71585b8a62e23f3f182676405e66e13d084fa7fe69a8"
+    },
+    {
+      "path": "gateway/rule-evaluator.mjs",
+      "bytes": 5289,
+      "sha256": "9af0d6974afaba80de4ebcb2aacb7d1b6036c13d9e6926393feb85862c97fc0c"
+    },
+    {
+      "path": "gateway/runtime-inputs.mjs",
+      "bytes": 1637,
+      "sha256": "a125bf462fcbd3aba04c82d362ee5fe344e8f5bf8ad063faebbbcfc368d0dc36"
+    },
+    {
+      "path": "gateway/service.mjs",
+      "bytes": 9226,
+      "sha256": "c5f3c885214ff816030a9d30480bc94ddb662f2dcaebb606a9cd3b71e76e1cbe"
+    },
+    {
+      "path": "gateway/version.mjs",
+      "bytes": 651,
+      "sha256": "5d2a8b627facfeb26a41adc88385619df8b150014db532b1b87e8d176f32fd01"
+    },
+    {
+      "path": "install.mjs",
+      "bytes": 7107,
+      "sha256": "44febd56b9248d049da2a90bd4d2203122065d6745dc5d30b01bbcd285bc4c0a"
+    },
+    {
+      "path": "package.json",
+      "bytes": 173,
+      "sha256": "ec0abc458143712bf941e0eec59e48e55cf7a3810a366c49e10c04a74ac0b7cc"
+    },
+    {
+      "path": "skill/wenzhen/SKILL.md",
+      "bytes": 4171,
+      "sha256": "a00ae18876600e4b422417d9447af5e64b7b39cfef56987a234da938bb4c564d"
+    },
+    {
+      "path": "src/cal/gz.js",
+      "bytes": 6835,
+      "sha256": "046e3f143d76621e64cefd0649abc89cd0a936508f36cc026eaa24d410740c52"
+    },
+    {
+      "path": "src/cal/jieqi.js",
+      "bytes": 11150,
+      "sha256": "2abb218f9ae9cc0809f18a9591af7c84a5a531da52e829a00cda33dba4c42bd7"
+    },
+    {
+      "path": "src/cal/lunar.js",
+      "bytes": 4030,
+      "sha256": "9e98e96a9756d99b218bbd5b9a534a3503c8e3694c4ab0d08f3329b1d39dcd8d"
+    },
+    {
+      "path": "src/core/derive.js",
+      "bytes": 14639,
+      "sha256": "f4343791a0d8224051a2f45d35a2122447e96caa921a618f74e2bddeb08c5695"
+    },
+    {
+      "path": "src/core/extras.js",
+      "bytes": 18230,
+      "sha256": "d74852aa3b317d609fcc052146b1508f2351d701fc9e1414768c3143ea20a27e"
+    },
+    {
+      "path": "src/core/pillars.js",
+      "bytes": 16720,
+      "sha256": "8c9ede12ad6f224c942ed4699fe474ada4cd332013d3c7b715b0a3a6328fb4ba"
+    },
+    {
+      "path": "src/core/relations.js",
+      "bytes": 14289,
+      "sha256": "d9b0f95517a1d7ad185819a179946618e143b80ba9396b1a4b58e15f05ae672c"
+    },
+    {
+      "path": "src/core/shensha.js",
+      "bytes": 12091,
+      "sha256": "0c3fad382ac9ae8f52d3957db02f776632fe9ca407e1be12caa02b51d9863031"
+    },
+    {
+      "path": "src/core/yun.js",
+      "bytes": 15797,
+      "sha256": "161d2e82dcb4c8667ca2d9e690251c4a256a787854a6b0eaf70ecca68053297e"
+    },
+    {
+      "path": "src/index.js",
+      "bytes": 18545,
+      "sha256": "61fa2b6fee2923a86db8c37e9b00a0cc193761ab6090f8a0bc75be9a093e2019"
+    },
+    {
+      "path": "src/input/normalize.js",
+      "bytes": 8919,
+      "sha256": "7eb8c4f80911f617652e7437067970c914721635eacb24c4a4bc556056c118ec"
+    },
+    {
+      "path": "src/input/truesolar.js",
+      "bytes": 5308,
+      "sha256": "fe65e4396b5cc1a560c9c6cc1a5eba2d89ece8bd76109ea8427500eeb066b52c"
+    },
+    {
+      "path": "src/out/banned.js",
+      "bytes": 2352,
+      "sha256": "60d82b7dd2484f55569c7cc2ce3dee23f05f47437f9f9cde7ba8d51ca19679a0"
+    },
+    {
+      "path": "src/out/render-brief.js",
+      "bytes": 17159,
+      "sha256": "e8e639448697ab09547c216e6e7fb454e80a8139f99c1fddf2e02f8bef649470"
+    },
+    {
+      "path": "src/out/render-final.js",
+      "bytes": 14385,
+      "sha256": "19c84d3991b651b1c53c7f781576656c8c187086b9b6903f76aa8053469898b9"
+    },
+    {
+      "path": "src/out/render-html.js",
+      "bytes": 28537,
+      "sha256": "ee08420f95d321fb4007042a9399431342c9301cfdd8aa521239a0b89dc7fa01"
+    },
+    {
+      "path": "src/out/render-json.js",
+      "bytes": 5372,
+      "sha256": "f07bdaf3174612ca06901f1be4254c94b3e025309fde3f5a20aba328b2783acf"
+    },
+    {
+      "path": "src/out/render-report.js",
+      "bytes": 15387,
+      "sha256": "0b732ff36b11558f1d5aeae48ffabe166e40f4850987b7c28734c34184b1e5fb"
+    },
+    {
+      "path": "src/out/render-text.js",
+      "bytes": 20891,
+      "sha256": "b69b86204f2968491e649022b7c0cac63988955b03e6dc3bdb84f949d5ce663f"
+    },
+    {
+      "path": "src/read/analysis.js",
+      "bytes": 22768,
+      "sha256": "53970efd87048b20a1fb9aaaeef45572619fd93bbd19839e591b9fd356c8ce92"
+    },
+    {
+      "path": "src/read/explain-zq.js",
+      "bytes": 7820,
+      "sha256": "a89c3861f10436776e568b28f3316a396c1a1e1a1742bf2bc5763a926ae398fb"
+    },
+    {
+      "path": "src/read/fortune.js",
+      "bytes": 9529,
+      "sha256": "268d4bdf10664370022aae3008fa4aa0ab8474044091abb03a661cfc9537c69c"
+    },
+    {
+      "path": "src/read/geju.js",
+      "bytes": 14281,
+      "sha256": "4c4cdfc60271f718cdd4385bcc43eeb236dd7b5375d4cf1cc362236a4a42a585"
+    },
+    {
+      "path": "src/read/guji.js",
+      "bytes": 4273,
+      "sha256": "ba4d5d69001975484f64d4d688678e6b0d792eb2f1bad712337c71b4aa35e954"
+    },
+    {
+      "path": "src/read/interpret.js",
+      "bytes": 15950,
+      "sha256": "df8d779e5f61dc9fdb09bdafabfa3e36e1e574bd774a5c011a0cb40e233a4a99"
+    },
+    {
+      "path": "src/read/life.js",
+      "bytes": 25099,
+      "sha256": "525ee6b7aecf910730b9df513cf5f3dda16518fd51ec8771d35b9f3a27f3db4e"
+    },
+    {
+      "path": "src/read/reading-book.js",
+      "bytes": 6018,
+      "sha256": "3f5f69ed8a6f345ad1899bc8488c9e224bd676e3dbfea9d2194ed20b498865a3"
+    },
+    {
+      "path": "src/read/relations-zq.js",
+      "bytes": 7407,
+      "sha256": "5b0195492ffa84842d31370f8f170a719247da2e93e0b4af75cdaadd4de95015"
+    },
+    {
+      "path": "src/read/retrieve.js",
+      "bytes": 17592,
+      "sha256": "4bf464e19455cb2b112996b004e71b63f8b2a3c9cc7280f6e3fd99d638cb4bae"
+    },
+    {
+      "path": "src/read/sixkin.js",
+      "bytes": 7397,
+      "sha256": "15f6a0c27e698a417c4dad6870cf40594a5dc35f3b28247fd291cf2d910d9080"
+    },
+    {
+      "path": "src/read/strength.js",
+      "bytes": 6835,
+      "sha256": "f3dc31a2eef3c1b6e46ae8011996e79ccc8e9c3949471bdea54395c660448a61"
+    },
+    {
+      "path": "src/read/tiaohou.js",
+      "bytes": 4408,
+      "sha256": "7389634cc919000a0f955caa95283f4b2d72d72b188ddf65a82bdf4f55136a93"
+    },
+    {
+      "path": "src/util/assert.js",
+      "bytes": 522,
+      "sha256": "17c0cd26fa9073efe61d6b6ece8e850f100cb92d41e577cef84e23079b611007"
+    },
+    {
+      "path": "src/util/data.js",
+      "bytes": 662,
+      "sha256": "d5c4b1143eddf3149b14793963a3ac1da859ed8c85a3554a6a50a199d4238590"
+    },
+    {
+      "path": "src/util/hanzi.js",
+      "bytes": 2178,
+      "sha256": "6e87272bab4a78f8a4ffaf334fd463fd04ccd4322368a7c79ac4bdae2353df37"
+    },
+    {
+      "path": "src/util/moment.js",
+      "bytes": 1904,
+      "sha256": "b50a595cf788c9e3052a0d3b0cc06dd438ea5080a7ac97686aa3cb8ad748e76e"
+    },
+    {
+      "path": "src/util/prov.js",
+      "bytes": 538,
+      "sha256": "d35b960160a8d702907302e36a6a48288e3f25faaa5a832e1a034eb1e34b9a1c"
+    },
+    {
+      "path": "src/util/t2s-map.js",
+      "bytes": 10542,
+      "sha256": "e21c02ae8b2d9a5eabc6213183c3644a5a8a371f74e596a3e4faed3480d28882"
+    },
+    {
+      "path": "uninstall.mjs",
+      "bytes": 4648,
+      "sha256": "e591f4815e5eeebeb6ca01adc1786faba567317f8dcde23125c5de5458c6aff6"
+    },
+    {
+      "path": "vendor/lunar.js",
+      "bytes": 435942,
+      "sha256": "9750324bfe1aa63c146f8c72b1143df924466c11c8a5277d7d9225c541a18aaa"
+    },
+    {
+      "path": "vendor/lunar.js.LICENSE",
+      "bytes": 1061,
+      "sha256": "d9210caf1844dcf410095cea464b79800aad30dbd49df092076b9f0ddc015404"
+    },
+    {
+      "path": "vendor/package.json",
+      "bytes": 25,
+      "sha256": "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a"
+    },
+    {
+      "path": "SHA256SUMS",
+      "bytes": 8021,
+      "sha256": "ec99ab447ca3afb20f94e20edf4b8c91f8ac909a83b2f702ba4626b4f96b9cd5"
+    }
+  ],
+  "packed_bytes": 743827,
+  "packed_kb": 726,
+  "sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+  "excluded": [
+    "tests",
+    "gateway/server|oauth|deployment",
+    "data/classics/*（除公版穷通宝鉴）",
+    "docs",
+    "out",
+    ".git",
+    "Docker"
+  ]
+}

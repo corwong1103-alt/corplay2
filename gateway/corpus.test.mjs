@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {callTool} from './service.mjs';
+const e=callTool('wenzhen_evidence',{corpus_ids:['WZ-CLS-001602']});
+assert.equal(e.status,'partial');assert.equal(e.evidence.length,0);
+assert.equal(e.navigation[0].evidence_level,'uncollated_navigation');
+assert.match(e.navigation[0].sha256,/^[a-f0-9]{64}$/);
+assert.equal(e.navigation[0].authorized_use,'metadata_navigation_only');
+assert.throws(()=>callTool('wenzhen_evidence',{corpus_ids:['../../etc/passwd']}),e=>e.code==='E_NOT_SUPPORTED');
+assert.throws(()=>callTool('wenzhen_evidence',{corpus_ids:['WZ-CLS-001602'],rule_ids:['BZ-RULE-000018']}),e=>e.code==='E_SCHEMA');
+console.log('corpus navigation isolated from approved printed-edition evidence PASS');

@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["calendar", "date", "time_index", "sex", "leap_month_policy", "reference_date"],
+  "properties": {
+    "calendar": {"type": "string", "enum": ["solar", "lunar"]},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "time_index": {"type": "integer", "minimum": 0, "maximum": 12},
+    "sex": {"type": "string", "enum": ["male", "female"]},
+    "leap_month_policy": {"type": "string", "enum": ["split", "same_month"]},
+    "is_leap_month": {"type": "boolean"},
+    "reference_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+  },
+  "if": {"properties": {"calendar": {"const": "lunar"}}},
+  "then": {"required": ["is_leap_month"]},
+  "else": {"not": {"required": ["is_leap_month"]}}
+}

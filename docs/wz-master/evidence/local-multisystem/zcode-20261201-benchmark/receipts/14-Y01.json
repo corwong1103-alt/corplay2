@@ -1,0 +1,159 @@
+{
+  "id": "Y01",
+  "prompt": "想讨论《易经》乾卦九二，主要想知道原文和它谈行动时机的含义。",
+  "tool": "corplay_divination",
+  "args": {
+    "system": "yijing",
+    "method": "hexagram_number",
+    "sequence": 1,
+    "question": "想讨论《易经》乾卦九二，主要想知道原文和它谈行动时机。"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "yijing",
+        "method": "hexagram_number",
+        "sequence": 1,
+        "question": "想讨论《易经》乾卦九二，主要想知道原文和它谈行动时机。"
+      },
+      "original": {
+        "name": "乾为天",
+        "sequence": 1,
+        "upper": "乾",
+        "lower": "乾",
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "changed": null,
+      "moving_positions": [],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "report": {
+        "status": "insufficient_evidence",
+        "sections": [
+          {
+            "id": "structure",
+            "title": "排盘结构",
+            "text": "本卦乾为天（第1卦），上乾下乾。",
+            "facts_paths": [
+              "/original",
+              "/moving_positions",
+              "/changed"
+            ],
+            "origins": [
+              {
+                "title": "周易",
+                "locator": "通行卦序；乾卦定位样例",
+                "url": "https://zh.wikisource.org/wiki/周易"
+              }
+            ]
+          },
+          {
+            "id": "limits",
+            "title": "解释范围",
+            "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+          },
+          {
+            "id": "classical",
+            "title": "古籍语义正文",
+            "status": "quoted",
+            "integrity": "verified",
+            "document": {
+              "edition": "维基文库 64 卦子页，逐页按 revid 钉定快照",
+              "document_url": "https://zh.wikisource.org/wiki/周易",
+              "license": "public_domain_classical_text"
+            },
+            "quotes": [
+              {
+                "quote_id": "YY-G01",
+                "title": "周易・乾（第1卦）",
+                "paras": [
+                  "乾：元亨。利貞。"
+                ],
+                "locator": {
+                  "hexagram": "乾",
+                  "sequence": 1,
+                  "page_revid": 2404991,
+                  "page_sha256": "e8b8c4a93f7e1f86e00e83635a12423da0e134ec463ea21837f6a41b41661156"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "e8b8c4a93f7e1f86e00e83635a12423da0e134ec463ea21837f6a41b41661156",
+                "document_url": "https://zh.wikisource.org/wiki/周易/乾"
+              },
+              {
+                "quote_id": "YY-G01:line2",
+                "title": "周易・乾（第1卦）（九二）",
+                "paras": [
+                  "九二：見龍在田，利見大人。"
+                ],
+                "locator": {
+                  "hexagram": "乾",
+                  "sequence": 1,
+                  "page_revid": 2404991,
+                  "page_sha256": "e8b8c4a93f7e1f86e00e83635a12423da0e134ec463ea21837f6a41b41661156",
+                  "line_position": 2
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "e8b8c4a93f7e1f86e00e83635a12423da0e134ec463ea21837f6a41b41661156",
+                "document_url": "https://zh.wikisource.org/wiki/周易/乾"
+              }
+            ],
+            "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+          },
+          {
+            "id": "verification",
+            "title": "自洽校验",
+            "checks": [
+              {
+                "id": "moving_flip",
+                "result": "pass",
+                "detail": "变卦逐爻 = 本卦逐爻按动爻翻转"
+              }
+            ],
+            "text": "内置校验全部通过。"
+          },
+          {
+            "id": "interpretation_brief",
+            "title": "解读合同",
+            "allowed_claims": [
+              "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+              "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+              "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+              "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+              "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+            ],
+            "forbidden_claims": [
+              "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+              "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+              "脱离引文凭记忆补写卦辞爻辞或断法。"
+            ],
+            "verification_required": [
+              "复算 moving_flip/mutual_derivation 等内置校验全过",
+              "引用逐条核对 quote_id 与 locator",
+              "交付时附 identity（facts/sources/version）供复核"
+            ],
+            "status": "ready_for_agent_interpretation"
+          }
+        ],
+        "evidence_identity": {
+          "version": "corplay.divination-evidence.v1",
+          "input_sha256": "028c50f0c76bac22772d74bbbe26171e4348f0ce3d11c1fa4aa5549fcf999076",
+          "facts_sha256": "d497550dfa94a85cba5b336c32acb4d8b4eb33ff248dceb653f1683dee186f8f",
+          "sources_sha256": "d53ffaf9b320b1acbb04352c20e6247ccc44734dbe34c8d575b4c6d0ae2b0c7a"
+        }
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

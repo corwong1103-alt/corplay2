@@ -1,0 +1,300 @@
+{
+  "task": "WZ-MASTER-001",
+  "delivery_status": "PARTIAL",
+  "release_candidate": null,
+  "product": "corplay",
+  "inherited_product_version": "3.0.0",
+  "engines": {
+    "bazi": {
+      "version": "1.3.6",
+      "status": "INHERITED_SCOPED",
+      "reasoning": {
+        "rules_added": [
+          "wang-seasonal",
+          "changsheng-month",
+          "roots-peers",
+          "zhenguan-pattern",
+          "qisha-shishang",
+          "qisha-yueshang",
+          "caige",
+          "shishen"
+        ],
+        "status": "SOURCE_BOUND_RESEARCH",
+        "pending": [
+          "yinsui-ge printed edition collation and full formation pending",
+          "xingshi-quge sentences missing in quote layer"
+        ]
+      }
+    },
+    "ziwei": {
+      "version": "iztro@2.6.5",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/ziwei",
+      "oracle": {
+        "version": "book-tables.v1",
+        "basis": "紫微斗數全書 卷二 wikisource oldid 1963110",
+        "status": "RESEARCH_ONLY",
+        "fire_and_bell_same_forward_comparison": "PASS_SCOPED"
+      },
+      "patterns": {
+        "rules": [
+          "ZW-QS-P0001",
+          "ZW-QS-P0002",
+          "ZW-QS-P0003",
+          "ZW-QS-P0004"
+        ],
+        "status": "RESEARCH_ONLY_CANDIDATE",
+        "volume_one": {
+          "edition": "Wikisource oldid 13706661",
+          "catalog_entries": 49,
+          "structural_candidates": 11
+        }
+      },
+      "volume_one": {
+        "total": 49,
+        "runtime": 11,
+        "annotation_pinned": 11,
+        "source": "oldid 13706661 (sha256 619818cc…)",
+        "status": "RESEARCH_ONLY",
+        "primary_table_lines_verified": 49
+      },
+      "timing_scope": {
+        "verses": [
+          "ZW-YS-01",
+          "ZW-YS-02",
+          "ZW-YS-03"
+        ],
+        "status": "RESEARCH_ONLY"
+      }
+    },
+    "yijing": {
+      "version": "research.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/yijing"
+    },
+    "liuyao": {
+      "version": "research.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/yijing"
+    },
+    "meihua": {
+      "version": "research.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/yijing"
+    },
+    "qimen": {
+      "version": "research.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/qimen"
+    },
+    "daliuren": {
+      "version": "liuren-zhinan-gates.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/liuren"
+    },
+    "xiaoliuren": {
+      "version": "research.v1",
+      "status": "RESEARCH_ONLY",
+      "source": "systems/liuren"
+    },
+    "qizheng-siyu": {
+      "version": null,
+      "status": "RESEARCH_ONLY",
+      "runtime": false
+    },
+    "tieban": {
+      "version": null,
+      "status": "RESEARCH_ONLY",
+      "runtime": false
+    },
+    "taiyi": {
+      "version": null,
+      "status": "RESEARCH_ONLY",
+      "runtime": false
+    },
+    "date-selection": {
+      "version": null,
+      "status": "RESEARCH_ONLY",
+      "runtime": false
+    },
+    "feng-shui": {
+      "version": null,
+      "status": "RESEARCH_ONLY",
+      "runtime": false
+    }
+  },
+  "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+  "classics_commit": "8aa712eefee69d635533bde233618cb8a938cad6",
+  "reference_commit": "dbc7118e45dac3077c44be655cd250b99d4e8bbc",
+  "engineering_baseline": "5717afa29ed13eb000615454ae5492231b8789f2",
+  "mcp_contract": "2025-06-18",
+  "cli_inherited_version": "3.0.0",
+  "skill_version": "local-first research workflow; source-pinned",
+  "test_node": "22.23.5",
+  "platforms": {
+    "macOS-arm64": "SCOPED",
+    "Windows": "N/A_USER_EXCLUDED",
+    "Linux": "N/A_USER_EXCLUDED"
+  },
+  "backup": "docs/backup/PRE-REFACTOR-BASELINE.json",
+  "rollback": "docs/backup/ROLLBACK.md",
+  "tested_source": "a006a46455eee01016ef82c0b8a06617ed66a844",
+  "ziwei_scoped_tested_source": "c8038bfb49bcac1e0f12544361459f3e6add9a0e",
+  "public_parity_source": "c8038bfb49bcac1e0f12544361459f3e6add9a0e",
+  "review": {
+    "registered_agent": "A006A46_REGISTERED_FIVE_SCOPED_CASES_FINAL_30_NOT_RUN",
+    "candidate_benchmark_rerun": "BENCHMARK_V1_30_IDS_EXECUTED_29_ON_3ffb4b2_INSTALL_M04_ADDED_LATER_Z05_DOUBLE_COUNTED_CORRECTED_SEE_BENCHMARK_README_20261201",
+    "professional": "NOT_RUN",
+    "independent_full_precision_luck": "WENZHEN_COMPATIBLE_MINUTE_BOUNDARY_PINNED_INDEPENDENT_SECOND_PATH_REGISTERED_SAME_MINUTE_CASES_DIFFER_9_84_AND_9_91_YEARS_PER_SECOND_EQUIVALENCE_FAIL",
+    "blocking_reasons": [
+      "最新候选真实注册NL全30题及第二客户端未验",
+      "核心古籍120组合及完整知识决策、领域观点与问事剩余条件未闭环",
+      "独立核心检索召回分母未冻结",
+      "逐秒起运等价FAIL（D1仅披露）",
+      "专业人审/底本校勘及两组同源裁决未执行"
+    ],
+    "audit_20261201_checkpoint22": "PARTIAL_ENGINEERING_PASS_NOT_PRODUCT_ACCEPTANCE"
+  },
+  "execution_status": "IN_PROGRESS",
+  "codex_20261201_candidate": {
+    "source": "3ffb4b2447631ec2ca50b1311aef5f2a4a7a6491",
+    "package_sha256": "2383d3aec02ca95610f0d05d9b02b2f63af0b662adbe2fcc80aa9ed9c191ff06",
+    "installation": "PASS_SCOPED_MAC",
+    "registered_baseline": "18_CALLS_WITH_FAILURES",
+    "registered_candidate_business": "NOT_RUN",
+    "professional_review": "NOT_RUN",
+    "windows_linux": "N/A",
+    "os_network_denied_cli_samples": "PASS_SCOPED_MAC"
+  },
+  "compare": {
+    "domain_comparison": "gateway/compare-domains.mjs",
+    "status": "RESEARCH_ONLY"
+  },
+  "web": {
+    "entry": "corplay serve",
+    "binding": "127.0.0.1",
+    "status": "SCOPED_LOCAL_TEST"
+  },
+  "knowledge_index": {
+    "engine": "SQLite FTS5",
+    "default": "memory",
+    "cache": "read_only_optional",
+    "licensed_segment_intake": "SCOPED_SYNTHETIC_TEST",
+    "pinned_offline_rebuild_rows": 2003
+  },
+  "installed_offline_source": "3dc02e9234026b01886709c5acda689ab3131862",
+  "handoff": {
+    "primary_agent": "Codex",
+    "next_agent": null,
+    "previous_agent": "ZCode",
+    "actual_start": "ACKNOWLEDGED",
+    "quota": "OBSERVED_BELOW_USAGE_STOP_THRESHOLD",
+    "previous_quota_observation": "2026-12-01 13:2x +08",
+    "previous_remaining_5h_percent": 51,
+    "previous_remaining_cycle_percent": 32,
+    "previous_checkpoint": "2dd6b8fa33e6ebb36ce65060523620f532aff6e3",
+    "tested_candidate": "a006a46455eee01016ef82c0b8a06617ed66a844"
+  },
+  "knowledge": {
+    "audit_pass1": "docs/knowledge/AUDIT-PASS1.json",
+    "adjudication": "docs/knowledge/DUPLICATE-ADJUDICATION-PASS2.jsonl",
+    "same_source_dossiers": "docs/knowledge/same-source-review/",
+    "human_decision": "PENDING",
+    "actual_card_and_rule_body_audit": "docs/wz-master/evidence/local-multisystem/codex-20261130-topic/card-audit.jsonl",
+    "pinned_cleaned_corpus_audit": "docs/wz-master/evidence/local-multisystem/codex-20261130-topic/corpus-audit.json"
+  },
+  "chain": {
+    "routing": "gateway/capabilities.mjs",
+    "classical_links": "gateway/classical-links.mjs",
+    "quote_layers": [
+      "data/quotes/meihua-juan1.json",
+      "data/quotes/daliuren-zhinan1.json",
+      "data/quotes/zhouyi.json",
+      "data/quotes/qimen-song.json",
+      "data/quotes/yuxia-liuke.json",
+      "data/quotes/ziwei-verses.json",
+      "data/quotes/meihua-juan2.json",
+      "data/quotes/yuanhai-officer.json",
+      "data/quotes/zengshan-yongshen.json"
+    ],
+    "evidence": "docs/wz-master/evidence/local-multisystem/codex-20261130-topic/",
+    "quote_layer_pending": [
+      "liuyao full Yongshen decision, vitality and counterevidence",
+      "ziwei palace passages for four unserved domains",
+      "further contextual themes per original task"
+    ],
+    "palace_domains": [
+      "career",
+      "wealth",
+      "soul/personality",
+      "marriage",
+      "children",
+      "parents"
+    ],
+    "liuyao_topics": [
+      "career",
+      "wealth",
+      "marriage",
+      "children",
+      "parents",
+      "siblings"
+    ],
+    "bazi_loop": [
+      "wang-seasonal",
+      "changsheng-month",
+      "roots-peers",
+      "zhenguan-pattern",
+      "qisha-*",
+      "caige",
+      "shishen",
+      "yuanhai-timing",
+      "tiaohou-lookup",
+      "bazi-integrated",
+      "xiji-conditional"
+    ],
+    "brightness": {
+      "layer": "data/quotes/ziwei-brightness.json",
+      "divergences": 0,
+      "agree": 168,
+      "calibers": [
+        "卷二七级总表",
+        "iztro六级",
+        "卷二落闲枚举"
+      ],
+      "status": "PASS_SCOPED_MAPPING_WITH_4_TRANSCRIPTION_CONFLICTS",
+      "superseded_comparison": "131 pseudo-divergences withdrawn; see zcode-20261130-brightness/comparison.json"
+    }
+  },
+  "local_install_evidence": "docs/wz-master/evidence/local-multisystem/codex-20261130-topic/installation-check.json",
+  "user_dispatch_20261201": {
+    "next_agent": "Codex",
+    "actual_start": "PENDING_USER",
+    "quota": "UNKNOWN",
+    "baseline": "2dd6b8fa33e6ebb36ce65060523620f532aff6e3",
+    "scope": "final business validation and knowledge decision completion",
+    "target_platform": "current macOS only",
+    "windows_linux": "N/A_USER_EXCLUDED",
+    "task": "docs/wz-master/CORPLAY-LOCAL-MULTISYSTEM-TASK.md"
+  },
+  "zcode_20261201_final_candidate": {
+    "source": "a006a46455eee01016ef82c0b8a06617ed66a844",
+    "package_sha256": "6b9356473e9ca123f5347fcba46a1b998119a906e8e9f584146c0c9ea1ea200c",
+    "prefix": "/tmp/corplay-zcode-20261201/final/candidate-a006a46",
+    "doctor": "PASS",
+    "b01_fingerprint_repinned": "analysis_sha256=9e99cfdb23d9446f6261f233768f99f11c17c9c4c5a8a11c55c7ac86c21d3d42;facts=49fddb85不变;core=f332c3b88cbdf9517932889b260069d65b09859224de71dbf18791d1de03e0c6（含D1局限披露行）",
+    "integral_acceptance": {
+      "web_browser": "PASS（真实浏览器提交B01样本：四柱/三观察/继续阅读/导出证据包 corplay-evidence.json；截图 corplay-final-web-b01.png）",
+      "web_export_verify": "PASS（verifyEvidencePack valid:true，86记录，identity 与安装一致）",
+      "cli_same_sample": "PASS（CLI identity/observations 与 stdio 全等）",
+      "mcp_stdio_same_entry": "PASS（registered-entry-b01 指纹一致）",
+      "registered_mcp_target": "corplay_wz_master_001 已回读指向 /tmp/corplay-zcode-20261201/final/candidate-a006a46/corplay-3.0.0/gateway/mcp-stdio.mjs（旧前缀保留，回滚即改回）",
+      "real_registered_client_nl": "NOT_RUN（须用户重启客户端加载新注册；最小操作见最终报告）"
+    },
+    "rectification_20261201": {
+      "benchmark_30_ids": "30/30 题实跑（M04 本轮补跑：Agent 不调工具追问+产品 E_DIVINATION_INPUT；Z05 一题两子例）",
+      "qiyun_statistics": "250.920秒=8个方向与节名均相同样本最大端到端差；两同分钟例独立口径 2033-12-02/2034-01-03（差约9.84/9.91年）；秒级等价 FAIL 维持",
+      "compare_agreement": "证据级 consistent/divergent（basis 指明依据与方向）+ insufficient 指名缺据；正反差分测试锁定",
+      "citation_lock_check": "12/12 规则引用与 knowledge-lock 一致（citation-lock-verification.json）"
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+  "id": "B08",
+  "prompt": "想试一试1986年2月4日18点北京出生的男命，按北京时间，立春前后对八字有什么实际影响？",
+  "tool": "corplay_paipan",
+  "args": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "1986-02-04T18:00:00",
+    "time_precision": "minute",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 116.41,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "wenzhen.paipan.v1",
+      "status": "ok",
+      "engine": {
+        "name": "bazi-offline",
+        "version": "1.3.6",
+        "fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283"
+      },
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1986-02-04T18:00:00",
+        "time_precision": "minute",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 116.41,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts": {
+        "pillars": [
+          {
+            "pos": "year",
+            "gz": "丙寅",
+            "gan": "丙",
+            "zhi": "寅",
+            "ss": "正印",
+            "cg": [
+              "甲",
+              "丙",
+              "戊"
+            ],
+            "cgss": [
+              "正官",
+              "正印",
+              "劫财"
+            ],
+            "changSheng": "死",
+            "ziZuo": "长生",
+            "nayin": "炉中火",
+            "kongWang": "戌亥",
+            "shensha": [
+              "月德贵人",
+              "福星贵人",
+              "德秀贵人",
+              "国印贵人",
+              "亡神"
+            ]
+          },
+          {
+            "pos": "month",
+            "gz": "庚寅",
+            "gan": "庚",
+            "zhi": "寅",
+            "ss": "伤官",
+            "cg": [
+              "甲",
+              "丙",
+              "戊"
+            ],
+            "cgss": [
+              "正官",
+              "正印",
+              "劫财"
+            ],
+            "changSheng": "死",
+            "ziZuo": "绝",
+            "nayin": "松柏木",
+            "kongWang": "午未",
+            "shensha": [
+              "福星贵人",
+              "国印贵人",
+              "学堂",
+              "亡神"
+            ]
+          },
+          {
+            "pos": "day",
+            "gz": "己卯",
+            "gan": "己",
+            "zhi": "卯",
+            "ss": "元男",
+            "cg": [
+              "乙"
+            ],
+            "cgss": [
+              "七杀"
+            ],
+            "changSheng": "病",
+            "ziZuo": "病",
+            "nayin": "城头土",
+            "kongWang": "申酉",
+            "shensha": [
+              "太极贵人",
+              "桃花",
+              "九丑日"
+            ]
+          },
+          {
+            "pos": "hour",
+            "gz": "癸酉",
+            "gan": "癸",
+            "zhi": "酉",
+            "ss": "偏财",
+            "cg": [
+              "辛"
+            ],
+            "cgss": [
+              "食神"
+            ],
+            "changSheng": "长生",
+            "ziZuo": "病",
+            "nayin": "剑锋金",
+            "kongWang": "戌亥",
+            "shensha": [
+              "天乙贵人",
+              "太极贵人",
+              "文昌贵人",
+              "德秀贵人",
+              "天厨贵人",
+              "童子煞",
+              "金神",
+              "元辰",
+              "空亡"
+            ]
+          }
+        ],
+        "yun": {
+          "direction": "forward",
+          "start": {
+            "y": 1995,
+            "m": 11,
+            "d": 30,
+            "h": 18,
+            "mi": 16,
+            "s": 0,
+            "basis": "三天一年",
+            "age": {
+              "y": 9,
+              "m": 9,
+              "d": 26
+            },
+            "jieqi": {
+              "name": "惊蛰",
+              "at": {
+                "y": 1986,
+                "m": 3,
+                "d": 6,
+                "h": 5,
+                "mi": 12,
+                "s": 8
+              }
+            },
+            "daysToJie": 29.47
+          },
+          "jiaoYun": "逢乙、庚年 立冬后22天 交大运",
+          "dayun": [
+            {
+              "startAge": 9,
+              "endAge": 19,
+              "gz": "辛卯",
+              "ss": "食神",
+              "ssZhi": "七杀",
+              "startAt": {
+                "y": 1995,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 19,
+              "endAge": 29,
+              "gz": "壬辰",
+              "ss": "正财",
+              "ssZhi": "劫财",
+              "startAt": {
+                "y": 2005,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 29,
+              "endAge": 39,
+              "gz": "癸巳",
+              "ss": "偏财",
+              "ssZhi": "正印",
+              "startAt": {
+                "y": 2015,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 39,
+              "endAge": 49,
+              "gz": "甲午",
+              "ss": "正官",
+              "ssZhi": "偏印",
+              "startAt": {
+                "y": 2025,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 49,
+              "endAge": 59,
+              "gz": "乙未",
+              "ss": "七杀",
+              "ssZhi": "比肩",
+              "startAt": {
+                "y": 2035,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 59,
+              "endAge": 69,
+              "gz": "丙申",
+              "ss": "正印",
+              "ssZhi": "伤官",
+              "startAt": {
+                "y": 2045,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 69,
+              "endAge": 79,
+              "gz": "丁酉",
+              "ss": "偏印",
+              "ssZhi": "食神",
+              "startAt": {
+                "y": 2055,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 79,
+              "endAge": 89,
+              "gz": "戊戌",
+              "ss": "劫财",
+              "ssZhi": "劫财",
+              "startAt": {
+                "y": 2065,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 89,
+              "endAge": 99,
+              "gz": "己亥",
+              "ss": "比肩",
+              "ssZhi": "正财",
+              "startAt": {
+                "y": 2075,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 99,
+              "endAge": 109,
+              "gz": "庚子",
+              "ss": "伤官",
+              "ssZhi": "偏财",
+              "startAt": {
+                "y": 2085,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 109,
+              "endAge": 119,
+              "gz": "辛丑",
+              "ss": "食神",
+              "ssZhi": "比肩",
+              "startAt": {
+                "y": 2095,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            },
+            {
+              "startAge": 119,
+              "endAge": 129,
+              "gz": "壬寅",
+              "ss": "正财",
+              "ssZhi": "正官",
+              "startAt": {
+                "y": 2105,
+                "m": 11,
+                "d": 30,
+                "h": 18,
+                "mi": 16,
+                "s": 0
+              }
+            }
+          ],
+          "xiaoyun": [
+            {
+              "year": 1986,
+              "gz": "甲戌"
+            },
+            {
+              "year": 1987,
+              "gz": "乙亥"
+            },
+            {
+              "year": 1988,
+              "gz": "丙子"
+            },
+            {
+              "year": 1989,
+              "gz": "丁丑"
+            },
+            {
+              "year": 1990,
+              "gz": "戊寅"
+            },
+            {
+              "year": 1991,
+              "gz": "己卯"
+            },
+            {
+              "year": 1992,
+              "gz": "庚辰"
+            },
+            {
+              "year": 1993,
+              "gz": "辛巳"
+            },
+            {
+              "year": 1994,
+              "gz": "壬午"
+            },
+            {
+              "year": 1995,
+              "gz": "癸未"
+            }
+          ],
+          "caveats": [
+            "起运按三天折一年，折算保留到秒；跨年份与站点秒级口径仍需扩大样本复核",
+            "大运岁数按起运年数取整给整岁区间，不同流派虚岁/周岁口径可能相差 1 岁",
+            "交运文本「逢X、Y年」中的 Y 取 X 之天干五合对宫干（站点口径不可见，仅作检索提示），精确交脱时刻以 start 为准",
+            "交运「节气后N天」由交运起始时刻查真实节气表并向下取整，跨节气源仍需复核"
+          ]
+        },
+        "extras": {
+          "taiyuan": {
+            "gz": "辛巳",
+            "nayin": "白蜡金"
+          },
+          "taixi": {
+            "gz": "甲戌",
+            "nayin": "山头火"
+          },
+          "minggong": {
+            "gz": "甲午",
+            "nayin": "沙中金"
+          },
+          "shenggong": {
+            "gz": "庚子",
+            "nayin": "壁上土"
+          },
+          "minggua": null,
+          "chengGu": null,
+          "rysl": {
+            "value": "戊",
+            "school": "zipingzhenquan",
+            "source": "data/rules/05-人元司令-6家.json#1《子平真诠》分日诀：",
+            "daysAfterJie": 0.29,
+            "segmentDays": 7,
+            "note": ""
+          },
+          "jieqiText": "出生于立春后0天6小时52分",
+          "term": {
+            "jie": {
+              "name": "立春",
+              "at": {
+                "y": 1986,
+                "m": 2,
+                "d": 4,
+                "h": 11,
+                "mi": 7,
+                "s": 42
+              }
+            },
+            "zhongqi": {
+              "name": "大寒",
+              "at": {
+                "y": 1986,
+                "m": 1,
+                "d": 20,
+                "h": 16,
+                "mi": 46,
+                "s": 12
+              }
+            },
+            "daysAfterJie": 0.29,
+            "yueJiang": "子"
+          },
+          "status": {
+            "code": "PARTIAL",
+            "taiyuan": "VERIFIED",
+            "taixi": "UNVERIFIED",
+            "minggong": "VERIFIED",
+            "shenggong": "VERIFIED",
+            "rysl": "VERIFIED",
+            "notes": [
+              "胎元＝月干进一、月支进三（《三命通会》），与样例丁卯一致",
+              "胎息＝日干五合＋日支六合，仅 1 例（丙寅→辛亥）复核，故标 UNVERIFIED（SOURCES #22）",
+              "命宫/身宫采用问真冻结144盘观测口径：子=0，命宫支=(5 - 月支序 - 时支序) mod 12，身宫支=(1 + 月支序 + 时支序) mod 12；宫干取五虎遁",
+              "144盘覆盖2020年男命12月支×12时支，不能外推其他年份/性别的完整宫位一致；此公式未获独立古籍页证，不与古籍月将法混同",
+              "天文参考月将取自最近中气「大寒」之宫，不参与命宫/身宫",
+              "契约 §3.11 的 minggua / chengGu 无本地规则表，未实现（不臆造）"
+            ]
+          }
+        },
+        "resolved": {
+          "civil": {
+            "y": 1986,
+            "m": 2,
+            "d": 4,
+            "h": 18,
+            "mi": 0,
+            "s": 0
+          },
+          "trueSolar": {
+            "y": 1986,
+            "m": 2,
+            "d": 4,
+            "h": 18,
+            "mi": 0,
+            "s": 0
+          },
+          "offsetSec": 0,
+          "steps": [
+            {
+              "name": "skipped",
+              "deltaSec": 0,
+              "note": "truesolar=false",
+              "skipped": "truesolar=false",
+              "prov": {
+                "value": 0,
+                "rule": "TS-跳过修正",
+                "source": "入参 truesolar=false（docs/CONTRACT.md §2）",
+                "basis": "用户关闭真太阳时：原样返回民用墙钟，不做经度/均时差修正"
+              }
+            }
+          ],
+          "lunar": {
+            "y": 1985,
+            "m": 12,
+            "d": 26,
+            "isLeap": false,
+            "cnm": "腊",
+            "cnd": "廿六",
+            "cnYear": "一九八五年"
+          },
+          "jieqi": {
+            "prev": {
+              "name": "立春",
+              "at": {
+                "y": 1986,
+                "m": 2,
+                "d": 4,
+                "h": 11,
+                "mi": 7,
+                "s": 42
+              },
+              "atText": "1986-02-04 11:07:42",
+              "idx": 2066
+            },
+            "next": {
+              "name": "雨水",
+              "at": {
+                "y": 1986,
+                "m": 2,
+                "d": 19,
+                "h": 6,
+                "mi": 57,
+                "s": 31
+              },
+              "atText": "1986-02-19 06:57:31",
+              "idx": 2067
+            }
+          },
+          "dayBoundary": {
+            "lateZi": false,
+            "applied": false,
+            "note": "真太阳时 1986-02-04 18:00:00 不在 23:00–24:00，日柱按当日 1986-02-04 计（lateZi 不参与）"
+          },
+          "notes": [
+            "公历 1986-02-04 18:00:00 直用（真太阳时修正由 src/input/truesolar.js 负责）",
+            "真太阳时已关闭：civil 直接作为与节气比较的墙钟",
+            "节气比较按分钟粒度（D1）"
+          ]
+        },
+        "provenance": {
+          "derive": {
+            "ss": {
+              "value": "十神取法（以日干为我）",
+              "rule": "SS-十神",
+              "source": "子平十神法（docs/SOURCES.md #10）",
+              "basis": "同我=比劫、我生=食伤、我克=财、克我=官杀、生我=印绶；同阴阳取偏、异阴阳取正；日柱为日主/元男/元女"
+            },
+            "cg": {
+              "value": "地支藏干表",
+              "rule": "CG-地支藏干",
+              "source": "data/rules/07-地支藏干默认.json（子平通说，docs/SOURCES.md #11）",
+              "basis": "本气/中气/余气按数据给定顺序"
+            },
+            "cgss": {
+              "value": "副星（藏干十神）",
+              "rule": "SS-副星",
+              "source": "子平十神法（docs/SOURCES.md #10）",
+              "basis": "各藏干对日干取十神，顺序同藏干"
+            },
+            "changSheng": {
+              "value": "十二长生（星运）",
+              "rule": "CS-十二长生",
+              "source": "《三命通会》十二长生（docs/SOURCES.md #12）",
+              "basis": "甲亥乙午丙寅丁酉戊寅己酉庚巳辛子壬申癸卯起长生，阳顺阴逆；以日干查四支"
+            },
+            "ziZuo": {
+              "value": "自坐",
+              "rule": "CS-自坐",
+              "source": "《三命通会》十二长生（docs/SOURCES.md #12）",
+              "basis": "本柱天干对本柱地支取长生位"
+            },
+            "kongWang": {
+              "value": "旬空",
+              "rule": "KW-旬空",
+              "source": "六十甲子旬空（docs/SOURCES.md #13）",
+              "basis": "甲子旬空戌亥、甲戌旬空申酉、甲申旬空午未、甲午旬空辰巳、甲辰旬空寅卯、甲寅旬空子丑；年柱法 byYear、日柱法 byDay 各算"
+            },
+            "nayin": {
+              "value": "六十甲子纳音",
+              "rule": "NY-纳音",
+              "source": "《三命通会》纳音（docs/SOURCES.md #14）",
+              "basis": "六十甲子每两柱共一纳音，按序号除以二取表"
+            },
+            "counts": {
+              "value": "五行/阴阳个数",
+              "rule": "CT-计数",
+              "source": "本站口径（docs/CONTRACT.md §3.7 counts）",
+              "basis": "wx/yy 计天干与地支本气；wxCang/yyCang 计天干与全部藏干"
+            }
+          },
+          "year": {
+            "value": "丙寅",
+            "rule": "GZ-年柱·立春换年",
+            "source": "干支纪年（以节气立春为界）",
+            "basis": "立春时刻（分钟粒度）之前属上一年，之后属本年；真太阳时 1986-02-04 18:00:00 已过 1986 年立春（分钟粒度，D1）→ 丙寅"
+          },
+          "month": {
+            "value": "庚寅",
+            "rule": "GZ-月柱·五虎遁",
+            "source": "渊海子平·五虎遁月法",
+            "basis": "甲己之年丙作首，乙庚之岁戊为头，丙辛必定寻庚起，丁壬壬位顺行流，戊癸之年何处觅，甲寅之上好追求；「立春」定月支 寅，五虎遁自年干 丙 → 庚寅"
+          },
+          "day": {
+            "value": "己卯",
+            "rule": "GZ-日柱·连续纪日",
+            "source": "干支纪日（锚点 1990-01-01=丙寅，实测 T0007）",
+            "basis": "真太阳时 1986-02-04 18:00:00 的 epochDay=5878 → 己卯"
+          },
+          "hour": {
+            "value": "癸酉",
+            "rule": "GZ-时柱·五鼠遁",
+            "source": "渊海子平·五鼠遁时法",
+            "basis": "甲己还加甲，乙庚丙作初，丙辛从戊起，丁壬庚子居，戊癸何方发，壬子是真途；真太阳时 18:00 → 时支 酉，五鼠遁自日柱之干 己 → 癸酉"
+          },
+          "jieqi": {
+            "value": "立春 → 雨水",
+            "rule": "JQ-节气定位",
+            "source": "节气表 data/jieqi/jieqi-1900-2100.json（lunar-js）",
+            "basis": "termAt 二分定位：分钟键 ≤ 出生真太阳时的最后一个节气为 prev，其后一个为 next（D1）"
+          },
+          "dayBoundary": {
+            "value": false,
+            "rule": "DB-日界",
+            "source": "本站口径（docs/DECISIONS.md D4，黄金集 T0002/T0004/T0020/T0021 夹逼）",
+            "basis": "lateZi=false：23:00 起日柱进次日，时干随进后的日干起五鼠遁"
+          },
+          "trueSolar": [
+            {
+              "value": 0,
+              "rule": "TS-跳过修正",
+              "source": "入参 truesolar=false（docs/CONTRACT.md §2）",
+              "basis": "用户关闭真太阳时：原样返回民用墙钟，不做经度/均时差修正"
+            }
+          ],
+          "shensha": {
+            "value": "55 条",
+            "rule": "SS-神煞（78 条查法）",
+            "source": "data/rules/02-神煞查法-78条.json（《渊海子平》《三命通会》）",
+            "basis": "起算位（main）取值、查找位（tags）比对；同一神煞多查法并存（D7），全部输出"
+          },
+          "relations": {
+            "value": "3 条",
+            "rule": "REL-干支关系",
+            "source": "data/rules/04-干支关系-87条.json（《渊海子平》《三命通会》）",
+            "basis": "四柱天干两两、地支逐组比对；三合/三会/三刑成局后抑制碎关系"
+          },
+          "yun": {
+            "direction": {
+              "value": "forward",
+              "rule": "YUN-大运顺逆",
+              "source": "《渊海子平·论大运》（阳男阴女顺排，阴男阳女逆排）",
+              "basis": "以年干阴阳与性别定顺逆"
+            },
+            "start": {
+              "value": "三天一年",
+              "rule": "YUN-起运·三天折一年",
+              "source": "古法起运（三天折一年、一天折四月、一时辰折十天）",
+              "basis": "顺排数至下一节、逆排数自前一节，按 1 日=120 日龄折算；顺排数至惊蛰 29.47 天 → 折 9年9月26天"
+            },
+            "jiaoYun": {
+              "value": "逢乙、庚年 立冬后22天 交大运",
+              "rule": "YUN-交运文本",
+              "source": "站点表达形式（docs/SOURCES.md #19）",
+              "basis": "「逢X、Y年 节气名后N天 交大运」，X=交运年年干，Y=X 之五合对宫干；交运年 1995 年干 乙、五合 庚，距立冬 22 天"
+            },
+            "dayun": {
+              "value": "自 庚寅 起 顺排 12 步",
+              "rule": "YUN-大运十二步",
+              "source": "《渊海子平·论大运》（自月柱起，顺逆各十二步，一步十年）",
+              "basis": "以月柱为起点按六十甲子顺/逆推"
+            },
+            "xiaoyun": {
+              "value": "自 癸酉 起 顺排 10 步（童限，至交首运年止）",
+              "rule": "YUN-小运",
+              "source": "《三命通会·论小运》（自时柱起，顺逆一年一柱；童限未交大运专用此法）",
+              "basis": "以时柱为起点按六十甲子顺/逆推，一年一柱；child 只排童限（出生年 → 交首运年，含），full 排 110 柱；本盘 1986–1995 共 10 步"
+            }
+          },
+          "extras": {
+            "taiyuan": {
+              "value": "辛巳",
+              "rule": "EX-胎元",
+              "source": "《三命通会·论胎元》（月干进一、月支进三）",
+              "basis": "以月柱为基，干进一位、支进三位"
+            },
+            "taixi": {
+              "value": "甲戌",
+              "rule": "EX-胎息",
+              "source": "古法胎息（日干五合 + 日支六合）",
+              "basis": "日干取五合之干、日支取六合之支"
+            },
+            "minggong": {
+              "value": "甲午",
+              "rule": "EX-命宫",
+              "source": "问真 getbasebz8.php 冻结观测（data/wenzhen/命宫身宫-144盘.json；非独立古籍公式核验）",
+              "basis": "子=0…亥=11；命宫支=(5 - 节气月支序 - 时支序) mod 12；干以五虎遁自年干起"
+            },
+            "shenggong": {
+              "value": "庚子",
+              "rule": "EX-身宫",
+              "source": "问真 getbasebz8.php 冻结观测（data/wenzhen/命宫身宫-144盘.json；非独立古籍公式核验）",
+              "basis": "子=0…亥=11；身宫支=(1 + 节气月支序 + 时支序) mod 12；干以五虎遁自年干起"
+            },
+            "rysl": {
+              "value": "戊",
+              "rule": "05-人元司令·子平真诠分日诀",
+              "source": "data/rules/05-人元司令-6家.json#1《子平真诠》分日诀：",
+              "basis": "寅月按交节后天数 0.29 日落段"
+            }
+          }
+        }
+      },
+      "warnings": [],
+      "caveats": [
+        "公历 1986-02-04 18:00:00 直用（真太阳时修正由 src/input/truesolar.js 负责）",
+        "真太阳时已关闭：civil 直接作为与节气比较的墙钟",
+        "节气比较按分钟粒度（D1）",
+        "D1：节气判定按分钟粒度（minuteKey，与节气分钟相等即算入节后），秒不参与比较",
+        "D2：节气比较的框＝真太阳时墙钟 1986-02-04 18:00:00（与 lunar-js 节气表墙钟比较），不是绝对时刻",
+        "调用方传入的 trueSolar 与 civil 相同（1986-02-04 18:00:00）：本次未做真太阳时修正",
+        "真太阳时 1986-02-04 18:00:00 不在 23:00–24:00，日柱按当日 1986-02-04 计（lateZi 不参与）",
+        "年柱以立春为界：真太阳时 1986-02-04 18:00 已过 1986 年立春（分钟粒度）→ 丙寅；月柱由「立春」定月支 寅、五虎遁自年干 丙 → 庚寅",
+        "D3：lunar-js 口径下 2024 立春为 16:27:07，与站点 App 记录的 16:26:53 相差约 14 秒；需要逐例对齐时改用 jieqiSource=wz。",
+        "起运按三天折一年，折算保留到秒；跨年份与站点秒级口径仍需扩大样本复核",
+        "大运岁数按起运年数取整给整岁区间，不同流派虚岁/周岁口径可能相差 1 岁",
+        "交运文本「逢X、Y年」中的 Y 取 X 之天干五合对宫干（站点口径不可见，仅作检索提示），精确交脱时刻以 start 为准",
+        "交运「节气后N天」由交运起始时刻查真实节气表并向下取整，跨节气源仍需复核",
+        "胎元＝月干进一、月支进三（《三命通会》），与样例丁卯一致",
+        "胎息＝日干五合＋日支六合，仅 1 例（丙寅→辛亥）复核，故标 UNVERIFIED（SOURCES #22）",
+        "命宫/身宫采用问真冻结144盘观测口径：子=0，命宫支=(5 - 月支序 - 时支序) mod 12，身宫支=(1 + 月支序 + 时支序) mod 12；宫干取五虎遁",
+        "144盘覆盖2020年男命12月支×12时支，不能外推其他年份/性别的完整宫位一致；此公式未获独立古籍页证，不与古籍月将法混同",
+        "天文参考月将取自最近中气「大寒」之宫，不参与命宫/身宫",
+        "契约 §3.11 的 minggua / chengGu 无本地规则表，未实现（不臆造）",
+        "D6：格局按「透干>藏干、本气>中气>余气」序判据（order-based），不使用五行能量百分比；喜忌只给调候用神，不做力量评分。",
+        "data/classics 下 JSON 数量 1 ≠ 台账 10"
+      ],
+      "scope": {
+        "status": "mvp",
+        "parity_reference": "144 frozen 2020 male cases plus 52 public synthetic multi-year/sex/boundary observations; coverage limited to frozen fields",
+        "start_second_validation": "computed_not_independently_verified",
+        "full_product_release": false,
+        "timezone": "fixed UTC+08, not historical DST/IANA",
+        "traditional_interpretation_validated": false
+      }
+    },
+    "text": "{\"api_version\":\"wenzhen.paipan.v1\",\"status\":\"ok\",\"engine\":{\"name\":\"bazi-offline\",\"version\":\"1.3.6\",\"fingerprint\":\"5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283\"},\"input\":{\"api_version\":\"wenzhen.paipan.v1\",\"calendar\":\"solar\",\"birth_datetime\":\"1986-02-04T18:00:00\",\"time_precision\":\"minute\",\"sex\":\"male\",\"timezone_offset_minutes\":480,\"longitude\":116.41,\"true_solar_time\":\"off\",\"late_zi\":\"off\",\"jieqi_source\":\"lunar-js\",\"ref_year\":2026},\"facts\":{\"pillars\":[{\"pos\":\"year\",\"gz\":\"丙寅\",\"gan\":\"丙\",\"zhi\":\"寅\",\"ss\":\"正印\",\"cg\":[\"甲\",\"丙\",\"戊\"],\"cgss\":[\"正官\",\"正印\",\"劫财\"],\"changSheng\":\"死\",\"ziZuo\":\"长生\",\"nayin\":\"炉中火\",\"kongWang\":\"戌亥\",\"shensha\":[\"月德贵人\",\"福星贵人\",\"德秀贵人\",\"国印贵人\",\"亡神\"]},{\"pos\":\"month\",\"gz\":\"庚寅\",\"gan\":\"庚\",\"zhi\":\"寅\",\"ss\":\"伤官\",\"cg\":[\"甲\",\"丙\",\"戊\"],\"cgss\":[\"正官\",\"正印\",\"劫财\"],\"changSheng\":\"死\",\"ziZuo\":\"绝\",\"nayin\":\"松柏木\",\"kongWang\":\"午未\",\"shensha\":[\"福星贵人\",\"国印贵人\",\"学堂\",\"亡神\"]},{\"pos\":\"day\",\"gz\":\"己卯\",\"gan\":\"己\",\"zhi\":\"卯\",\"ss\":\"元男\",\"cg\":[\"乙\"],\"cgss\":[\"七杀\"],\"changSheng\":\"病\",\"ziZuo\":\"病\",\"nayin\":\"城头土\",\"kongWang\":\"申酉\",\"shensha\":[\"太极贵人\",\"桃花\",\"九丑日\"]},{\"pos\":\"hour\",\"gz\":\"癸酉\",\"gan\":\"癸\",\"zhi\":\"酉\",\"ss\":\"偏财\",\"cg\":[\"辛\"],\"cgss\":[\"食神\"],\"changSheng\":\"长生\",\"ziZuo\":\"病\",\"nayin\":\"剑锋金\",\"kongWang\":\"戌亥\",\"shensha\":[\"天乙贵人\",\"太极贵人\",\"文昌贵人\",\"德秀贵人\",\"天厨贵人\",\"童子煞\",\"金神\",\"元辰\",\"空亡\"]}],\"yun\":{\"direction\":\"forward\",\"start\":{\"y\":1995,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0,\"basis\":\"三天一年\",\"age\":{\"y\":9,\"m\":9,\"d\":26},\"jieqi\":{\"name\":\"惊蛰\",\"at\":{\"y\":1986,\"m\":3,\"d\":6,\"h\":5,\"mi\":12,\"s\":8}},\"daysToJie\":29.47},\"jiaoYun\":\"逢乙、庚年 立冬后22天 交大运\",\"dayun\":[{\"startAge\":9,\"endAge\":19,\"gz\":\"辛卯\",\"ss\":\"食神\",\"ssZhi\":\"七杀\",\"startAt\":{\"y\":1995,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":19,\"endAge\":29,\"gz\":\"壬辰\",\"ss\":\"正财\",\"ssZhi\":\"劫财\",\"startAt\":{\"y\":2005,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":29,\"endAge\":39,\"gz\":\"癸巳\",\"ss\":\"偏财\",\"ssZhi\":\"正印\",\"startAt\":{\"y\":2015,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":39,\"endAge\":49,\"gz\":\"甲午\",\"ss\":\"正官\",\"ssZhi\":\"偏印\",\"startAt\":{\"y\":2025,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":49,\"endAge\":59,\"gz\":\"乙未\",\"ss\":\"七杀\",\"ssZhi\":\"比肩\",\"startAt\":{\"y\":2035,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":59,\"endAge\":69,\"gz\":\"丙申\",\"ss\":\"正印\",\"ssZhi\":\"伤官\",\"startAt\":{\"y\":2045,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":69,\"endAge\":79,\"gz\":\"丁酉\",\"ss\":\"偏印\",\"ssZhi\":\"食神\",\"startAt\":{\"y\":2055,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":79,\"endAge\":89,\"gz\":\"戊戌\",\"ss\":\"劫财\",\"ssZhi\":\"劫财\",\"startAt\":{\"y\":2065,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":89,\"endAge\":99,\"gz\":\"己亥\",\"ss\":\"比肩\",\"ssZhi\":\"正财\",\"startAt\":{\"y\":2075,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":99,\"endAge\":109,\"gz\":\"庚子\",\"ss\":\"伤官\",\"ssZhi\":\"偏财\",\"startAt\":{\"y\":2085,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":109,\"endAge\":119,\"gz\":\"辛丑\",\"ss\":\"食神\",\"ssZhi\":\"比肩\",\"startAt\":{\"y\":2095,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}},{\"startAge\":119,\"endAge\":129,\"gz\":\"壬寅\",\"ss\":\"正财\",\"ssZhi\":\"正官\",\"startAt\":{\"y\":2105,\"m\":11,\"d\":30,\"h\":18,\"mi\":16,\"s\":0}}],\"xiaoyun\":[{\"year\":1986,\"gz\":\"甲戌\"},{\"year\":1987,\"gz\":\"乙亥\"},{\"year\":1988,\"gz\":\"丙子\"},{\"year\":1989,\"gz\":\"丁丑\"},{\"year\":1990,\"gz\":\"戊寅\"},{\"year\":1991,\"gz\":\"己卯\"},{\"year\":1992,\"gz\":\"庚辰\"},{\"year\":1993,\"gz\":\"辛巳\"},{\"year\":1994,\"gz\":\"壬午\"},{\"year\":1995,\"gz\":\"癸未\"}],\"caveats\":[\"起运按三天折一年，折算保留到秒；跨年份与站点秒级口径仍需扩大样本复核\",\"大运岁数按起运年数取整给整岁区间，不同流派虚岁/周岁口径可能相差 1 岁\",\"交运文本「逢X、Y年」中的 Y 取 X 之天干五合对宫干（站点口径不可见，仅作检索提示），精确交脱时刻以 start 为准\",\"交运「节气后N天」由交运起始时刻查真实节气表并向下取整，跨节气源仍需复核\"]},\"extras\":{\"taiyuan\":{\"gz\":\"辛巳\",\"nayin\":\"白蜡金\"},\"taixi\":{\"gz\":\"甲戌\",\"nayin\":\"山头火\"},\"minggong\":{\"gz\":\"甲午\",\"nayin\":\"沙中金\"},\"shenggong\":{\"gz\":\"庚子\",\"nayin\":\"壁上土\"},\"minggua\":null,\"chengGu\":null,\"rysl\":{\"value\":\"戊\",\"school\":\"zipingzhenquan\",\"source\":\"data/rules/05-人元司令-6家.json#1《子平真诠》分日诀：\",\"daysAfterJie\":0.29,\"segmentDays\":7,\"note\":\"\"},\"jieqiText\":\"出生于立春后0天6小时52分\",\"term\":{\"jie\":{\"name\":\"立春\",\"at\":{\"y\":1986,\"m\":2,\"d\":4,\"h\":11,\"mi\":7,\"s\":42}},\"zhongqi\":{\"name\":\"大寒\",\"at\":{\"y\":1986,\"m\":1,\"d\":20,\"h\":16,\"mi\":46,\"s\":12}},\"daysAfterJie\":0.29,\"yueJiang\":\"子\"},\"status\":{\"code\":\"PARTIAL\",\"taiyuan\":\"VERIFIED\",\"taixi\":\"UNVERIFIED\",\"minggong\":\"VERIFIED\",\"shenggong\":\"VERIFIED\",\"rysl\":\"VERIFIED\",\"notes\":[\"胎元＝月干进一、月支进三（《三命通会》），与样例丁卯一致\",\"胎息＝日干五合＋日支六合，仅 1 例（丙寅→辛亥）复核，故标 UNVERIFIED（SOURCES #22）\",\"命宫/身宫采用问真冻结144盘观测口径：子=0，命宫支=(5 - 月支序 - 时支序) mod 12，身宫支=(1 + 月支序 + 时支序) mod 12；宫干取五虎遁\",\"144盘覆盖2020年男命12月支×12时支，不能外推其他年份/性别的完整宫位一致；此公式未获独立古籍页证，不与古籍月将法混同\",\"天文参考月将取自最近中气「大寒」之宫，不参与命宫/身宫\",\"契约 §3.11 的 minggua / chengGu 无本地规则表，未实现（不臆造）\"]}},\"resolved\":{\"civil\":{\"y\":1986,\"m\":2,\"d\":4,\"h\":18,\"mi\":0,\"s\":0},\"trueSolar\":{\"y\":1986,\"m\":2,\"d\":4,\"h\":18,\"mi\":0,\"s\":0},\"offsetSec\":0,\"steps\":[{\"name\":\"skipped\",\"deltaSec\":0,\"note\":\"truesolar=false\",\"skipped\":\"truesolar=false\",\"prov\":{\"value\":0,\"rule\":\"TS-跳过修正\",\"source\":\"入参 truesolar=false（docs/CONTRACT.md §2）\",\"basis\":\"用户关闭真太阳时：原样返回民用墙钟，不做经度/均时差修正\"}}],\"lunar\":{\"y\":1985,\"m\":12,\"d\":26,\"isLeap\":false,\"cnm\":\"腊\",\"cnd\":\"廿六\",\"cnYear\":\"一九八五年\"},\"jieqi\":{\"prev\":{\"name\":\"立春\",\"at\":{\"y\":1986,\"m\":2,\"d\":4,\"h\":11,\"mi\":7,\"s\":42},\"atText\":\"1986-02-04 11:07:42\",\"idx\":2066},\"next\":{\"name\":\"雨水\",\"at\":{\"y\":1986,\"m\":2,\"d\":19,\"h\":6,\"mi\":57,\"s\":31},\"atText\":\"1986-02-19 06:57:31\",\"idx\":2067}},\"dayBoundary\":{\"lateZi\":false,\"applied\":false,\"note\":\"真太阳时 1986-02-04 18:00:00 不在 23:00–24:00，日柱按当日 1986-02-04 计（lateZi 不参与）\"},\"notes\":[\"公历 1986-02-04 18:00:00 直用（真太阳时修正由 src/input/truesolar.js 负责）\",\"真太阳时已关闭：civil 直接作为与节气比较的墙钟\",\"节气比较按分钟粒度（D1）\"]},\"provenance\":{\"derive\":{\"ss\":{\"value\":\"十神取法（以日干为我）\",\"rule\":\"SS-十神\",\"source\":\"子平十神法（docs/SOURCES.md #10）\",\"basis\":\"同我=比劫、我生=食伤、我克=财、克我=官杀、生我=印绶；同阴阳取偏、异阴阳取正；日柱为日主/元男/元女\"},\"cg\":{\"value\":\"地支藏干表\",\"rule\":\"CG-地支藏干\",\"source\":\"data/rules/07-地支藏干默认.json（子平通说，docs/SOURCES.md #11）\",\"basis\":\"本气/中气/余气按数据给定顺序\"},\"cgss\":{\"value\":\"副星（藏干十神）\",\"rule\":\"SS-副星\",\"source\":\"子平十神法（docs/SOURCES.md #10）\",\"basis\":\"各藏干对日干取十神，顺序同藏干\"},\"changSheng\":{\"value\":\"十二长生（星运）\",\"rule\":\"CS-十二长生\",\"source\":\"《三命通会》十二长生（docs/SOURCES.md #12）\",\"basis\":\"甲亥乙午丙寅丁酉戊寅己酉庚巳辛子壬申癸卯起长生，阳顺阴逆；以日干查四支\"},\"ziZuo\":{\"value\":\"自坐\",\"rule\":\"CS-自坐\",\"source\":\"《三命通会》十二长生（docs/SOURCES.md #12）\",\"basis\":\"本柱天干对本柱地支取长生位\"},\"kongWang\":{\"value\":\"旬空\",\"rule\":\"KW-旬空\",\"source\":\"六十甲子旬空（docs/SOURCES.md #13）\",\"basis\":\"甲子旬空戌亥、甲戌旬空申酉、甲申旬空午未、甲午旬空辰巳、甲辰旬空寅卯、甲寅旬空子丑；年柱法 byYear、日柱法 byDay 各算\"},\"nayin\":{\"value\":\"六十甲子纳音\",\"rule\":\"NY-纳音\",\"source\":\"《三命通会》纳音（docs/SOURCES.md #14）\",\"basis\":\"六十甲子每两柱共一纳音，按序号除以二取表\"},\"counts\":{\"value\":\"五行/阴阳个数\",\"rule\":\"CT-计数\",\"source\":\"本站口径（docs/CONTRACT.md §3.7 counts）\",\"basis\":\"wx/yy 计天干与地支本气；wxCang/yyCang 计天干与全部藏干\"}},\"year\":{\"value\":\"丙寅\",\"rule\":\"GZ-年柱·立春换年\",\"source\":\"干支纪年（以节气立春为界）\",\"basis\":\"立春时刻（分钟粒度）之前属上一年，之后属本年；真太阳时 1986-02-04 18:00:00 已过 1986 年立春（分钟粒度，D1）→ 丙寅\"},\"month\":{\"value\":\"庚寅\",\"rule\":\"GZ-月柱·五虎遁\",\"source\":\"渊海子平·五虎遁月法\",\"basis\":\"甲己之年丙作首，乙庚之岁戊为头，丙辛必定寻庚起，丁壬壬位顺行流，戊癸之年何处觅，甲寅之上好追求；「立春」定月支 寅，五虎遁自年干 丙 → 庚寅\"},\"day\":{\"value\":\"己卯\",\"rule\":\"GZ-日柱·连续纪日\",\"source\":\"干支纪日（锚点 1990-01-01=丙寅，实测 T0007）\",\"basis\":\"真太阳时 1986-02-04 18:00:00 的 epochDay=5878 → 己卯\"},\"hour\":{\"value\":\"癸酉\",\"rule\":\"GZ-时柱·五鼠遁\",\"source\":\"渊海子平·五鼠遁时法\",\"basis\":\"甲己还加甲，乙庚丙作初，丙辛从戊起，丁壬庚子居，戊癸何方发，壬子是真途；真太阳时 18:00 → 时支 酉，五鼠遁自日柱之干 己 → 癸酉\"},\"jieqi\":{\"value\":\"立春 → 雨水\",\"rule\":\"JQ-节气定位\",\"source\":\"节气表 data/jieqi/jieqi-1900-2100.json（lunar-js）\",\"basis\":\"termAt 二分定位：分钟键 ≤ 出生真太阳时的最后一个节气为 prev，其后一个为 next（D1）\"},\"dayBoundary\":{\"value\":false,\"rule\":\"DB-日界\",\"source\":\"本站口径（docs/DECISIONS.md D4，黄金集 T0002/T0004/T0020/T0021 夹逼）\",\"basis\":\"lateZi=false：23:00 起日柱进次日，时干随进后的日干起五鼠遁\"},\"trueSolar\":[{\"value\":0,\"rule\":\"TS-跳过修正\",\"source\":\"入参 truesolar=false（docs/CONTRACT.md §2）\",\"basis\":\"用户关闭真太阳时：原样返回民用墙钟，不做经度/均时差修正\"}],\"shensha\":{\"value\":\"55 条\",\"rule\":\"SS-神煞（78 条查法）\",\"source\":\"data/rules/02-神煞查法-78条.json（《渊海子平》《三命通会》）\",\"basis\":\"起算位（main）取值、查找位（tags）比对；同一神煞多查法并存（D7），全部输出\"},\"relations\":{\"value\":\"3 条\",\"rule\":\"REL-干支关系\",\"source\":\"data/rules/04-干支关系-87条.json（《渊海子平》《三命通会》）\",\"basis\":\"四柱天干两两、地支逐组比对；三合/三会/三刑成局后抑制碎关系\"},\"yun\":{\"direction\":{\"value\":\"forward\",\"rule\":\"YUN-大运顺逆\",\"source\":\"《渊海子平·论大运》（阳男阴女顺排，阴男阳女逆排）\",\"basis\":\"以年干阴阳与性别定顺逆\"},\"start\":{\"value\":\"三天一年\",\"rule\":\"YUN-起运·三天折一年\",\"source\":\"古法起运（三天折一年、一天折四月、一时辰折十天）\",\"basis\":\"顺排数至下一节、逆排数自前一节，按 1 日=120 日龄折算；顺排数至惊蛰 29.47 天 → 折 9年9月26天\"},\"jiaoYun\":{\"value\":\"逢乙、庚年 立冬后22天 交大运\",\"rule\":\"YUN-交运文本\",\"source\":\"站点表达形式（docs/SOURCES.md #19）\",\"basis\":\"「逢X、Y年 节气名后N天 交大运」，X=交运年年干，Y=X 之五合对宫干；交运年 1995 年干 乙、五合 庚，距立冬 22 天\"},\"dayun\":{\"value\":\"自 庚寅 起 顺排 12 步\",\"rule\":\"YUN-大运十二步\",\"source\":\"《渊海子平·论大运》（自月柱起，顺逆各十二步，一步十年）\",\"basis\":\"以月柱为起点按六十甲子顺/逆推\"},\"xiaoyun\":{\"value\":\"自 癸酉 起 顺排 10 步（童限，至交首运年止）\",\"rule\":\"YUN-小运\",\"source\":\"《三命通会·论小运》（自时柱起，顺逆一年一柱；童限未交大运专用此法）\",\"basis\":\"以时柱为起点按六十甲子顺/逆推，一年一柱；child 只排童限（出生年 → 交首运年，含），full 排 110 柱；本盘 1986–1995 共 10 步\"}},\"extras\":{\"taiyuan\":{\"value\":\"辛巳\",\"rule\":\"EX-胎元\",\"source\":\"《三命通会·论胎元》（月干进一、月支进三）\",\"basis\":\"以月柱为基，干进一位、支进三位\"},\"taixi\":{\"value\":\"甲戌\",\"rule\":\"EX-胎息\",\"source\":\"古法胎息（日干五合 + 日支六合）\",\"basis\":\"日干取五合之干、日支取六合之支\"},\"minggong\":{\"value\":\"甲午\",\"rule\":\"EX-命宫\",\"source\":\"问真 getbasebz8.php 冻结观测（data/wenzhen/命宫身宫-144盘.json；非独立古籍公式核验）\",\"basis\":\"子=0…亥=11；命宫支=(5 - 节气月支序 - 时支序) mod 12；干以五虎遁自年干起\"},\"shenggong\":{\"value\":\"庚子\",\"rule\":\"EX-身宫\",\"source\":\"问真 getbasebz8.php 冻结观测（data/wenzhen/命宫身宫-144盘.json；非独立古籍公式核验）\",\"basis\":\"子=0…亥=11；身宫支=(1 + 节气月支序 + 时支序) mod 12；干以五虎遁自年干起\"},\"rysl\":{\"value\":\"戊\",\"rule\":\"05-人元司令·子平真诠分日诀\",\"source\":\"data/rules/05-人元司令-6家.json#1《子平真诠》分日诀：\",\"basis\":\"寅月按交节后天数 0.29 日落段\"}}}},\"warnings\":[],\"caveats\":[\"公历 1986-02-04 18:00:00 直用（真太阳时修正由 src/input/truesolar.js 负责）\",\"真太阳时已关闭：civil 直接作为与节气比较的墙钟\",\"节气比较按分钟粒度（D1）\",\"D1：节气判定按分钟粒度（minuteKey，与节气分钟相等即算入节后），秒不参与比较\",\"D2：节气比较的框＝真太阳时墙钟 1986-02-04 18:00:00（与 lunar-js 节气表墙钟比较），不是绝对时刻\",\"调用方传入的 trueSolar 与 civil 相同（1986-02-04 18:00:00）：本次未做真太阳时修正\",\"真太阳时 1986-02-04 18:00:00 不在 23:00–24:00，日柱按当日 1986-02-04 计（lateZi 不参与）\",\"年柱以立春为界：真太阳时 1986-02-04 18:00 已过 1986 年立春（分钟粒度）→ 丙寅；月柱由「立春」定月支 寅、五虎遁自年干 丙 → 庚寅\",\"D3：lunar-js 口径下 2024 立春为 16:27:07，与站点 App 记录的 16:26:53 相差约 14 秒；需要逐例对齐时改用 jieqiSource=wz。\",\"起运按三天折一年，折算保留到秒；跨年份与站点秒级口径仍需扩大样本复核\",\"大运岁数按起运年数取整给整岁区间，不同流派虚岁/周岁口径可能相差 1 岁\",\"交运文本「逢X、Y年」中的 Y 取 X 之天干五合对宫干（站点口径不可见，仅作检索提示），精确交脱时刻以 start 为准\",\"交运「节气后N天」由交运起始时刻查真实节气表并向下取整，跨节气源仍需复核\",\"胎元＝月干进一、月支进三（《三命通会》），与样例丁卯一致\",\"胎息＝日干五合＋日支六合，仅 1 例（丙寅→辛亥）复核，故标 UNVERIFIED（SOURCES #22）\",\"命宫/身宫采用问真冻结144盘观测口径：子=0，命宫支=(5 - 月支序 - 时支序) mod 12，身宫支=(1 + 月支序 + 时支序) mod 12；宫干取五虎遁\",\"144盘覆盖2020年男命12月支×12时支，不能外推其他年份/性别的完整宫位一致；此公式未获独立古籍页证，不与古籍月将法混同\",\"天文参考月将取自最近中气「大寒」之宫，不参与命宫/身宫\",\"契约 §3.11 的 minggua / chengGu 无本地规则表，未实现（不臆造）\",\"D6：格局按「透干>藏干、本气>中气>余气」序判据（order-based），不使用五行能量百分比；喜忌只给调候用神，不做力量评分。\",\"data/classics 下 JSON 数量 1 ≠ 台账 10\"],\"scope\":{\"status\":\"mvp\",\"parity_reference\":\"144 frozen 2020 male cases plus 52 public synthetic multi-year/sex/boundary observations; coverage limited to frozen fields\",\"start_second_validation\":\"computed_not_independently_verified\",\"full_product_release\":false,\"timezone\":\"fixed UTC+08, not historical DST/IANA\",\"traditional_interpretation_validated\":false}}"
+  }
+}

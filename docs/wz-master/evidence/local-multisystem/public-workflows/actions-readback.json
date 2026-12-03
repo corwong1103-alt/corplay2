@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "bazi-knowledge-base",
+    "enabled": false,
+    "observed_at": "2026-11-29T19:23:59Z",
+    "active": []
+  },
+  {
+    "repo": "bazi-offline",
+    "enabled": false,
+    "observed_at": "2026-11-29T19:24:07Z",
+    "active": []
+  },
+  {
+    "repo": "corplay-bazi-test",
+    "enabled": false,
+    "observed_at": "2026-11-29T19:23:58Z",
+    "active": []
+  },
+  {
+    "repo": "wenzhen-classics-corpus",
+    "enabled": false,
+    "observed_at": "2026-11-29T19:23:57Z",
+    "active": []
+  },
+  {
+    "repo": "wenzhen",
+    "enabled": false,
+    "observed_at": "2026-11-29T19:23:58Z",
+    "active": []
+  }
+]

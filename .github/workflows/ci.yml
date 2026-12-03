@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'HANDOFF.md'
+      - 'PROJECT_STATUS.md'
+      - '.handoff/**'
+      - 'docs/project/**'
+      - 'docs/reports/**'
+      - 'docs/wz-master/TAKEOVER-ZCODE.md'
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'HANDOFF.md'
+      - 'PROJECT_STATUS.md'
+      - '.handoff/**'
+      - 'docs/project/**'
+      - 'docs/reports/**'
+      - 'docs/wz-master/TAKEOVER-ZCODE.md'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: 全量检查门禁
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+
+      - name: 安装 Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+
+      - name: 跑开发门禁（SKIP 显示 PARTIAL，不代表发布验收）
+        run: bash tools/ci.sh
+
+      - name: 核对交运 144 盘（任何差异失败）
+        run: node tools/parity-jiaoyun.js
+
+      # 门禁包含七组：
+      #   1 模块自测（src/bin 下所有 *.test.mjs）
+      #   2 离线三查（无网络依赖 / 数据清单一致 / 无时间随机源）
+      #   3 解读成品验收（七项：禁词/溯源/雷同/自证/点名/逐句/行级）
+      #   4 数据完整性（969 条判据的锚点与原文齐备）
+      #   5 隐私（命例文件不得被 git 跟踪）
+      #   6 规格一致性（docs/product/specs 下的验收命令）
+      #   7 版本一致性（ENGINE.version ↔ CHANGELOG ↔ tag）
+
+      - name: 逐项核对验收器（开发回归核验关键计算；完整发布由独立严格门禁判定）
+        shell: bash
+        run: |
+          set +e
+          node tools/accept.js > acceptance.log 2>&1
+          rc=$?
+          set -e
+          cat acceptance.log
+          test "$rc" -le 1
+          grep -q '^✓ L1-04 ' acceptance.log
+          grep -q '^✓ L1-06 ' acceptance.log
+          grep -q '^✓ L4-03 ' acceptance.log
+          grep -q '^✓ L5-01 ' acceptance.log
+          if [ "$rc" -eq 0 ]; then
+            grep -q 'PASS → 可交付' acceptance.log
+          else
+            grep -Eq '总分：[0-9]+/[0-9]+ FAIL' acceptance.log
+          fi
+          cat acceptance.log >> "$GITHUB_STEP_SUMMARY"
+          rm -f acceptance.log

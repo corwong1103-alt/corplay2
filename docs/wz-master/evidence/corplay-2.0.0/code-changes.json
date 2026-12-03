@@ -1,0 +1,188 @@
+{
+  "base": "da686e92d5cc1d84f13ff2b376e29f580787f8aa",
+  "source": "59ca47d2761110a131fcd35c471a89171cd4367b",
+  "commits": [
+    {
+      "sha": "c64b98e74742674403ce8da61c051101a49b26c6",
+      "message": "test(corplay): freeze renamed public tools and unchanged legacy computation identity"
+    },
+    {
+      "sha": "3422bc6955bc0deb44eb98ea637818af4e629ea3",
+      "message": "feat(corplay)!: rename public product to 2.0.0 with frozen engine and isolated legacy coexistence"
+    },
+    {
+      "sha": "63f3b4d5b13f81c94b215573d371f6103de68e1f",
+      "message": "ci(corplay): pin Node build environment and fetch frozen legacy source for coexistence"
+    },
+    {
+      "sha": "59ca47d2761110a131fcd35c471a89171cd4367b",
+      "message": "fix(corplay): default archive filename follows product version, not generic candidate label"
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "path": ".github/workflows/wz-candidate.yml",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 4
+    },
+    {
+      "path": ".github/workflows/wz-master.yml",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "path": "bin/corplay.mjs",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "path": "gateway/candidate-identity.mjs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "path": "gateway/client-verifier.mjs",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "path": "gateway/client-verifier.test.mjs",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "path": "gateway/corplay-client-attestations.json",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "gateway/mcp-stdio.mjs",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "path": "gateway/mcp-stdio.test.mjs",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "path": "gateway/product.mjs",
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "path": "gateway/release-gate.mjs",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 7
+    },
+    {
+      "path": "skill/corplay/SKILL.md",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "path": "tools/build-package.mjs",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 13
+    },
+    {
+      "path": "tools/compare-candidates.mjs",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "path": "tools/corplay-coexist.test.mjs",
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "path": "tools/corplay-rename.test.mjs",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "path": "tools/extract-package.mjs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "path": "tools/extract-package.test.mjs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "path": "tools/package-portable.test.mjs",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "path": "tools/package-safety.test.mjs",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 18
+    },
+    {
+      "path": "tools/package.test.mjs",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "path": "tools/package/README-PACKAGE.md",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 19
+    },
+    {
+      "path": "tools/package/install.mjs",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "path": "tools/package/uninstall.mjs",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    }
+  ],
+  "core_changes": [],
+  "legacy_artifact_history_changes": []
+}

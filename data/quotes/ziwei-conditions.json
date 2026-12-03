@@ -1,0 +1,380 @@
+{
+ "meta": {
+  "version": "ziwei-conditions-v1",
+  "date": "2026-12-02",
+  "source": "docs/final-delivery/agents/ziwei-conditions-draft.json（独立校验 quote/id）",
+  "note": "候选条件索引，不构成吉凶判定"
+ },
+ "conditions": [
+  {
+   "no": "ZW-C01",
+   "kind": "palace",
+   "subject": "財帛宮・田宅宮",
+   "type": "适用",
+   "quote": "財帛田宅有左右守衛，又與太陰武曲同度，不見惡星，必為財賦之官。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#198",
+   "locator": "行198（例曰）"
+  },
+  {
+   "no": "ZW-C02",
+   "kind": "palace",
+   "subject": "命宮・卯宮",
+   "type": "适用",
+   "quote": "卯宫机巨武曲逢，辛乙生人福气隆，男子为当縻廪禄，女人享福受褒封。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#549",
+   "locator": "行549（十二宫诸星得地合格诀）"
+  },
+  {
+   "no": "ZW-C03",
+   "kind": "palace",
+   "subject": "命宮・戌宮",
+   "type": "结构",
+   "quote": "戍宫紫微对冲辰，富而不贵有虚名，更加吉曜多权禄，只利开张贸易人。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#556",
+   "locator": "行556（十二宫诸星得地合格诀）"
+  },
+  {
+   "no": "ZW-C04",
+   "kind": "palace",
+   "subject": "命宮・申宮",
+   "type": "排除",
+   "quote": "申宫机巨为破格，男人浪荡女人贫，二宫若然桃花见，男女逢之总不荣。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#565",
+   "locator": "行565（十二宫诸星失陷破格诀）"
+  },
+  {
+   "no": "ZW-C05",
+   "kind": "palace",
+   "subject": "命宮・巳宮",
+   "type": "排除",
+   "quote": "巳宫武月天梁巨，贪宿廉贞共到蛇，三方吉曜皆不贵，下贱贫穷度岁华。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#562",
+   "locator": "行562（十二宫诸星失陷破格诀）"
+  },
+  {
+   "no": "ZW-C06",
+   "kind": "palace",
+   "subject": "命身・財官福遷",
+   "type": "结构",
+   "quote": "身命迁移财官福德六宫名曰八座，俱在成照聚吉化吉，富贵高寿。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1911",
+   "locator": "行1911（谈星要论）"
+  },
+  {
+   "no": "ZW-C07",
+   "kind": "palace",
+   "subject": "男命・身命財官遷",
+   "type": "结构",
+   "quote": "男命先看身命，次看财帛宫禄迁移，俱要庙旺为吉，落陷聚凶为凶。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1950",
+   "locator": "行1950（论男女命同异）"
+  },
+  {
+   "no": "ZW-C08",
+   "kind": "palace",
+   "subject": "女命",
+   "type": "结构",
+   "quote": "女命先看身命吉凶，如贪狼七杀擎羊则不美。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1951",
+   "locator": "行1951（论男女命同异）"
+  },
+  {
+   "no": "ZW-C09",
+   "kind": "palace",
+   "subject": "命身・空亡",
+   "type": "结构",
+   "quote": "看身安命禄马不落空亡天空截空最紧，旬空次之。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1906",
+   "locator": "行1906（谈星要论）"
+  },
+  {
+   "no": "ZW-C10",
+   "kind": "star",
+   "subject": "武曲",
+   "type": "结构",
+   "quote": "武曲北斗第六星，屬金，乃財帛宮主。與天府同宮有壽",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#234",
+   "locator": "行234（歌曰）"
+  },
+  {
+   "no": "ZW-C11",
+   "kind": "star",
+   "subject": "武曲",
+   "type": "排除",
+   "quote": "若貪狼同度，慳吝之人。破軍同財鄉，財到手而成空。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#234",
+   "locator": "行234（歌曰）"
+  },
+  {
+   "no": "ZW-C12",
+   "kind": "star",
+   "subject": "武曲",
+   "type": "适用",
+   "quote": "怕受制入陷，喜祿存而同政。與太陰以互權，天府、天相為佐貳之星",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#235",
+   "locator": "行235（歌曰）"
+  },
+  {
+   "no": "ZW-C13",
+   "kind": "star",
+   "subject": "武曲",
+   "type": "排除",
+   "quote": "七殺火星同宮，因財被劫。遇羊陀則孤克，遇破軍難顯貴。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#235",
+   "locator": "行235（歌曰）"
+  },
+  {
+   "no": "ZW-C14",
+   "kind": "star",
+   "subject": "武曲",
+   "type": "适用",
+   "quote": "甲己生人福厚，出將入相。更得貪火沖破，定為貴格。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#235",
+   "locator": "行235（歌曰）"
+  },
+  {
+   "no": "ZW-C15",
+   "kind": "star",
+   "subject": "太陽",
+   "type": "适用",
+   "quote": "在寅卯為初升，在辰巳為升殿。在午為日麗中天，主大富貴。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#232",
+   "locator": "行232（歌曰）"
+  },
+  {
+   "no": "ZW-C16",
+   "kind": "star",
+   "subject": "太陽",
+   "type": "排除",
+   "quote": "在戌亥子為失輝，更逢巨暗一生勞碌貧忙。更主眼目有傷，與人寡合招非。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#232",
+   "locator": "行232（歌曰）"
+  },
+  {
+   "no": "ZW-C17",
+   "kind": "star",
+   "subject": "七殺",
+   "type": "结构",
+   "quote": "七殺斗中上將，遇紫微則化權降福，遇火鈴則長其殺威。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#273",
+   "locator": "行273（歌曰）"
+  },
+  {
+   "no": "ZW-C18",
+   "kind": "star",
+   "subject": "太陰",
+   "type": "结构",
+   "quote": "太陰化祿與日為配，以卯辰巳午未為陷地，以酉戌亥子丑為得垣。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#251",
+   "locator": "行251（歌曰）"
+  },
+  {
+   "no": "ZW-C19",
+   "kind": "star",
+   "subject": "四化・化祿",
+   "type": "结构",
+   "quote": "禄为福德之神。守身命官禄之位，科权相逢必作大臣之职。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#319",
+   "locator": "行319（歌曰）"
+  },
+  {
+   "no": "ZW-C20",
+   "kind": "star",
+   "subject": "四化・化權",
+   "type": "结构",
+   "quote": "权星掌判生杀之神。守身命科禄相逢出将入相。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#321",
+   "locator": "行321（歌曰）"
+  },
+  {
+   "no": "ZW-C21",
+   "kind": "star",
+   "subject": "四化・化科",
+   "type": "结构",
+   "quote": "科星上界应试，主掌文墨之星。守身命权禄相逢宰臣之贵。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#323",
+   "locator": "行323（歌曰）"
+  },
+  {
+   "no": "ZW-C22",
+   "kind": "star",
+   "subject": "四化・化忌",
+   "type": "排除",
+   "quote": "忌为多管之神。守身命一生不顺，小限逢之一年不足，大限十年悔吝。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#325",
+   "locator": "行325（歌曰）"
+  },
+  {
+   "no": "ZW-C23",
+   "kind": "pattern",
+   "subject": "火貪格（火貴格）",
+   "type": "适用",
+   "quote": "火遇贪狼照命宫，封侯食禄是英雄，三方倘若无凶杀，到老应知福寿隆。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#498",
+   "locator": "行498（论贪狼遇火名为火贵格三合照身命是也）"
+  },
+  {
+   "no": "ZW-C24",
+   "kind": "pattern",
+   "subject": "石中隱玉格",
+   "type": "适用",
+   "quote": "巨门子午二宫逢，身命逢之必贵荣，更得三方科禄照，石中隐玉是丰隆。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#496",
+   "locator": "行496（论石中隐玉格命在子午逢巨门是也）"
+  },
+  {
+   "no": "ZW-C25",
+   "kind": "pattern",
+   "subject": "兼文武格",
+   "type": "适用",
+   "quote": "格名文武少人知，遇此须教百事通，更值命宫无杀破，滔滔荣显是英雄。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#492",
+   "locator": "行492（论兼文武格文曲武曲在身命是也）"
+  },
+  {
+   "no": "ZW-C26",
+   "kind": "pattern",
+   "subject": "對面朝斗格",
+   "type": "适用",
+   "quote": "禄有对面在迁移，子午逢之利禄宜，德合吉壤人敬重，双全富贵福稀奇。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#486",
+   "locator": "行486（论对面朝斗格子午宫逢禄存是也）"
+  },
+  {
+   "no": "ZW-C27",
+   "kind": "pattern",
+   "subject": "科權祿主格",
+   "type": "适用",
+   "quote": "禄权周勃命中逢，入相王朝赞圣功，迎合权星兼吉曜，巍巍富贵列三公。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#488",
+   "locator": "行488（论科权禄主格）"
+  },
+  {
+   "no": "ZW-C28",
+   "kind": "pattern",
+   "subject": "日月夾財（定富局）",
+   "type": "适用",
+   "quote": "日月夹财 武守命日月来夹是也，财帛宫亦然。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#588",
+   "locator": "行588（定富局）"
+  },
+  {
+   "no": "ZW-C29",
+   "kind": "pattern",
+   "subject": "入格・上格",
+   "type": "适用",
+   "quote": "如命入格，庙旺聚吉，科权禄守，上上之命。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1925",
+   "locator": "行1925（论人命入格）"
+  },
+  {
+   "no": "ZW-C30",
+   "kind": "pattern",
+   "subject": "入格・下格",
+   "type": "排除",
+   "quote": "若居陷地又加杀化忌，为下格之命，不以入格而论也。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1929",
+   "locator": "行1929（论人命入格）"
+  },
+  {
+   "no": "ZW-C31",
+   "kind": "timing",
+   "subject": "大限",
+   "type": "适用",
+   "quote": "如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1970",
+   "locator": "行1970（论大限十年祸福何如）"
+  },
+  {
+   "no": "ZW-C32",
+   "kind": "timing",
+   "subject": "大限・流年",
+   "type": "排除",
+   "quote": "如宫分星缠陷地，值擎羊陀罗火铃空劫忌，又加流年恶杀凑合，及小限巡逢凶杀，则官灾死亡立见。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1970",
+   "locator": "行1970（论大限十年祸福何如）"
+  },
+  {
+   "no": "ZW-C33",
+   "kind": "timing",
+   "subject": "二限・太歲",
+   "type": "排除",
+   "quote": "凡大小二限及太岁，怕行天伤天使夹地，怕行天空地劫之地",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1970",
+   "locator": "行1970（论大限十年祸福何如）"
+  },
+  {
+   "no": "ZW-C34",
+   "kind": "timing",
+   "subject": "大限救應",
+   "type": "结构",
+   "quote": "若逃得过须看寿星，紫微天同天梁贪狼坐命可解。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1970",
+   "locator": "行1970（论大限十年祸福何如）"
+  },
+  {
+   "no": "ZW-C35",
+   "kind": "timing",
+   "subject": "流年太歲",
+   "type": "结构",
+   "quote": "凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1978",
+   "locator": "行1978（论流年太岁吉凶星杀）"
+  },
+  {
+   "no": "ZW-C36",
+   "kind": "timing",
+   "subject": "二限與太歲",
+   "type": "结构",
+   "quote": "须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1972",
+   "locator": "行1972（论二限太岁吉凶）"
+  },
+  {
+   "no": "ZW-C37",
+   "kind": "timing",
+   "subject": "大限・生年支",
+   "type": "排除",
+   "quote": "假如子年生人切忌寅申岁限，灾晦至重，及忌子午岁限相冲。",
+   "book": "紫微斗数全书",
+   "id": "ziwei-quanshu#1987",
+   "locator": "行1987（论大小限星辰过十二宫遇十二支所忌诀）"
+  }
+ ]
+}

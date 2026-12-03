@@ -1,0 +1,1378 @@
+{
+  "id": "C03",
+  "prompt": "假设1996年11月23日16点深圳出生，女，按北京时间。八字紫微一起看学习和工作，有说不到一块的地方也请指出。",
+  "tool": "corplay_compare",
+  "args": {
+    "birth": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1996-11-23T16:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 114.06,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026
+    },
+    "question": "八字紫微一起看学习和工作，有说不到一块的地方也请指出。",
+    "reference_date": "2026-06-15",
+    "leap_month_policy": "split"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.compare.research.v1",
+      "bazi": {
+        "year_boundary": "立春",
+        "analysis_identity": {
+          "facts_sha256": "8c60baee3a6b5730d2f6f8741ac29426969653e3448b0de742ac082fc97b248d",
+          "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+          "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+          "analysis_sha256": "e5895058086fd31a730bed45c6d3478900b810f521ac30a1a87b28774bfac2ee",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+          "input_sha256": "3a7f5f496777ce99a4b6d90c715cb53f0b33359ca46367f6a6840a0f00fa15fb",
+          "mode": "strict"
+        },
+        "engine": {
+          "name": "bazi-offline",
+          "version": "1.3.6",
+          "fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283"
+        },
+        "pillars": [
+          {
+            "gz": "丙子",
+            "ss": "食神",
+            "cg": [
+              "癸"
+            ]
+          },
+          {
+            "gz": "己亥",
+            "ss": "正财",
+            "cg": [
+              "壬",
+              "甲"
+            ]
+          },
+          {
+            "gz": "甲子",
+            "ss": "元女",
+            "cg": [
+              "癸"
+            ]
+          },
+          {
+            "gz": "壬申",
+            "ss": "偏印",
+            "cg": [
+              "庚",
+              "壬",
+              "戊"
+            ]
+          }
+        ],
+        "late_zi": "off"
+      },
+      "ziwei": {
+        "api_version": "corplay.ziwei.research.v1",
+        "engine": {
+          "name": "iztro",
+          "version": "2.6.5"
+        },
+        "scope": "research_chart",
+        "traditional_review": "NOT_RUN",
+        "conventions": {
+          "algorithm": "default",
+          "yearDivide": "normal",
+          "horoscopeDivide": "normal",
+          "ageDivide": "normal",
+          "dayDivide": "forward",
+          "chart": "heaven",
+          "time_input": "traditional_time_index",
+          "reference_time_index": 6
+        },
+        "rule_checks": [
+          {
+            "rule_id": "ZW-QS-P0001",
+            "system": "ziwei",
+            "school": "紫微斗數全書所载格例",
+            "review_status": "candidate",
+            "applicability": "fail",
+            "checks": [
+              {
+                "id": "ziwei_tianfu_in_soul",
+                "group": "required_conditions",
+                "fact": "two_stars_in_soul",
+                "observed": false,
+                "result": "fail",
+                "paths": [
+                  "/chart/palaces/1/majorStars"
+                ]
+              },
+              {
+                "id": "soul_in_yin_or_shen",
+                "group": "required_conditions",
+                "fact": "soul_branch",
+                "observed": "卯",
+                "result": "fail",
+                "paths": [
+                  "/chart/earthlyBranchOfSoulPalace"
+                ]
+              },
+              {
+                "id": "jia_birth_year",
+                "group": "required_conditions",
+                "fact": "year_stem",
+                "observed": "丙",
+                "result": "fail",
+                "paths": [
+                  "/chart/rawDates/chineseDate/yearly/0"
+                ]
+              },
+              {
+                "id": "affliction_exclusion",
+                "group": "required_conditions",
+                "fact": "affliction_excluded",
+                "result": "unknown",
+                "paths": []
+              }
+            ],
+            "source": {
+              "source_id": "ZW-QS-WIKISOURCE-2268626",
+              "version": "Wikisource oldid 2268626",
+              "title": "紫微斗數全書",
+              "locator": "卷三・論諸星同垣各司所宜分別富貴貧賤夭壽",
+              "url": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+              "license_status": "bibliographic_reference_only"
+            },
+            "limitations": [
+              "当前底本和煞曜排除范围仍待校勘。",
+              "未做独立紫微专业判断。"
+            ]
+          }
+        ],
+        "timing": {
+          "decadal": {
+            "index": 11,
+            "name": "大限",
+            "heavenlyStem": "辛",
+            "earthlyBranch": "丑",
+            "palaceNames": [
+              "父母",
+              "福德",
+              "田宅",
+              "官禄",
+              "仆役",
+              "迁移",
+              "疾厄",
+              "财帛",
+              "子女",
+              "夫妻",
+              "兄弟",
+              "命宫"
+            ],
+            "mutagen": [
+              "巨门",
+              "太阳",
+              "文曲",
+              "文昌"
+            ],
+            "stars": [
+              [
+                {
+                  "name": "运钺",
+                  "type": "soft",
+                  "scope": "decadal"
+                },
+                {
+                  "name": "运曲",
+                  "type": "soft",
+                  "scope": "decadal"
+                },
+                {
+                  "name": "运鸾",
+                  "type": "flower",
+                  "scope": "decadal"
+                }
+              ],
+              [],
+              [],
+              [],
+              [
+                {
+                  "name": "运魁",
+                  "type": "soft",
+                  "scope": "decadal"
+                }
+              ],
+              [],
+              [
+                {
+                  "name": "运陀",
+                  "type": "tough",
+                  "scope": "decadal"
+                },
+                {
+                  "name": "运喜",
+                  "type": "flower",
+                  "scope": "decadal"
+                }
+              ],
+              [
+                {
+                  "name": "运禄",
+                  "type": "lucun",
+                  "scope": "decadal"
+                }
+              ],
+              [
+                {
+                  "name": "运羊",
+                  "type": "tough",
+                  "scope": "decadal"
+                }
+              ],
+              [
+                {
+                  "name": "运马",
+                  "type": "tianma",
+                  "scope": "decadal"
+                }
+              ],
+              [
+                {
+                  "name": "运昌",
+                  "type": "soft",
+                  "scope": "decadal"
+                }
+              ],
+              []
+            ]
+          },
+          "yearly": {
+            "index": 4,
+            "name": "流年",
+            "heavenlyStem": "丙",
+            "earthlyBranch": "午",
+            "palaceNames": [
+              "财帛",
+              "子女",
+              "夫妻",
+              "兄弟",
+              "命宫",
+              "父母",
+              "福德",
+              "田宅",
+              "官禄",
+              "仆役",
+              "迁移",
+              "疾厄"
+            ],
+            "mutagen": [
+              "天同",
+              "天机",
+              "文昌",
+              "廉贞"
+            ],
+            "stars": [
+              [],
+              [
+                {
+                  "name": "流喜",
+                  "type": "flower",
+                  "scope": "yearly"
+                }
+              ],
+              [
+                {
+                  "name": "年解",
+                  "type": "helper",
+                  "scope": "yearly"
+                },
+                {
+                  "name": "流陀",
+                  "type": "tough",
+                  "scope": "yearly"
+                }
+              ],
+              [
+                {
+                  "name": "流禄",
+                  "type": "lucun",
+                  "scope": "yearly"
+                }
+              ],
+              [
+                {
+                  "name": "流曲",
+                  "type": "soft",
+                  "scope": "yearly"
+                },
+                {
+                  "name": "流羊",
+                  "type": "tough",
+                  "scope": "yearly"
+                }
+              ],
+              [],
+              [
+                {
+                  "name": "流昌",
+                  "type": "soft",
+                  "scope": "yearly"
+                },
+                {
+                  "name": "流马",
+                  "type": "tianma",
+                  "scope": "yearly"
+                }
+              ],
+              [
+                {
+                  "name": "流钺",
+                  "type": "soft",
+                  "scope": "yearly"
+                },
+                {
+                  "name": "流鸾",
+                  "type": "flower",
+                  "scope": "yearly"
+                }
+              ],
+              [],
+              [
+                {
+                  "name": "流魁",
+                  "type": "soft",
+                  "scope": "yearly"
+                }
+              ],
+              [],
+              []
+            ],
+            "yearlyDecStar": {
+              "suiqian12": [
+                "白虎",
+                "天德",
+                "吊客",
+                "病符",
+                "岁建",
+                "晦气",
+                "丧门",
+                "贯索",
+                "官符",
+                "小耗",
+                "大耗",
+                "龙德"
+              ],
+              "jiangqian12": [
+                "指背",
+                "咸池",
+                "月煞",
+                "亡神",
+                "将星",
+                "攀鞍",
+                "岁驿",
+                "息神",
+                "华盖",
+                "劫煞",
+                "灾煞",
+                "天煞"
+              ]
+            }
+          }
+        },
+        "soul_trine_and_opposition": [
+          "卯",
+          "未",
+          "酉",
+          "亥"
+        ],
+        "facts": {
+          "gender": "女",
+          "solarDate": "1996-11-23",
+          "lunarDate": "一九九六年十月十三",
+          "chineseDate": "丙子 己亥 甲子 壬申",
+          "rawDates": {
+            "lunarDate": {
+              "lunarYear": 1996,
+              "lunarMonth": 10,
+              "lunarDay": 13,
+              "isLeap": false
+            },
+            "chineseDate": {
+              "yearly": [
+                "丙",
+                "子"
+              ],
+              "monthly": [
+                "己",
+                "亥"
+              ],
+              "daily": [
+                "甲",
+                "子"
+              ],
+              "hourly": [
+                "壬",
+                "申"
+              ]
+            }
+          },
+          "time": "申时",
+          "timeRange": "15:00~17:00",
+          "sign": "射手座",
+          "zodiac": "鼠",
+          "earthlyBranchOfBodyPalace": "未",
+          "earthlyBranchOfSoulPalace": "卯",
+          "soul": "文曲",
+          "body": "火星",
+          "fiveElementsClass": "木三局",
+          "copyright": "copyright © 2023-2026 iztro (https://github.com/SylarLong/iztro)"
+        },
+        "palaces": [
+          {
+            "index": 0,
+            "name": "兄弟",
+            "earthlyBranch": "寅",
+            "heavenlyStem": "庚"
+          },
+          {
+            "index": 1,
+            "name": "命宫",
+            "earthlyBranch": "卯",
+            "heavenlyStem": "辛"
+          },
+          {
+            "index": 2,
+            "name": "父母",
+            "earthlyBranch": "辰",
+            "heavenlyStem": "壬"
+          },
+          {
+            "index": 3,
+            "name": "福德",
+            "earthlyBranch": "巳",
+            "heavenlyStem": "癸"
+          },
+          {
+            "index": 4,
+            "name": "田宅",
+            "earthlyBranch": "午",
+            "heavenlyStem": "甲"
+          },
+          {
+            "index": 5,
+            "name": "官禄",
+            "earthlyBranch": "未",
+            "heavenlyStem": "乙"
+          },
+          {
+            "index": 6,
+            "name": "仆役",
+            "earthlyBranch": "申",
+            "heavenlyStem": "丙"
+          },
+          {
+            "index": 7,
+            "name": "迁移",
+            "earthlyBranch": "酉",
+            "heavenlyStem": "丁"
+          },
+          {
+            "index": 8,
+            "name": "疾厄",
+            "earthlyBranch": "戌",
+            "heavenlyStem": "戊"
+          },
+          {
+            "index": 9,
+            "name": "财帛",
+            "earthlyBranch": "亥",
+            "heavenlyStem": "己"
+          },
+          {
+            "index": 10,
+            "name": "子女",
+            "earthlyBranch": "子",
+            "heavenlyStem": "庚"
+          },
+          {
+            "index": 11,
+            "name": "夫妻",
+            "earthlyBranch": "丑",
+            "heavenlyStem": "辛"
+          }
+        ],
+        "palace": null,
+        "classical": {
+          "system": "ziwei",
+          "status": "quoted",
+          "integrity": "verified",
+          "document": {
+            "source_id": "ZW-QS-WIKISOURCE-DUAL",
+            "system": "ziwei",
+            "edition": "卷二 oldid 1963110 + 卷三 oldid 2268626",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url_3": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+            "document_sha256_3": "ed327a68253a89a6e8b2962932a16f75546826ffcdd2e9e4ac419ad0f389b03b",
+            "license": "public_domain_classical_text",
+            "note": "安星口诀与格例句；五局表另经 tools/parse-ziwei-tables.mjs 结构化入库"
+          },
+          "quotes": [
+            {
+              "quote_id": "ZW-ANSHEN-01",
+              "title": "卷二·安身命例",
+              "paras": [
+                "假如正月生子時就在寅宮安身命，丑時逆轉丑安命，順去卯安身。",
+                "又若閏月正月生者要在二月內起安身命，凡有閏月具要依此為例。"
+              ],
+              "locator": {
+                "section": "安身命例",
+                "anchor": "L8-10"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-ZIWEI-SEQ-01",
+              "title": "卷二·紫微系诀",
+              "paras": [
+                "紫微天機逆行旁，隔一陽武天同當，又隔二位廉貞地，空三復見紫微郎，"
+              ],
+              "locator": {
+                "section": "安南北斗諸星訣",
+                "anchor": "L33"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-TIANFU-SEQ-01",
+              "title": "卷二·天府系诀",
+              "paras": [
+                "天府太陰與貪狼，巨門天相及天梁，七殺空三破軍位，八星順數細推詳。"
+              ],
+              "locator": {
+                "section": "安南北斗諸星訣",
+                "anchor": "L34"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-SIHUA-01",
+              "title": "卷二·生年四化诀",
+              "paras": [
+                "甲廉破武陽為伴，乙機梁紫月交侵，丙同機昌廉貞位，丁月同機巨門尋，",
+                "戊貪月弼機為主，己武貪梁曲最平，庚日武陰同為首，辛巨陽曲昌至臨，",
+                "壬梁紫府武宿是，癸破巨陰貪狼停。"
+              ],
+              "locator": {
+                "section": "安祿權科忌四星變化訣",
+                "anchor": "L77-81"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-LUCUN-01",
+              "title": "卷二·禄存与羊陀",
+              "paras": [
+                "甲生祿存在寅宮，乙生在卯丙戊巳，丁己祿存停午方，庚祿居申辛祿酉，壬祿在亥癸祿子。",
+                "祿前擎羊後陀羅，夾限逢凶禍患多。"
+              ],
+              "locator": {
+                "section": "安祿存訣/安擎羊陀羅二星訣",
+                "anchor": "L64-70"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-HUOLING-01",
+              "title": "卷二·火铃与空劫",
+              "paras": [
+                "寅午戌人丑卯方，申子辰人寅戌揚，巳酉丑人卯戌位，亥卯未人酉戌房。",
+                "亥上起子順安劫，逆向便是天空鄉。"
+              ],
+              "locator": {
+                "section": "安火鈴二星訣/天空地劫訣",
+                "anchor": "L72-90"
+              },
+              "license": "public_domain_classical_text",
+              "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            }
+          ]
+        },
+        "year_boundary": "农历年界"
+      },
+      "comparison": {
+        "status": "insufficient_evidence",
+        "domains": [
+          {
+            "id": "domain-personality",
+            "domain": "personality",
+            "domain_label": "性格",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [
+                "BZ-RULE-000026"
+              ],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [
+                {
+                  "rule_id": "BZ-RULE-000026",
+                  "status": "insufficient_evidence",
+                  "checks": [
+                    {
+                      "id": "month_or_visible_presence",
+                      "result": "pass"
+                    },
+                    {
+                      "id": "verified_strength",
+                      "result": "unknown"
+                    },
+                    {
+                      "id": "verified_exclusions_and_balance",
+                      "result": "unknown"
+                    }
+                  ],
+                  "facts_paths": [
+                    "/facts/pillars/0/ss"
+                  ],
+                  "citations": [
+                    {
+                      "source_id": "SRC-00004",
+                      "pages": [
+                        "pdf:220",
+                        "pdf:222"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "observations": [
+                "年干丙为食神",
+                "月支甲为比肩(藏)"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "命宫",
+              "palace_branch": "卯",
+              "major_stars": [
+                "天同(平)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-21",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同水，南斗化福，为福德主。天同入庙肥满清明，仁慈耿直。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L690"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-22",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同入男命吉凶诀："
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L702"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-23",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同坐命性温良，福禄悠悠寿更长，若是福人居庙旺，定教食禄誉传扬。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L704"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-24",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同若与吉星逢，性格聪明百事通，男子定然食天禄，女人乐守绣房中。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L705"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-25",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同守命落闲宫，火铃杀凑更为凶，天机梁月来相会，只好空门度岁终。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L706"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-26",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同入女命吉凶诀："
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L708"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-27",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同守命妇人身，性格聪明伶俐人，昌曲更来相会处，悠悠财禄自天伸。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L710"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-28",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同若与太阴同，女命逢之淫巧容，衣禄虽丰终不美，偏房侍妾与人通。"
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L711"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  },
+                  {
+                    "quote_id": "ZW-PALACE-SOUL-29",
+                    "title": "卷二·一 命宫·天同",
+                    "paras": [
+                      "天同入限吉凶诀："
+                    ],
+                    "locator": {
+                      "section": "一 命宫",
+                      "anchor": "L713"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          },
+          {
+            "id": "domain-parents",
+            "domain": "parents",
+            "domain_label": "父母",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [
+                "BZ-RULE-000024"
+              ],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [
+                {
+                  "rule_id": "BZ-RULE-000024",
+                  "status": "insufficient_evidence",
+                  "checks": [
+                    {
+                      "id": "month_or_visible_presence",
+                      "result": "pass"
+                    },
+                    {
+                      "id": "verified_strength",
+                      "result": "unknown"
+                    },
+                    {
+                      "id": "verified_exclusions_and_balance",
+                      "result": "unknown"
+                    }
+                  ],
+                  "facts_paths": [
+                    "/facts/pillars/0/cgss/0",
+                    "/facts/pillars/1/cgss/0",
+                    "/facts/pillars/2/cgss/0",
+                    "/facts/pillars/3/ss",
+                    "/facts/pillars/3/cgss/1"
+                  ],
+                  "citations": [
+                    {
+                      "source_id": "SRC-00004",
+                      "pages": [
+                        "pdf:216",
+                        "pdf:217"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "observations": [
+                "年支癸为正印(藏)",
+                "月干己为正财",
+                "月支壬为偏印(藏)",
+                "日支癸为正印(藏)",
+                "时干壬为偏印",
+                "时支壬为偏印(藏)",
+                "时支戊为偏财(藏)"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "父母",
+              "palace_branch": "辰",
+              "major_stars": [
+                "武曲(庙)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-PARENTS-02",
+                    "title": "卷二·十二父母·武曲",
+                    "paras": [
+                      "武曲克早，退祖业不刑，贪狼同刑克，七杀同有刑，天相同加羊陀火铃空劫刑伤。"
+                    ],
+                    "locator": {
+                      "section": "十二父母",
+                      "anchor": "L1636"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          },
+          {
+            "id": "domain-career",
+            "domain": "career",
+            "domain_label": "事业",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [
+                {
+                  "rule_id": "BZ-RULE-000022",
+                  "status": "insufficient_evidence",
+                  "checks": [
+                    {
+                      "id": "month_or_visible_presence",
+                      "result": "fail"
+                    },
+                    {
+                      "id": "verified_strength",
+                      "result": "unknown"
+                    },
+                    {
+                      "id": "verified_exclusions_and_balance",
+                      "result": "unknown"
+                    }
+                  ],
+                  "facts_paths": [],
+                  "citations": [
+                    {
+                      "source_id": "SRC-00004",
+                      "pages": [
+                        "pdf:212",
+                        "pdf:213"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "rule_id": "BZ-RULE-000023",
+                  "status": "insufficient_evidence",
+                  "checks": [
+                    {
+                      "id": "month_or_visible_presence",
+                      "result": "fail"
+                    },
+                    {
+                      "id": "verified_strength",
+                      "result": "unknown"
+                    },
+                    {
+                      "id": "verified_exclusions_and_balance",
+                      "result": "unknown"
+                    }
+                  ],
+                  "facts_paths": [
+                    "/facts/pillars/3/cgss/0"
+                  ],
+                  "citations": [
+                    {
+                      "source_id": "SRC-00004",
+                      "pages": [
+                        "pdf:214",
+                        "pdf:215"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "observations": [
+                "年干丙为食神",
+                "年支癸为正印(藏)",
+                "月支壬为偏印(藏)",
+                "日支癸为正印(藏)",
+                "时干壬为偏印",
+                "时支庚为七杀(藏)",
+                "时支壬为偏印(藏)"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "官禄",
+              "palace_branch": "未",
+              "major_stars": [
+                "天机(陷)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-CAREER-02",
+                    "title": "卷二·九官禄·天机",
+                    "paras": [
+                      "天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。"
+                    ],
+                    "locator": {
+                      "section": "九官禄",
+                      "anchor": "L1522"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          },
+          {
+            "id": "domain-wealth",
+            "domain": "wealth",
+            "domain_label": "财运",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [
+                "BZ-RULE-000025"
+              ],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [
+                {
+                  "rule_id": "BZ-RULE-000025",
+                  "status": "insufficient_evidence",
+                  "checks": [
+                    {
+                      "id": "month_or_visible_presence",
+                      "result": "pass"
+                    },
+                    {
+                      "id": "verified_strength",
+                      "result": "unknown"
+                    },
+                    {
+                      "id": "verified_exclusions_and_balance",
+                      "result": "unknown"
+                    }
+                  ],
+                  "facts_paths": [
+                    "/facts/pillars/1/ss",
+                    "/facts/pillars/3/cgss/2"
+                  ],
+                  "citations": [
+                    {
+                      "source_id": "SRC-00004",
+                      "pages": [
+                        "pdf:218",
+                        "pdf:219"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "observations": [
+                "月干己为正财",
+                "月支甲为比肩(藏)",
+                "时支戊为偏财(藏)"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "财帛",
+              "palace_branch": "亥",
+              "major_stars": [
+                "巨门(旺)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-WEALTH-10",
+                    "title": "卷二·五财帛·巨门",
+                    "paras": [
+                      "巨门白手生财成家，宜闹中取，气高之人横破，",
+                      "太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。"
+                    ],
+                    "locator": {
+                      "section": "五财帛",
+                      "anchor": "L1421-1422"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          },
+          {
+            "id": "domain-marriage",
+            "domain": "marriage",
+            "domain_label": "婚恋",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [],
+              "observations": [
+                "月干己为正财",
+                "时支庚为七杀(藏)",
+                "时支戊为偏财(藏)"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "夫妻",
+              "palace_branch": "丑",
+              "major_stars": [
+                "天梁(旺)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-MARRIAGE-06",
+                    "title": "卷二·三妻妾·天梁",
+                    "paras": [
+                      "天梁妻宜大美容，天同同和气，天机招美淑，加羊陀火铃空劫朵不和顺。"
+                    ],
+                    "locator": {
+                      "section": "三妻妾",
+                      "anchor": "L1359"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          },
+          {
+            "id": "domain-children",
+            "domain": "children",
+            "domain_label": "子女",
+            "status": "insufficient_evidence",
+            "agreement": null,
+            "synthesis": {
+              "status": "insufficient_evidence",
+              "shared_conclusion": "insufficient_evidence",
+              "bazi_observed_rules": [],
+              "ziwei_observed_conditions": [],
+              "reason": "当前未在两侧同时核到可对照的来源条件，不能判断观点相同或相异。"
+            },
+            "bazi": {
+              "school": "渊海子平",
+              "conditions": [],
+              "observations": [
+                "年干丙为食神"
+              ]
+            },
+            "ziwei": {
+              "structure_only": true,
+              "palace": "子女",
+              "palace_branch": "子",
+              "major_stars": [
+                "廉贞(平)",
+                "天相(庙)"
+              ],
+              "palace_passages": {
+                "status": "research_only",
+                "quotes": [
+                  {
+                    "quote_id": "ZW-PALACE-CHILDREN-06",
+                    "title": "卷二·四子女·天相",
+                    "paras": [
+                      "天相无羊陀火铃同有二子成器，有杀先招祀子居长，亲生一二子，"
+                    ],
+                    "locator": {
+                      "section": "四子女",
+                      "anchor": "L1391"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+                  }
+                ],
+                "source_conditions": [],
+                "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+              },
+              "source_conditions": [],
+              "candidate_rules": []
+            },
+            "checks": [
+              {
+                "id": "bazi_domain_rules",
+                "result": "unknown",
+                "reason": "八字侧领域条件链尚无完整已批规则（见 reasoning 视图逐链状态）"
+              },
+              {
+                "id": "ziwei_domain_rules",
+                "result": "unknown",
+                "reason": "已核的同宫前提见 source_conditions；其他条件和全句结论仍待验证"
+              }
+            ],
+            "limitations": [
+              "两体系术语不合参、不投票、不平均吉凶分；结构共现不是观点一致。",
+              "status=insufficient_evidence 不构成两体系一致或不一致的任何主张。",
+              "只说明《全书》可核前提，不把古代职类投射为现实岗位。",
+              "同名异义：紫微星曜「七杀」与八字十神「七杀」是不同概念，两侧各自口径使用。"
+            ]
+          }
+        ],
+        "question_scope": {
+          "status": "palace_observed",
+          "domain": "career",
+          "palace_index": 5,
+          "bazi_retrieval": {
+            "status": "catalogue_matches",
+            "domain": "事业",
+            "section": "career",
+            "rule_ids": [
+              "BZ-RULE-000022",
+              "BZ-RULE-000023"
+            ]
+          },
+          "ziwei_evidence": {
+            "status": "research_only",
+            "quotes": [
+              {
+                "quote_id": "ZW-PALACE-CAREER-02",
+                "title": "卷二·九官禄·天机",
+                "paras": [
+                  "天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。"
+                ],
+                "locator": {
+                  "section": "九官禄",
+                  "anchor": "L1522"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+              }
+            ],
+            "source_conditions": [],
+            "conditions": "已核宫位和主星。可核同宫项单列；庙陷、加会、煞忌与全句适用条件须另行核对。"
+          }
+        },
+        "scientific_prediction": false,
+        "note": "两体系分别计算；领域参考可核条件和独立证据。领域结论不足时如实登记。"
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

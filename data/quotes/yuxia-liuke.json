@@ -1,0 +1,181 @@
+{
+ "book": "玉匣記・雜占篇（引文层）",
+ "meta": {
+  "source_id": "YX-YXJ-WIKISOURCE-2637999",
+  "system": "xiaoliuren",
+  "edition": "维基文库 oldid 2637999",
+  "document_url": "https://zh.wikisource.org/w/index.php?oldid=2637999",
+  "document_sha256": "225a59e14098c01e4730f553e3c6f619bfee8c4d40f1d6dd4777e49a5ed1cc35",
+  "license": "public_domain_classical_text",
+  "note": "李淳風六壬時課（小六壬）口径与算例",
+  "stored_sha256": "ee43427e4b63c9621a0864515bac381dc0876f09905beedd3a4899588db705be"
+ },
+ "sections": [
+  {
+   "key": "YX-FA-01",
+   "title": "雜占篇·李淳風六壬時課（法）",
+   "paras": [
+    "其法：每從“大安”上起正月，月上起日，日上起時。"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3826前半"
+   }
+  },
+  {
+   "key": "YX-LI-01",
+   "title": "雜占篇·李淳風六壬時課（算例）",
+   "paras": [
+    "假如三月初五日辰時，三月在“速喜”上，就“速喜”上起初一，初五在“大安”，“大安”上起子時，數至辰時是“小吉”，就以“小吉”推占。餘皆仿此。"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3826后半"
+   }
+  },
+  {
+   "key": "YX-DAAN-LOST",
+   "title": "雜占篇·大安",
+   "paras": [
+    "失物去不遠"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3830"
+   }
+  },
+  {
+   "key": "YX-DAAN-PERSON",
+   "title": "雜占篇·大安",
+   "paras": [
+    "行人身未動"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3832"
+   }
+  },
+  {
+   "key": "YX-LIULIAN-LOST",
+   "title": "雜占篇·留連",
+   "paras": [
+    "失物南方見"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3838"
+   }
+  },
+  {
+   "key": "YX-LIULIAN-PERSON",
+   "title": "雜占篇·留連",
+   "paras": [
+    "去者未回程"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3836"
+   }
+  },
+  {
+   "key": "YX-SUXI-LOST",
+   "title": "雜占篇·速喜",
+   "paras": [
+    "失物申未午"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3842"
+   }
+  },
+  {
+   "key": "YX-SUXI-PERSON",
+   "title": "雜占篇·速喜",
+   "paras": [
+    "行人有信音"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3844"
+   }
+  },
+  {
+   "key": "YX-CHIKOU-LOST",
+   "title": "雜占篇·赤口",
+   "paras": [
+    "失物急去尋"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3848"
+   }
+  },
+  {
+   "key": "YX-CHIKOU-PERSON",
+   "title": "雜占篇·赤口",
+   "paras": [
+    "行人有驚慌"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3848"
+   }
+  },
+  {
+   "key": "YX-XIAOJI-LOST",
+   "title": "雜占篇·小吉",
+   "paras": [
+    "失物在坤方"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3854"
+   }
+  },
+  {
+   "key": "YX-XIAOJI-PERSON",
+   "title": "雜占篇·小吉",
+   "paras": [
+    "行人立便至"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3856"
+   }
+  },
+  {
+   "key": "YX-KONGWANG-LOST",
+   "title": "雜占篇·空亡",
+   "paras": [
+    "失物尋不見"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3862"
+   }
+  },
+  {
+   "key": "YX-KONGWANG-PERSON",
+   "title": "雜占篇·空亡",
+   "paras": [
+    "行人有災殃"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3860"
+   }
+  },
+  {
+   "key": "YX-XIAOJI-MEETING",
+   "title": "雜占篇·小吉·商量",
+   "paras": [
+    "路上好商量"
+   ],
+   "locator": {
+    "section": "雜占篇　李淳風六壬時課",
+    "anchor": "L3854",
+    "oldid": 2637999
+   }
+  }
+ ]
+}

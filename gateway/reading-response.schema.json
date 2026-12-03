@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "corplay reading response v2",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "api_version",
+        "status",
+        "truncated",
+        "identity",
+        "view",
+        "scope"
+      ],
+      "properties": {
+        "api_version": {
+          "enum": [
+            "corplay.analyze.v2",
+            "corplay.report.v2"
+          ]
+        },
+        "status": {
+          "const": "RULE_COVERAGE_PARTIAL"
+        },
+        "truncated": {
+          "const": false
+        },
+        "identity": {
+          "type": "object",
+          "required": [
+            "facts_sha256",
+            "analysis_sha256",
+            "knowledge_commit",
+            "input_sha256",
+            "mode"
+          ]
+        },
+        "view": {
+          "enum": [
+            "summary",
+            "sections",
+            "claims",
+            "timeline",
+            "audit",
+            "reasoning",
+            "research",
+            "knowledge",
+            "evidence_pack"
+          ]
+        },
+        "scope": {
+          "type": "object"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array"
+        },
+        "pagination": {
+          "type": "object",
+          "required": [
+            "total",
+            "offset",
+            "returned",
+            "page_size",
+            "next_cursor",
+            "complete"
+          ]
+        },
+        "observations": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "school",
+              "status",
+              "text",
+              "facts_paths",
+              "rule_ids"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "school": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "facts_paths": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "view": {
+                "const": "summary"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "summary",
+              "sections",
+              "read_more"
+            ]
+          },
+          "else": {
+            "required": [
+              "items",
+              "pagination",
+              "reassembly"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "required": [
+        "chart",
+        "api_version"
+      ],
+      "description": "Explicit delivery.view=legacy only; unbounded v1 compatibility export"
+    }
+  ],
+  "type": "object"
+}

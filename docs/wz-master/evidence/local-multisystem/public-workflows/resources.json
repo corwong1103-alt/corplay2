@@ -1,0 +1,25 @@
+{
+  "platform": "macOS arm64",
+  "system_memory_bytes": 8589934592,
+  "test_node": "v22.23.5",
+  "tested_source": "2d6a9ecda9f5fdb433f9efa3a8c0974706505c2f",
+  "method": "one public synthetic case per cold CLI process; /usr/bin/time -l",
+  "measurements": {
+    "bazi": {
+      "wall_seconds": 0.11,
+      "max_rss_bytes": 82984960
+    },
+    "ziwei": {
+      "wall_seconds": 0.16,
+      "max_rss_bytes": 80658432
+    },
+    "qimen": {
+      "wall_seconds": 0.06,
+      "max_rss_bytes": 67239936
+    },
+    "knowledge": {
+      "wall_seconds": 0.08,
+      "max_rss_bytes": 71401472
+    }
+  }
+}

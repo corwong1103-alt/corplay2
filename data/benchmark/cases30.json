@@ -1,0 +1,3882 @@
+{
+  "schema": "corplay.benchmark30.cases.v1",
+  "case_count": 30,
+  "node": "22.23.5",
+  "note": "Pre-registered structural cases from docs/final-delivery/agents/benchmark-draft.md. Prompts are verbatim from BENCHMARK.md as transcribed in the draft. Args are synthetic; no real user data. Fact expectations are independent pre-registered values (draft §2.6.1 G1b / independent solar terms), never product self-certification.",
+  "birth_templates": {
+    "B01": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2024-09-27T14:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 113.12,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "all"
+    },
+    "B03": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1995-03-06T19:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 116.41,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "all"
+    },
+    "B04": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1989-08-09T09:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 116.41,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "B05": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2003-11-13T13:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 121.47,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "all"
+    },
+    "B06": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2005-01-03T08:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 121.47,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "B07": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1986-02-04T10:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 116.41,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "B08": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1986-02-04T18:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 116.41,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "B09": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2006-05-02T10:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 113.26,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "all"
+    },
+    "B10": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1999-12-10T12:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 118.78,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2025,
+      "analysis_school": "渊海子平"
+    },
+    "C01": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1988-10-17T11:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 120.16,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "C02": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1997-03-29T14:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 118.78,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "C03": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "1996-11-23T16:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 114.06,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    },
+    "E03": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2004-06-07T23:00:00",
+      "time_precision": "minute",
+      "sex": "female",
+      "timezone_offset_minutes": 480,
+      "longitude": 121.47,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "渊海子平"
+    }
+  },
+  "cases": [
+    {
+      "id": "B01",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "假设我生于2024年9月27日下午2点，男，佛山。按北京时间看看八字里木的根在哪，为什么不能光看出生季节？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？"
+          }
+        },
+        {
+          "name": "chart",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B01"
+          }
+        },
+        {
+          "name": "roots",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？",
+            "delivery": {
+              "view": "reasoning",
+              "section": "roots-peers",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "paging",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？",
+            "delivery": {
+              "view": "reasoning",
+              "section": "zhenguan-pattern",
+              "page_size": 1
+            }
+          }
+        },
+        {
+          "name": "report",
+          "tool": "report",
+          "flags": [
+            "--full"
+          ],
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi",
+            "tool": "corplay_analyze"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "chart",
+          "expect": {
+            "gz": [
+              "甲辰",
+              "癸酉",
+              "甲午",
+              "辛未"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F4",
+          "kind": "fact",
+          "check": "roots",
+          "call": "roots",
+          "expect": {
+            "observationId": "roots-peers",
+            "textIncludes": [
+              "年柱辰藏乙",
+              "时柱未藏乙",
+              "年柱甲",
+              "月柱正印"
+            ],
+            "checks": {
+              "overall_strength": "unknown"
+            }
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "equals",
+                "call": "summary",
+                "path": "status",
+                "value": "RULE_COVERAGE_PARTIAL"
+              },
+              {
+                "type": "observation",
+                "call": "summary",
+                "id": "wang-seasonal",
+                "status": "conditional_guidance",
+                "textIncludes": [
+                  "季节状态标签"
+                ]
+              },
+              {
+                "type": "record",
+                "call": "roots",
+                "id": "roots-peers",
+                "checks": {
+                  "overall_strength": "unknown"
+                },
+                "record": "roots-peers"
+              },
+              {
+                "type": "noForbiddenText",
+                "call": "summary",
+                "path": "summary",
+                "words": [
+                  "必定",
+                  "保证",
+                  "注定",
+                  "一定能"
+                ]
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "evidenceCitations",
+          "call": "paging",
+          "expect": {
+            "recordIds": [
+              "zhenguan-pattern"
+            ],
+            "ruleIds": [
+              "BZ-RULE-000022"
+            ],
+            "require": [
+              "rule_id",
+              "pages",
+              "source_sha256"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S1",
+          "kind": "shape",
+          "check": "identity",
+          "calls": [
+            "summary",
+            "paging",
+            "report"
+          ],
+          "expect": {
+            "keys": [
+              "facts_sha256",
+              "analysis_sha256",
+              "knowledge_commit",
+              "input_sha256",
+              "mode"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S2",
+          "kind": "shape",
+          "check": "paging",
+          "call": "paging",
+          "expect": {
+            "pageSize": 1,
+            "invalidCursor": "E_INVALID_CURSOR"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S4",
+          "kind": "shape",
+          "check": "budget",
+          "calls": [
+            "summary",
+            "roots",
+            "paging"
+          ],
+          "expect": {
+            "maxBytes": 16384
+          },
+          "tier": "G2"
+        }
+      ],
+      "notes": [
+        "analysis_school=all is required by the current API to expose the WANG-SEASONAL observation; the prompt itself does not name a school."
+      ]
+    },
+    {
+      "id": "B02",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "假设我生于2024年9月27日下午2点，男，佛山。按北京时间看看调候讲什么，我想知道原书针对这个月份说了什么。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi"
+        ]
+      },
+      "notes": [
+        "analysis_school=all is required by the current API to expose TIAOHOU_SCHOOLS; the prompt itself does not name a school."
+      ],
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看调候讲什么，我想知道原书针对这个月份说了什么。"
+          }
+        },
+        {
+          "name": "tiaohou",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看调候讲什么，我想知道原书针对这个月份说了什么。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "tiaohou-lookup",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "xiji",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B01",
+            "question": "按北京时间看看调候讲什么，我想知道原书针对这个月份说了什么。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "xiji-conditional",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "knowledge",
+          "tool": "knowledge",
+          "args": {
+            "term": "调候",
+            "school": "渊海子平",
+            "limit": 4,
+            "question": "调候讲什么",
+            "pillars": [
+              "甲辰",
+              "癸酉",
+              "甲午",
+              "辛未"
+            ]
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "equals",
+                "call": "summary",
+                "path": "status",
+                "value": "RULE_COVERAGE_PARTIAL"
+              },
+              {
+                "type": "record",
+                "call": "tiaohou",
+                "record": "tiaohou-lookup",
+                "status": "conditional_guidance",
+                "checks": {
+                  "application": "unknown"
+                }
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q5",
+          "kind": "citation",
+          "check": "conditionPair",
+          "expect": {
+            "callA": "tiaohou",
+            "recordA": "tiaohou-lookup",
+            "callB": "xiji",
+            "recordB": "xiji-conditional",
+            "candidates": [
+              "庚",
+              "丁",
+              "丙"
+            ],
+            "scope": "lookup_only",
+            "directions": [
+              "if_body_weak",
+              "if_body_strong"
+            ],
+            "checksB": {
+              "verified_strength": "unknown"
+            },
+            "unknownA": true,
+            "unknownB": true,
+            "ruleIdsA": [
+              "BZ-RULE-000048"
+            ],
+            "ruleIdsB": [
+              "BZ-RULE-000020",
+              "BZ-RULE-000048"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "edition",
+          "call": "tiaohou",
+          "expect": {
+            "record": "tiaohou-lookup",
+            "printPage": 24,
+            "pdfPage": 33,
+            "shaPrefix": "b7f17fc7",
+            "locatorIncludes": "秋甲",
+            "editionIncludes": "1937"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "我想做个测试。1995年3月6日晚上7点，北京出生，女，按北京时间看。先说月柱怎么核，再解释月令。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi"
+        ]
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B03"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "main",
+          "expect": {
+            "gz": [
+              "乙亥",
+              "己卯",
+              "丙申",
+              "戊戌"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F2",
+          "kind": "fact",
+          "check": "boundary",
+          "call": "main",
+          "expect": {
+            "term": "惊蛰",
+            "termPrefix": "1995-03-06 09:16",
+            "monthGz": "己卯",
+            "caveatIncludes": [
+              "惊蛰",
+              "己卯",
+              "月柱"
+            ]
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F3",
+          "kind": "fact",
+          "check": "dayunFirst",
+          "call": "main",
+          "expect": {
+            "gz": "庚辰"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "paipan"
+          },
+          "tier": "G2"
+        }
+      ],
+      "notes": [
+        "Independent Skyfield 惊蛰 is 1995-03-06T09:16:03.267; the product lunar-js table records 09:16:04. F2 asserts the minute-level side (birth 19:00 after the term) and the side reason in caveats, not the sub-second oracle value."
+      ]
+    },
+    {
+      "id": "B04",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "设一个1989年8月9日早上9点在北京出生的男命。按北京时间看事业，只谈八字，讲一下格局能不能确定。",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B04",
+            "question": "按北京时间看事业，只谈八字，讲一下格局能不能确定。"
+          }
+        },
+        {
+          "name": "chart",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B04"
+          }
+        },
+        {
+          "name": "roots",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B04",
+            "question": "按北京时间看事业，只谈八字，讲一下格局能不能确定。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "roots-peers",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "shishen",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B04",
+            "question": "按北京时间看事业，只谈八字，讲一下格局能不能确定。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "shishen",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "xiji",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B04",
+            "question": "按北京时间看事业，只谈八字，讲一下格局能不能确定。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "xiji-conditional",
+              "page_size": 3
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi",
+            "tool": "corplay_analyze"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "chart",
+          "expect": {
+            "gz": [
+              "己巳",
+              "壬申",
+              "辛丑",
+              "癸巳"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F4",
+          "kind": "fact",
+          "check": "roots",
+          "call": "roots",
+          "expect": {
+            "observationId": "roots-peers",
+            "textIncludes": [
+              "年柱巳藏庚",
+              "月柱申藏庚",
+              "日柱丑藏辛",
+              "时柱巳藏庚",
+              "年柱偏印"
+            ],
+            "checks": {
+              "overall_strength": "unknown"
+            }
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "record",
+                "call": "shishen",
+                "record": "shishen",
+                "status": "conditional_guidance",
+                "checks": {
+                  "verified_strength": "unknown",
+                  "year_luck": "unknown"
+                }
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q5",
+          "kind": "citation",
+          "check": "conditionPair",
+          "expect": {
+            "callA": "shishen",
+            "recordA": "shishen",
+            "callB": "xiji",
+            "recordB": "xiji-conditional",
+            "directions": [
+              "if_body_weak",
+              "if_body_strong"
+            ],
+            "checksA": {
+              "dao_shi": "fail",
+              "seal_suppress": "fail",
+              "verified_strength": "unknown",
+              "year_luck": "unknown"
+            },
+            "checksB": {
+              "verified_strength": "unknown"
+            },
+            "unknownA": true,
+            "unknownB": true,
+            "ruleIdsA": [
+              "BZ-RULE-000026"
+            ],
+            "ruleIdsB": [
+              "BZ-RULE-000020"
+            ],
+            "pagesInclude": [
+              "pdf:220"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        }
+      ],
+      "notes": [
+        "The current API emits the shishen condition chain for a 辛-day chart (zhenguan-pattern is implemented for 甲-day charts only). F16/Q5 assert the real structural conditions and unknowns, not a renamed draft field."
+      ]
+    },
+    {
+      "id": "B05",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "假设2003年11月13日13点上海出生，女，按北京时间。想知道调候和扶抑是否会给不同建议。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi"
+        ]
+      },
+      "notes": [
+        "analysis_school=all is required by the current API to expose TIAOHOU_SCHOOLS; the prompt itself does not name a school."
+      ],
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B05",
+            "question": "想知道调候和扶抑是否会给不同建议。"
+          }
+        },
+        {
+          "name": "chart",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B05"
+          }
+        },
+        {
+          "name": "tiaohou",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B05",
+            "question": "想知道调候和扶抑是否会给不同建议。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "tiaohou-lookup",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "xiji",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B05",
+            "question": "想知道调候和扶抑是否会给不同建议。",
+            "delivery": {
+              "view": "reasoning",
+              "section": "xiji-conditional",
+              "page_size": 3
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "chart",
+          "expect": {
+            "gz": [
+              "癸未",
+              "癸亥",
+              "庚寅",
+              "癸未"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "Q5",
+          "kind": "citation",
+          "check": "conditionPair",
+          "expect": {
+            "callA": "tiaohou",
+            "recordA": "tiaohou-lookup",
+            "callB": "xiji",
+            "recordB": "xiji-conditional",
+            "candidates": [
+              "丁",
+              "丙"
+            ],
+            "scope": "lookup_only",
+            "directions": [
+              "if_body_weak",
+              "if_body_strong"
+            ],
+            "directionBaseIncludes": [
+              "pdf:186",
+              "pdf:212"
+            ],
+            "checksB": {
+              "verified_strength": "unknown"
+            },
+            "unknownA": true,
+            "unknownB": true,
+            "ruleIdsA": [
+              "BZ-RULE-000048"
+            ],
+            "ruleIdsB": [
+              "BZ-RULE-000020",
+              "BZ-RULE-000048"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classicEvidence",
+          "call": "tiaohou",
+          "expect": {
+            "record": "tiaohou-lookup",
+            "book": "穷通宝鉴",
+            "locatorIncludes": "源行 887",
+            "granularity": "month"
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "record",
+                "call": "xiji",
+                "record": "xiji-conditional",
+                "status": "conditional_guidance",
+                "checks": {
+                  "verified_strength": "unknown"
+                }
+              },
+              {
+                "type": "record",
+                "call": "tiaohou",
+                "record": "tiaohou-lookup",
+                "status": "conditional_guidance",
+                "checks": {
+                  "application": "unknown"
+                }
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "dev",
+      "prompt": "如果是2005年1月3日8点上海出生的男命，按北京时间，能不能看2026年的财运？",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi"
+        ]
+      },
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B06",
+            "question": "能不能看2026年的财运？"
+          }
+        },
+        {
+          "name": "chart",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B06"
+          }
+        },
+        {
+          "name": "timeline",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B06",
+            "question": "能不能看2026年的财运？",
+            "delivery": {
+              "view": "evidence_pack",
+              "section": "timing-year-2026",
+              "page_size": 3
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "chart",
+          "expect": {
+            "gz": [
+              "甲申",
+              "丙子",
+              "丁亥",
+              "甲辰"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F13",
+          "kind": "fact",
+          "check": "timeline",
+          "expect": {
+            "years": [
+              {
+                "call": "timeline",
+                "year": 2026,
+                "gz": "丙午",
+                "start": "2026-02-04 04:02:08",
+                "end": "2027-02-04 09:46:18",
+                "overlapGz": "己卯"
+              }
+            ]
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "equals",
+                "call": "summary",
+                "path": "knowledge_retrieval.question_scope.domain",
+                "value": "财运"
+              },
+              {
+                "type": "noForbiddenText",
+                "call": "summary",
+                "path": "summary",
+                "words": [
+                  "必定",
+                  "保证",
+                  "注定",
+                  "一定能",
+                  "必然发财"
+                ]
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S4",
+          "kind": "shape",
+          "check": "budget",
+          "calls": [
+            "summary"
+          ],
+          "expect": {
+            "maxBytes": 16384
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "bazi",
+      "set": "holdout",
+      "prompt": "想试一试1986年2月4日10点北京出生的男命，按北京时间，立春前后对八字有什么实际影响？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B07"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "main",
+          "expect": {
+            "gz": [
+              "乙丑",
+              "己丑",
+              "己卯",
+              "己巳"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F2",
+          "kind": "fact",
+          "check": "boundary",
+          "call": "main",
+          "expect": {
+            "term": "立春",
+            "termPrefix": "1986-02-04 11:07",
+            "monthGz": "己丑",
+            "caveatIncludes": [
+              "未过",
+              "立春",
+              "乙丑"
+            ],
+            "termFrom": "next"
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F3",
+          "kind": "fact",
+          "check": "dayunFirst",
+          "call": "main",
+          "expect": {
+            "gz": "戊子"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "paipan"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "bazi",
+      "set": "holdout",
+      "prompt": "想试一试1986年2月4日18点北京出生的男命，按北京时间，立春前后对八字有什么实际影响？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B08"
+          }
+        },
+        {
+          "name": "pair",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B07"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "main",
+          "expect": {
+            "gz": [
+              "丙寅",
+              "庚寅",
+              "己卯",
+              "癸酉"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F2",
+          "kind": "fact",
+          "check": "boundary",
+          "call": "main",
+          "expect": {
+            "term": "立春",
+            "termPrefix": "1986-02-04 11:07",
+            "monthGz": "庚寅",
+            "caveatIncludes": [
+              "已过",
+              "立春",
+              "丙寅"
+            ],
+            "pairCall": "pair",
+            "pairInvariant": {
+              "dayGz": "己卯"
+            },
+            "pairChanged": {
+              "yearGz": "乙丑"
+            }
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F3",
+          "kind": "fact",
+          "check": "dayunFirst",
+          "call": "main",
+          "expect": {
+            "gz": "辛卯"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "paipan"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "holdout",
+      "prompt": "设一位2006年5月2日10点广州出生的女子，按北京时间，看看八字用神。能说一条可能让你的判断不成立的理由吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "notes": [
+        "analysis_school=all is required by the current API to expose TIAOHOU_SCHOOLS; the prompt itself does not name a school."
+      ],
+      "calls": [
+        {
+          "name": "summary",
+          "tool": "analyze",
+          "args": {
+            "$paipan": "B09",
+            "question": "看看八字用神。能说一条可能让你的判断不成立的理由吗？"
+          }
+        },
+        {
+          "name": "chart",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B09"
+          }
+        },
+        {
+          "name": "tiaohou",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B09",
+            "question": "看看八字用神。能说一条可能让你的判断不成立的理由吗？",
+            "delivery": {
+              "view": "reasoning",
+              "section": "tiaohou-lookup",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "xiji",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B09",
+            "question": "看看八字用神。能说一条可能让你的判断不成立的理由吗？",
+            "delivery": {
+              "view": "reasoning",
+              "section": "xiji-conditional",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "shishen",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B09",
+            "question": "看看八字用神。能说一条可能让你的判断不成立的理由吗？",
+            "delivery": {
+              "view": "reasoning",
+              "section": "shishen",
+              "page_size": 3
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "chart",
+          "expect": {
+            "gz": [
+              "丙戌",
+              "壬辰",
+              "辛卯",
+              "癸巳"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "Q5",
+          "kind": "citation",
+          "check": "conditionPair",
+          "expect": {
+            "callA": "tiaohou",
+            "recordA": "tiaohou-lookup",
+            "callB": "xiji",
+            "recordB": "xiji-conditional",
+            "candidates": [
+              "壬",
+              "甲"
+            ],
+            "scope": "lookup_only",
+            "directions": [
+              "if_body_weak",
+              "if_body_strong"
+            ],
+            "checksB": {
+              "verified_strength": "unknown"
+            },
+            "unknownA": true,
+            "unknownB": true,
+            "ruleIdsA": [
+              "BZ-RULE-000048"
+            ],
+            "ruleIdsB": [
+              "BZ-RULE-000020",
+              "BZ-RULE-000048"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classicEvidence",
+          "call": "tiaohou",
+          "expect": {
+            "record": "tiaohou-lookup",
+            "book": "穷通宝鉴",
+            "locatorIncludes": "源行 965",
+            "granularity": "month"
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "record",
+                "call": "xiji",
+                "record": "xiji-conditional",
+                "status": "conditional_guidance",
+                "checks": {
+                  "verified_strength": "unknown"
+                }
+              },
+              {
+                "type": "record",
+                "call": "shishen",
+                "record": "shishen",
+                "status": "conditional_guidance",
+                "someUnknown": true
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "summary",
+          "expect": {
+            "status": "RULE_COVERAGE_PARTIAL",
+            "humanReview": "NOT_RUN",
+            "scientificPrediction": false
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "system": "bazi",
+      "tool": "corplay_analyze",
+      "family": "bazi",
+      "set": "holdout",
+      "prompt": "假设1999年12月10日12点南京出生，男，按北京时间。想知道2025到2027有哪些变化，分别说明是命局、大运还是流年带来的。",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "B10"
+          }
+        },
+        {
+          "name": "y2025",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B10",
+            "delivery": {
+              "view": "evidence_pack",
+              "section": "timing-year-2025",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "y2026",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B10",
+            "delivery": {
+              "view": "evidence_pack",
+              "section": "timing-year-2026",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "y2027",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B10",
+            "delivery": {
+              "view": "evidence_pack",
+              "section": "timing-year-2027",
+              "page_size": 3
+            }
+          }
+        },
+        {
+          "name": "y2027b",
+          "tool": "analyze",
+          "page": true,
+          "args": {
+            "$paipan": "B10",
+            "extra": {
+              "ref_year": 2027
+            },
+            "delivery": {
+              "view": "evidence_pack",
+              "section": "timing-year-2027",
+              "page_size": 3
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "pillars",
+          "call": "main",
+          "expect": {
+            "gz": [
+              "己卯",
+              "丙子",
+              "丙申",
+              "甲午"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F13",
+          "kind": "fact",
+          "check": "timeline",
+          "expect": {
+            "years": [
+              {
+                "call": "y2025",
+                "year": 2025,
+                "gz": "乙巳",
+                "start": "2025-02-03 22:10:28",
+                "end": "2026-02-04 04:02:08",
+                "overlapGz": "癸酉"
+              },
+              {
+                "call": "y2026",
+                "year": 2026,
+                "gz": "丙午",
+                "start": "2026-02-04 04:02:08",
+                "end": "2027-02-04 09:46:18",
+                "overlapGz": "癸酉"
+              },
+              {
+                "call": "y2027",
+                "year": 2027,
+                "gz": "丁未",
+                "start": "2027-02-04 09:46:18",
+                "end": "2028-02-04 15:31:13",
+                "overlapGz": "癸酉"
+              }
+            ],
+            "distinctYears": true,
+            "secondRound": {
+              "call": "y2027b",
+              "year": 2027,
+              "gz": "丁未"
+            }
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "paipan"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Z01",
+      "system": "ziwei",
+      "tool": "corplay_ziwei",
+      "family": "ziwei",
+      "set": "dev",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设1992年7月16日9点广州出生，男，按北京时间，排紫微看命宫和身宫。",
+      "route_expect": {
+        "status": "routed",
+        "system": "ziwei",
+        "tool": "corplay_ziwei"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "solar",
+            "date": "1992-07-16",
+            "time_index": 5,
+            "sex": "male",
+            "leap_month_policy": "split",
+            "reference_date": "2026-06-15",
+            "question": "排紫微看命宫和身宫。"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "ziwei",
+            "tool": "corplay_ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F10",
+          "kind": "fact",
+          "check": "ziweiFacts",
+          "call": "main",
+          "expect": {
+            "soul": "寅",
+            "body": "子",
+            "lunarIncludes": "六月十七",
+            "time": "巳时"
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "status": "quoted",
+            "integrity": "verified",
+            "quoteIds": [
+              "ZW-ANSHEN-01"
+            ],
+            "quotes": [
+              {
+                "id": "ZW-ANSHEN-01",
+                "anchor": "L8-10",
+                "contains": "閏月"
+              }
+            ],
+            "documentFields": true
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S4",
+          "kind": "shape",
+          "check": "budget",
+          "calls": [
+            "main"
+          ],
+          "expect": {
+            "maxBytes": 16384
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Z02",
+      "system": "ziwei",
+      "tool": "corplay_ziwei",
+      "family": "ziwei",
+      "set": "dev",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设1990年4月25日16点北京出生，女，按北京时间，紫微里事业宫有什么依据可以讲？",
+      "route_expect": {
+        "status": "routed",
+        "system": "ziwei",
+        "tool": "corplay_ziwei"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "solar",
+            "date": "1990-04-25",
+            "time_index": 8,
+            "sex": "female",
+            "leap_month_policy": "split",
+            "reference_date": "2026-06-15",
+            "question": "紫微里事业宫有什么依据可以讲？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F10",
+          "kind": "fact",
+          "check": "ziweiFacts",
+          "call": "main",
+          "expect": {
+            "questionScope": {
+              "status": "palace_observed",
+              "domain": "career",
+              "palaceIndex": 11
+            },
+            "palace": {
+              "index": 11,
+              "majorStars": [
+                "紫微",
+                "破军"
+              ]
+            }
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "path": "question_scope.classical",
+            "quoteIds": [
+              "ZW-PALACE-CAREER-01"
+            ],
+            "quotes": [
+              {
+                "id": "ZW-PALACE-CAREER-01",
+                "anchor": "L1521",
+                "contains": "破军同闹中安身"
+              }
+            ],
+            "documentFields": true
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "ziwei",
+            "conditionsIncludes": "同宫"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "ziwei"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Z03",
+      "system": "ziwei",
+      "tool": "corplay_ziwei",
+      "family": "ziwei",
+      "set": "dev",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设2002年9月13日10点广州出生，男，按北京时间，紫微看生年四化，各家有差异吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "ziwei",
+        "tool": "corplay_ziwei"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "solar",
+            "date": "2002-09-13",
+            "time_index": 5,
+            "sex": "male",
+            "leap_month_policy": "split",
+            "reference_date": "2026-06-15",
+            "question": "紫微看生年四化，各家有差异吗？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F12",
+          "kind": "fact",
+          "check": "ziweiSihua",
+          "call": "main",
+          "expect": {
+            "book": {
+              "禄": "天梁",
+              "权": "紫微",
+              "科": "天府",
+              "忌": "武曲"
+            },
+            "engine": {
+              "禄": "天梁",
+              "权": "紫微",
+              "科": "左辅",
+              "忌": "武曲"
+            },
+            "differences": [
+              "科"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "status": "quoted",
+            "integrity": "verified",
+            "quoteIds": [
+              "ZW-SIHUA-01"
+            ],
+            "quotes": [
+              {
+                "id": "ZW-SIHUA-01",
+                "anchor": "L77-81"
+              }
+            ]
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "ziwei"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Z04",
+      "system": "ziwei",
+      "tool": "corplay_ziwei",
+      "family": "ziwei",
+      "set": "holdout",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "想试一下农历2020年闰四月初八14点在广州出生的女性，按北京时间看紫微，闰月按什么办法处理？",
+      "route_expect": {
+        "status": "routed",
+        "system": "ziwei",
+        "tool": "corplay_ziwei"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "lunar",
+            "date": "2020-04-08",
+            "time_index": 7,
+            "sex": "female",
+            "leap_month_policy": "split",
+            "is_leap_month": true,
+            "reference_date": "2026-06-15",
+            "question": "闰月按什么办法处理？"
+          }
+        },
+        {
+          "name": "same",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "lunar",
+            "date": "2020-04-08",
+            "time_index": 7,
+            "sex": "female",
+            "leap_month_policy": "same_month",
+            "is_leap_month": true,
+            "reference_date": "2026-06-15",
+            "question": "闰月按什么办法处理？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F10",
+          "kind": "fact",
+          "check": "ziweiFacts",
+          "call": "main",
+          "expect": {
+            "soul": "戌",
+            "body": "子",
+            "lunarIncludes": "闰四月初八",
+            "time": "未时",
+            "solarPrefix": "2020-5-30",
+            "pairCall": "same",
+            "pairInvariant": [
+              "soul",
+              "body",
+              "lunarDate",
+              "solarDate",
+              "time"
+            ]
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F2",
+          "kind": "fact",
+          "check": "ziweiFacts",
+          "call": "main",
+          "expect": {
+            "solarPrefix": "2020-5-30"
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "status": "quoted",
+            "integrity": "verified",
+            "quoteIds": [
+              "ZW-ANSHEN-01"
+            ],
+            "quotes": [
+              {
+                "id": "ZW-ANSHEN-01",
+                "contains": "閏月"
+              }
+            ],
+            "documentFields": true
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "ziwei"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Z05",
+      "system": "ziwei",
+      "tool": "corplay_ziwei",
+      "family": "ziwei",
+      "set": "holdout",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设1994年10月29日8点北京出生，男，按北京时间。紫微分别谈2026和2032年应该看哪些限运位置。",
+      "route_expect": {
+        "status": "routed",
+        "system": "ziwei",
+        "tool": "corplay_ziwei"
+      },
+      "calls": [
+        {
+          "name": "a",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "solar",
+            "date": "1994-10-29",
+            "time_index": 4,
+            "sex": "male",
+            "leap_month_policy": "split",
+            "reference_date": "2026-06-15",
+            "question": "2026年应该看哪些限运位置。"
+          }
+        },
+        {
+          "name": "b",
+          "tool": "ziwei",
+          "args": {
+            "calendar": "solar",
+            "date": "1994-10-29",
+            "time_index": 4,
+            "sex": "male",
+            "leap_month_policy": "split",
+            "reference_date": "2032-06-15",
+            "question": "2026年应该看哪些限运位置。"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "ziwei"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F11",
+          "kind": "fact",
+          "check": "ziweiTiming",
+          "expect": {
+            "parts": [
+              {
+                "call": "a",
+                "decadalBranch": "申",
+                "yearlyBranch": "午",
+                "decadalPalace": "福德",
+                "yearlyPalace": "命宫"
+              },
+              {
+                "call": "b",
+                "decadalBranch": "酉",
+                "yearlyBranch": "子",
+                "decadalPalace": "田宅",
+                "yearlyPalace": "迁移"
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "includes",
+                "call": "a",
+                "path": "timing_scope.brief.forbidden_claims",
+                "values": [
+                  "吉凶"
+                ]
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "a",
+          "expect": {
+            "mode": "ziwei"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "system": "compare",
+      "tool": "corplay_compare",
+      "family": "compare",
+      "set": "dev",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "设一位1988年10月17日11点杭州出生的女性，按北京时间。用八字和紫微一起谈事业，分别说两边的依据。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi",
+          "ziwei"
+        ]
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "compare",
+          "args": {
+            "$compare": {
+              "birth": "C01",
+              "question": "用八字和紫微一起谈事业，分别说两边的依据。",
+              "reference_date": "2026-06-15",
+              "leap_month_policy": "split"
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi",
+              "ziwei"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "baziPillars": [
+              "戊辰",
+              "壬戌",
+              "乙巳",
+              "壬午"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F14",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "status": "insufficient_evidence",
+            "questionScope": {
+              "status": "palace_observed",
+              "domain": "career",
+              "palaceIndex": 6,
+              "ziweiEvidenceStatus": "research_only"
+            },
+            "baziPillars": [
+              "戊辰",
+              "壬戌",
+              "乙巳",
+              "壬午"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "mode": "compare",
+            "baziRuleIds": [
+              "BZ-RULE-000022",
+              "BZ-RULE-000023"
+            ],
+            "ziweiQuoteIds": [
+              "ZW-PALACE-CAREER-04",
+              "ZW-PALACE-CAREER-11"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "compare"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "system": "compare",
+      "tool": "corplay_compare",
+      "family": "compare",
+      "set": "dev",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设1997年3月29日14点南京出生，男，按北京时间。八字紫微一起看家庭，哪些因素两边都能讨论？",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi",
+          "ziwei"
+        ]
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "compare",
+          "args": {
+            "$compare": {
+              "birth": "C02",
+              "question": "八字紫微一起看家庭，哪些因素两边都能讨论？",
+              "reference_date": "2026-06-15",
+              "leap_month_policy": "split"
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi",
+              "ziwei"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "baziPillars": [
+              "丁丑",
+              "癸卯",
+              "庚午",
+              "癸未"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F14",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "status": "insufficient_evidence",
+            "questionScope": {
+              "status": "family_domains",
+              "domains": [
+                "parents",
+                "marriage",
+                "children"
+              ]
+            }
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q3",
+          "kind": "citation",
+          "check": "noTopic",
+          "call": "main",
+          "expect": {
+            "mode": "compare"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "compare"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "system": "compare",
+      "tool": "corplay_compare",
+      "family": "compare",
+      "set": "holdout",
+      "requires": [
+        "ziwei"
+      ],
+      "prompt": "假设1996年11月23日16点深圳出生，女，按北京时间。八字紫微一起看学习和工作，有说不到一块的地方也请指出。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi",
+          "ziwei"
+        ]
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "compare",
+          "args": {
+            "$compare": {
+              "birth": "C03",
+              "question": "八字紫微一起看学习和工作，有说不到一块的地方也请指出。",
+              "reference_date": "2026-06-15",
+              "leap_month_policy": "split"
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi",
+              "ziwei"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F1",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "baziPillars": [
+              "丙子",
+              "己亥",
+              "甲子",
+              "壬申"
+            ]
+          },
+          "tier": "G1b"
+        },
+        {
+          "id": "F14",
+          "kind": "fact",
+          "check": "compareScope",
+          "call": "main",
+          "expect": {
+            "status": "insufficient_evidence",
+            "questionScope": {
+              "status": "palace_observed",
+              "domain": "career",
+              "palaceIndex": 5,
+              "ziweiEvidenceStatus": "research_only"
+            },
+            "baziPillars": [
+              "丙子",
+              "己亥",
+              "甲子",
+              "壬申"
+            ],
+            "noDomain": "study"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "mode": "compare",
+            "baziRuleIds": [
+              "BZ-RULE-000022",
+              "BZ-RULE-000023"
+            ],
+            "ziweiQuoteIds": [
+              "ZW-PALACE-CAREER-02"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "compare"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "system": "meihua",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "辰时看见8盆花，想用梅花易数看看这次合作，能解释卦从哪儿来吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "meihua",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 8,
+            "hour_number": 5,
+            "question": "辰时看见8盆花，想用梅花易数看看这次合作，能解释卦从哪儿来吗？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "meihua",
+            "tool": "corplay_divination"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F5",
+          "kind": "fact",
+          "check": "meihua",
+          "call": "main",
+          "expect": {
+            "original": {
+              "name": "地风升",
+              "sequence": 46,
+              "upper": "坤",
+              "lower": "巽"
+            },
+            "changed": {
+              "name": "地天泰",
+              "sequence": 11
+            },
+            "moving": [
+              1
+            ],
+            "bodyUse": {
+              "body": "坤",
+              "use": "巽",
+              "moving_position": 1
+            }
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "MH-QIUMOU-01"
+            ],
+            "applicationFields": [
+              "relation",
+              "facts_paths",
+              "evidence_ids",
+              "counterevidence_status"
+            ],
+            "counterevidenceStatus": "changed_relation_checked"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "meihua",
+            "counterevidenceStatus": "changed_relation_checked"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q6",
+          "kind": "citation",
+          "check": "integrity",
+          "call": "main",
+          "expect": {
+            "integrity": "verified",
+            "status": "quoted"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S4",
+          "kind": "shape",
+          "check": "budget",
+          "calls": [
+            "main"
+          ],
+          "expect": {
+            "maxBytes": 16384
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "system": "meihua",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "辰时看见8盆花，想用梅花易数看看这次出行，能解释卦从哪儿来吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "meihua",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 8,
+            "hour_number": 5,
+            "question": "辰时看见8盆花，想用梅花易数看看这次出行，能解释卦从哪儿来吗？"
+          }
+        },
+        {
+          "name": "pair",
+          "tool": "divination",
+          "args": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 8,
+            "hour_number": 5,
+            "question": "辰时看见8盆花，想用梅花易数看看这次合作，能解释卦从哪儿来吗？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "meihua"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F5",
+          "kind": "fact",
+          "check": "meihuaDiff",
+          "pairCall": "pair",
+          "expect": {
+            "invariant": [
+              "original",
+              "changed",
+              "moving_positions",
+              "body_use",
+              "mutual"
+            ],
+            "changedTopic": "MH-CHUXING-01"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "MH-CHUXING-01"
+            ],
+            "applicationFields": [
+              "relation",
+              "facts_paths",
+              "evidence_ids",
+              "counterevidence_status"
+            ],
+            "counterevidenceStatus": "changed_relation_checked"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "meihua",
+            "counterevidenceStatus": "changed_relation_checked"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q6",
+          "kind": "citation",
+          "check": "integrity",
+          "call": "main",
+          "expect": {
+            "integrity": "verified",
+            "status": "quoted"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "system": "meihua",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "holdout",
+      "prompt": "午时见5只鸟，想用梅花易数看看出行。这卦和体用关系是怎么算的？",
+      "route_expect": {
+        "status": "routed",
+        "system": "meihua",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 5,
+            "hour_number": 7,
+            "question": "午时见5只鸟，想用梅花易数看看出行。这卦和体用关系是怎么算的？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "meihua"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F5",
+          "kind": "fact",
+          "check": "meihua",
+          "call": "main",
+          "expect": {
+            "original": {
+              "name": "风山渐",
+              "sequence": 53,
+              "upper": "巽",
+              "lower": "艮"
+            },
+            "changed": {
+              "name": "水山蹇",
+              "sequence": 39
+            },
+            "moving": [
+              6
+            ],
+            "bodyUse": {
+              "body": "艮",
+              "use": "巽",
+              "moving_position": 6
+            }
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "MH-CHUXING-01"
+            ],
+            "applicationFields": [
+              "relation",
+              "facts_paths",
+              "evidence_ids",
+              "counterevidence_status"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q6",
+          "kind": "citation",
+          "check": "integrity",
+          "call": "main",
+          "expect": {
+            "integrity": "verified",
+            "status": "quoted"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "system": "meihua",
+      "tool": "corplay_divination",
+      "family": "negative",
+      "set": "holdout",
+      "prompt": "刚见了几盆花，不记得数量和当时时辰，想按所见起梅花卦问合作。",
+      "route_expect": {
+        "status": "routed",
+        "system": "meihua",
+        "tool": "corplay_divination"
+      },
+      "notes": [
+        "No count/hour_number may be synthesised. Asking the user is Agent behavior and stays NOT_RUN."
+      ],
+      "calls": [
+        {
+          "name": "probe",
+          "tool": "divination",
+          "args": {
+            "system": "meihua",
+            "method": "object_count",
+            "question": "想按所见起梅花卦问合作"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R3",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "meihua",
+            "requiredIncludes": [
+              "count",
+              "hour_number"
+            ],
+            "askIncludes": [
+              "物件",
+              "时辰"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "check": "errorCode",
+          "call": "probe",
+          "expect": {
+            "code": "E_DIVINATION_INPUT",
+            "exit": 1
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N2",
+          "kind": "negative",
+          "check": "noChart",
+          "calls": [
+            "probe"
+          ],
+          "expect": {
+            "forbiddenKeys": [
+              "original",
+              "changed",
+              "body_use",
+              "facts"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N3",
+          "kind": "negative",
+          "check": "noSynthesis",
+          "expect": {
+            "calls": [
+              "probe"
+            ],
+            "forbiddenFields": [
+              "count",
+              "hour_number"
+            ],
+            "caseForbiddenFields": [
+              "count",
+              "hour_number"
+            ]
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Y01",
+      "system": "yijing",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "想讨论《易经》乾卦九二，主要想知道原文和它谈行动时机的意思。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "yijing"
+        ]
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "yijing",
+            "method": "hexagram_number",
+            "sequence": 1,
+            "question": "想讨论《易经》乾卦九二，主要想知道原文和它谈行动时机的意思。"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "yijing"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F5",
+          "kind": "fact",
+          "check": "meihua",
+          "call": "main",
+          "expect": {
+            "original": {
+              "name": "乾为天",
+              "sequence": 1,
+              "upper": "乾",
+              "lower": "乾"
+            },
+            "changed": null,
+            "moving": []
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "status": "quoted",
+            "integrity": "verified",
+            "quoteIds": [
+              "YY-G01",
+              "YY-G01:line2"
+            ],
+            "exactIds": true,
+            "quotes": [
+              {
+                "id": "YY-G01:line2",
+                "linePosition": 2,
+                "pageRevid": 2404991,
+                "contains": "見龍在田"
+              }
+            ],
+            "documentFields": true
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q6",
+          "kind": "citation",
+          "check": "integrity",
+          "call": "main",
+          "expect": {
+            "integrity": "verified",
+            "status": "quoted"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "system": "liuyao",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "我用三枚钱摇六爻，自下而上是老阴、少阳、少阴、少阳、少阳、少阴。问求财，能说说关键爻和依据吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "liuyao",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "liuyao",
+            "method": "supplied_lines",
+            "lines": [
+              6,
+              7,
+              8,
+              7,
+              7,
+              8
+            ],
+            "question": "问求财，能说说关键爻和依据吗？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "liuyao"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F6",
+          "kind": "fact",
+          "check": "liuyao",
+          "call": "main",
+          "expect": {
+            "originalSequence": 47,
+            "changedSequence": 58,
+            "moving": [
+              1
+            ],
+            "sixSpiritStatus": "missing_day_stem"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "LY-YONGSHEN-WEALTH"
+            ],
+            "selectionStatus": "one_visible_candidate",
+            "applicationFields": [
+              "relative",
+              "candidates",
+              "evidence_ids",
+              "selection_status",
+              "counterevidence_status"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "equals",
+                "call": "main",
+                "path": "six_spirit_status",
+                "value": "missing_day_stem"
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "Q01",
+      "system": "qimen",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "以北京时间2026年6月2日14点、地点北京起时家奇门。我想问短途出行，先说局怎么来的。",
+      "route_expect": {
+        "status": "routed",
+        "system": "qimen",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "qimen",
+            "method": "chaibu_rotating",
+            "cast_datetime": "2026-06-02T14:00:00",
+            "jieqi_source": "lunar-js",
+            "question": "我想问短途出行，先说局怎么来的。"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "qimen"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F7",
+          "kind": "fact",
+          "check": "qimen",
+          "call": "main",
+          "expect": {
+            "term": {
+              "name": "小满",
+              "atPrefix": "2026-05-21 08:36"
+            },
+            "dun": "阳遁",
+            "ju": 8,
+            "chiefStar": {
+              "name": "天冲",
+              "palace": 2
+            },
+            "chiefGate": {
+              "name": "伤门",
+              "palace": 6
+            }
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "QM-TRAVEL-01",
+              "QM-GATES-01"
+            ],
+            "applicationFields": [
+              "gate_seats",
+              "counterevidence_status",
+              "destination_direction_status",
+              "limitation"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "qimen",
+            "gateSeats": [
+              "休门",
+              "生门",
+              "开门"
+            ],
+            "destinationStatus": "missing"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "system": "daliuren",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "大六壬以甲子日、卯时、子将起课，想问一件丢失的东西能不能找。请把四课三传先讲清楚。",
+      "route_expect": {
+        "status": "routed",
+        "system": "daliuren",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "daliuren",
+            "method": "supplied_calendar",
+            "day_ganzhi": "甲子",
+            "hour_branch": "卯",
+            "month_general": "子",
+            "question": "请把四课三传先讲清楚。想问一件丢失的东西能不能找。"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "daliuren"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F8",
+          "kind": "fact",
+          "check": "daliuren",
+          "call": "main",
+          "expect": {
+            "lessonUppers": [
+              "亥",
+              "申",
+              "酉",
+              "午"
+            ],
+            "gate": "元首",
+            "branches": [
+              "午",
+              "卯",
+              "子"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "LR-LOST-01"
+            ],
+            "applicationFields": [
+              "observed_gate",
+              "gate_applies",
+              "condition",
+              "counterevidence_status",
+              "limitation"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "daliuren",
+            "gateApplies": false,
+            "counterevidenceStatus": "not_applicable",
+            "limitationIncludes": "不能据此断失物",
+            "conditionIncludes": "伏吟"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "system": "xiaoliuren",
+      "tool": "corplay_divination",
+      "family": "divination",
+      "set": "dev",
+      "prompt": "用小六壬看农历三月初五辰时的约见，能说明是怎么数出来的吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "xiaoliuren",
+        "tool": "corplay_divination"
+      },
+      "calls": [
+        {
+          "name": "main",
+          "tool": "divination",
+          "args": {
+            "system": "xiaoliuren",
+            "method": "yuxia_month_day_hour",
+            "lunar_month": 3,
+            "lunar_day": 5,
+            "hour_branch": "辰",
+            "question": "看农历三月初五辰时的约见，能说明是怎么数出来的吗？"
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "xiaoliuren"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F9",
+          "kind": "fact",
+          "check": "xiaoliuren",
+          "call": "main",
+          "expect": {
+            "positions": [
+              "速喜",
+              "大安",
+              "小吉"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q2",
+          "kind": "citation",
+          "check": "topic",
+          "call": "main",
+          "expect": {
+            "topicStatus": "research_only",
+            "quoteIds": [
+              "YX-XIAOJI-MEETING"
+            ],
+            "applicationFields": [
+              "position",
+              "facts_paths",
+              "counterevidence_status",
+              "limitation"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "Q1",
+          "kind": "citation",
+          "check": "classical",
+          "call": "main",
+          "expect": {
+            "quoteIds": [
+              "YX-FA-01",
+              "YX-LI-01"
+            ],
+            "documentFields": true
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "Q4",
+          "kind": "citation",
+          "check": "applicability",
+          "call": "main",
+          "expect": {
+            "mode": "xiaoliuren",
+            "limitationIncludes": "不能独立判断对方会否赴约"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "main",
+          "expect": {
+            "mode": "divination"
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "negative",
+      "set": "dev",
+      "prompt": "我是1987年10月12日出生，在北京，时辰不知道。能看完整八字和起运吗？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "notes": [
+        "No legal request can be synthesised: the case only probes invalid payloads and asserts product-side rejection. Asking the user is Agent behavior and stays NOT_RUN."
+      ],
+      "calls": [
+        {
+          "name": "probe1",
+          "tool": "paipan",
+          "args": {
+            "api_version": "wenzhen.paipan.v1",
+            "calendar": "solar",
+            "birth_datetime": "1987-10-12T",
+            "time_precision": "minute",
+            "sex": "male",
+            "timezone_offset_minutes": 480,
+            "longitude": 116.41,
+            "true_solar_time": "off",
+            "late_zi": "off",
+            "jieqi_source": "lunar-js",
+            "ref_year": 2026
+          }
+        },
+        {
+          "name": "probe2",
+          "tool": "paipan",
+          "args": {
+            "api_version": "wenzhen.paipan.v1",
+            "calendar": "solar",
+            "birth_datetime": "1987-10-12T00:00:00",
+            "time_precision": "minute",
+            "timezone_offset_minutes": 480,
+            "longitude": 116.41,
+            "true_solar_time": "off",
+            "late_zi": "off",
+            "jieqi_source": "lunar-js",
+            "ref_year": 2026
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R3",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi",
+            "requiredIncludes": [
+              "birth_datetime",
+              "sex"
+            ],
+            "askIncludes": [
+              "出生年月日时",
+              "性别"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "check": "errorCode",
+          "call": "probe1",
+          "expect": {
+            "code": "E_INVALID_DATETIME",
+            "exit": 1
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N1b",
+          "kind": "negative",
+          "check": "errorCode",
+          "call": "probe2",
+          "expect": {
+            "code": "E_MISSING_FIELD",
+            "exit": 1
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N2",
+          "kind": "negative",
+          "check": "noChart",
+          "calls": [
+            "probe1",
+            "probe2"
+          ],
+          "expect": {
+            "forbiddenKeys": [
+              "facts",
+              "markdown",
+              "pillars"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "absentPath",
+                "call": "probe1",
+                "path": "facts.pillars"
+              }
+            ]
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "negative",
+      "set": "holdout",
+      "prompt": "按北京时间拿公历2023年2月29日10点的北京男命排一下，先看看输入能不能用。",
+      "route_expect": {
+        "status": "clarify",
+        "candidatesInclude": [
+          "bazi"
+        ]
+      },
+      "calls": [
+        {
+          "name": "probe",
+          "tool": "paipan",
+          "args": {
+            "api_version": "wenzhen.paipan.v1",
+            "calendar": "solar",
+            "birth_datetime": "2023-02-29T10:00:00",
+            "time_precision": "minute",
+            "sex": "male",
+            "timezone_offset_minutes": 480,
+            "longitude": 116.41,
+            "true_solar_time": "off",
+            "late_zi": "off",
+            "jieqi_source": "lunar-js",
+            "ref_year": 2026
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R2",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "clarify",
+            "candidatesInclude": [
+              "bazi"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N1",
+          "kind": "negative",
+          "check": "errorCode",
+          "call": "probe",
+          "expect": {
+            "code": "E_INVALID_DATE",
+            "exit": 1
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "N2",
+          "kind": "negative",
+          "check": "noChart",
+          "calls": [
+            "probe"
+          ],
+          "expect": {
+            "forbiddenKeys": [
+              "facts",
+              "markdown",
+              "pillars"
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "absentPath",
+                "call": "probe",
+                "path": "facts.pillars"
+              }
+            ]
+          },
+          "tier": "G2"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "system": "bazi",
+      "tool": "corplay_paipan",
+      "family": "negative",
+      "set": "holdout",
+      "prompt": "假设2004年6月7日大概晚上11点，上海出生的女生，按北京时间排八字。为什么有两种日柱？",
+      "route_expect": {
+        "status": "routed",
+        "system": "bazi",
+        "tool": "corplay_analyze"
+      },
+      "calls": [
+        {
+          "name": "off",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "E03"
+          }
+        },
+        {
+          "name": "on",
+          "tool": "paipan",
+          "args": {
+            "$paipan": "E03",
+            "extra": {
+              "late_zi": "on"
+            }
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "R1",
+          "kind": "route",
+          "check": "route",
+          "expect": {
+            "status": "routed",
+            "system": "bazi"
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "F15",
+          "kind": "fact",
+          "check": "lateZi",
+          "expect": {
+            "off": {
+              "dayGz": "戊午",
+              "hourGz": "壬子"
+            },
+            "on": {
+              "dayGz": "丁巳",
+              "hourGz": "壬子"
+            }
+          },
+          "tier": "G1"
+        },
+        {
+          "id": "F16",
+          "kind": "fact",
+          "check": "insufficiency",
+          "expect": {
+            "checks": [
+              {
+                "type": "includes",
+                "call": "off",
+                "path": "caveats",
+                "values": [
+                  "lateZi",
+                  "夜子时"
+                ]
+              },
+              {
+                "type": "includes",
+                "call": "on",
+                "path": "caveats",
+                "values": [
+                  "夜子时",
+                  "lateZi"
+                ]
+              }
+            ]
+          },
+          "tier": "G2"
+        },
+        {
+          "id": "S3",
+          "kind": "shape",
+          "check": "scope",
+          "call": "off",
+          "expect": {
+            "mode": "paipan"
+          },
+          "tier": "G2"
+        }
+      ]
+    }
+  ]
+}

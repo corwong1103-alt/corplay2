@@ -1,0 +1,12 @@
+{
+ "schema": "corplay.ziwei.brightness-comparison.v1-SUPERSEDED",
+ "superseded": true,
+ "superseded_by": "comparison.json",
+ "superseded_reason": "v1 解析器在纯数据行截断落陷列（slice(0,7)），且未带原文行摘录；v2 修复后经子宫三元组硬验证（天机=庙、紫微=平和、太阳=落陷）",
+ "original_totals": {
+  "comparable": 147,
+  "agree": 16,
+  "diverge": 131,
+  "unreachable_pairs": 21
+ }
+}

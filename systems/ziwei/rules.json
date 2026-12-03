@@ -1,0 +1,28 @@
+{
+  "rule_id": "ZW-QS-P0001",
+  "system": "ziwei",
+  "school": "紫微斗數全書所载格例",
+  "category": "格例",
+  "source_id": "ZW-QS-WIKISOURCE-2268626",
+  "source_version": "Wikisource oldid 2268626",
+  "source_locator": "卷三・論諸星同垣各司所宜分別富貴貧賤夭壽",
+  "source_url": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+  "required_conditions": [
+    {"id":"ziwei_tianfu_in_soul","fact":"two_stars_in_soul","operator":"equals","expected":true},
+    {"id":"soul_in_yin_or_shen","fact":"soul_branch","operator":"one_of","expected":["寅","申"]},
+    {"id":"jia_birth_year","fact":"year_stem","operator":"equals","expected":"甲"},
+    {"id":"affliction_exclusion","fact":"affliction_excluded","operator":"equals","expected":true}
+  ],
+  "supporting_conditions": [],
+  "breaking_conditions": [],
+  "exceptions": [],
+  "rescue_conditions": [],
+  "dependencies": [],
+  "priority": 0,
+  "applicable_domains": ["命局结构"],
+  "interpretation": "核查紫微天府同守命宫的格例条件。",
+  "limitations": ["当前底本和煞曜排除范围仍待校勘。","未做独立紫微专业判断。"],
+  "review_status": "candidate",
+  "license": "bibliographic_reference_only",
+  "test_cases": ["patterns.test.mjs:Zi Fu source example keeps unencoded exclusions unknown","patterns.test.mjs:negative chart cannot be promoted through an unknown exclusion"]
+}

@@ -1,0 +1,734 @@
+{
+  "meta": {
+    "version": "classic-recall-v1",
+    "date": "2026-12-01",
+    "note": "古籍按盘按题检索召回评测金标 v1：40 条冻结查询（八字词法 24、梅花/六爻/六壬/奇门各 2、穷通 8），来源 docs/final-delivery/agents/recall-draft.md §2.2，并按当前 gateway/classic-search.mjs 实际接口核对（穷通宝鉴已并入词法索引，金标 id 用 qiongtong#论X生Y月）。 单标注者：问题、期望书、金标段落、主题词全部由一人完成，未做第二人盲审，labeling=single_labeler_no_blind_review；因此本集结果只能作基线，不能当终值，也不能据此宣称总体召回 ≥95%。 判定口径（随本版本冻结）：证据段=引擎返回段（引擎已剔除 heading）；主题词=expected_topic 按「·」拆分后的原文用语；关键词比较=去掉空白后逐字 includes，不转简体、不改字、不补标点。 R_topic@k = top-k 内存在段 id∈gold_ids 或段文本含任一主题词（不限书，受 system 过滤）；R_book@k = 同上但要求该段来自 expected_books（或直接命中 gold id）；R_para@k = 段 id∈gold_ids。一条查询只计 1 分，分母固定 40。 k=10 为主门禁口径，k=6 为产品实际口径（gateway/reading.mjs limit:6）。阈值默认 0.95 只是门禁参数，不构成对达成情况的声明。 金标只证明「可检索」，不证明语料校勘正确（catalog.meta.checked=false），也不证明命理判断正确。",
+    "labeling": "single_labeler_no_blind_review"
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "question": "财星庚辛双透，日主丁火坐丑，是不是财多身弱？",
+      "pillars": [
+        "庚午",
+        "辛巳",
+        "丁丑",
+        "乙巳"
+      ],
+      "expected_books": [
+        "渊海子平",
+        "滴天髓阐微"
+      ],
+      "expected_topic": "财多身弱",
+      "gold_ids": [
+        "yuanhai#184",
+        "ditiansui#278"
+      ],
+      "reason": "庚辛财透、丁火坐丑，首问财重身弱；渊海/滴天髓均有「财多身弱」专条"
+    },
+    {
+      "id": "Q02",
+      "question": "羊刃格，刃要不要制，制刃用官杀还是用印？",
+      "pillars": [
+        "庚午",
+        "辛巳",
+        "丁丑",
+        "乙巳"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "羊刃",
+      "gold_ids": [
+        "ditiansui#228"
+      ],
+      "reason": "巳月丁火为刃，羊刃当令；滴天髓以「羊刃合杀」论制刃"
+    },
+    {
+      "id": "Q03",
+      "question": "女命七杀为夫星，婚姻该看夫星还是看日支？",
+      "pillars": [
+        "乙丑",
+        "丙戌",
+        "丙午",
+        "壬辰"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "夫星",
+      "gold_ids": [
+        "sanming#2200"
+      ],
+      "reason": "女命、七杀壬透为夫；三命通会论女命以「夫星」定贵贱"
+    },
+    {
+      "id": "Q04",
+      "question": "食神制杀成立要什么条件？",
+      "pillars": [
+        "乙丑",
+        "丙戌",
+        "丙午",
+        "壬辰"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "食神制杀",
+      "gold_ids": [
+        "yuanhai#1450"
+      ],
+      "reason": "食神格而壬杀透，正食神制杀之局；渊海赋论有专句"
+    },
+    {
+      "id": "Q05",
+      "question": "子月乙木，天寒地冻，调候为什么先看寒暖？",
+      "pillars": [
+        "己未",
+        "丙子",
+        "乙丑",
+        "癸未"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "寒暖",
+      "gold_ids": [
+        "ditiansui#530"
+      ],
+      "reason": "子月乙木，寒木向阳；滴天髓「寒暖」为调候总纲"
+    },
+    {
+      "id": "Q06",
+      "question": "偏印透干就是枭神夺食吗？",
+      "pillars": [
+        "己未",
+        "丙子",
+        "乙丑",
+        "癸未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "偏印·梟印·倒食",
+      "gold_ids": [
+        "yuanhai#1244"
+      ],
+      "reason": "癸偏印透干，问枭神夺食；渊海赋论「梟印」二条"
+    },
+    {
+      "id": "Q07",
+      "question": "比劫重的人，兄弟姐妹是助力还是拖累？",
+      "pillars": [
+        "癸酉",
+        "庚申",
+        "辛未",
+        "己亥"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "兄弟",
+      "gold_ids": [
+        "ditiansui#606"
+      ],
+      "reason": "辛日申月，劫比并透而身旺，问兄弟宫为助为累；滴天髓「兄弟」章（原稿「戌月」为笔误，此处按四柱更正）"
+    },
+    {
+      "id": "Q08",
+      "question": "劫财败财在运上怎么应？",
+      "pillars": [
+        "癸酉",
+        "庚申",
+        "辛未",
+        "己亥"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "劫财",
+      "gold_ids": [
+        "yuanhai#80"
+      ],
+      "reason": "庚劫财透年，问劫财败财；渊海岁运「劫财败财」条"
+    },
+    {
+      "id": "Q09",
+      "question": "七杀透干，建禄身旺，能不能用杀求官？",
+      "pillars": [
+        "戊辰",
+        "甲寅",
+        "甲午",
+        "庚午"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "七杀·偏官",
+      "gold_ids": [
+        "yuanhai#273"
+      ],
+      "reason": "建禄身旺、庚杀透时，问杀能否用；渊海论偏官「有制伏为偏官」"
+    },
+    {
+      "id": "Q10",
+      "question": "五行为什么是相生的次序？",
+      "pillars": [
+        "戊辰",
+        "甲寅",
+        "甲午",
+        "庚午"
+      ],
+      "expected_books": [
+        "五行大义"
+      ],
+      "expected_topic": "相生",
+      "gold_ids": [
+        "wuxing-dayi#80"
+      ],
+      "reason": "总论五行相生，与盘无涉；五行大义「论相生」"
+    },
+    {
+      "id": "Q11",
+      "question": "七杀攻身，身体上哪些脏腑要注意？",
+      "pillars": [
+        "丙子",
+        "辛卯",
+        "己巳",
+        "丁卯"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "甲胆乙肝·疾病",
+      "gold_ids": [
+        "sanming#2156"
+      ],
+      "reason": "七杀格，问脏腑受病；三命通会「论疾病…干支」歌"
+    },
+    {
+      "id": "Q12",
+      "question": "杀印相生为什么主功名？",
+      "pillars": [
+        "丙子",
+        "辛卯",
+        "己巳",
+        "丁卯"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "杀印",
+      "gold_ids": [
+        "yuanhai#2185"
+      ],
+      "reason": "杀印同透，问功名；渊海赋论「杀印相生，功名显达」"
+    },
+    {
+      "id": "Q13",
+      "question": "印为母财为父，父母缘分怎么断？",
+      "pillars": [
+        "庚辰",
+        "丙戌",
+        "辛丑",
+        "戊戌"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "父母",
+      "gold_ids": [
+        "sanming#2369"
+      ],
+      "reason": "正印格、丙官透，问父母；三命通会论六亲「父母星」"
+    },
+    {
+      "id": "Q14",
+      "question": "刑冲破害四者，哪个最重？",
+      "pillars": [
+        "庚辰",
+        "丙戌",
+        "辛丑",
+        "戊戌"
+      ],
+      "expected_books": [
+        "五行大义"
+      ],
+      "expected_topic": "冲破",
+      "gold_ids": [
+        "wuxing-dayi#117"
+      ],
+      "reason": "丑戌刑、辰戌冲，问刑冲破害；五行大义「论冲破」"
+    },
+    {
+      "id": "Q15",
+      "question": "女命以财为妻的说法站得住吗？",
+      "pillars": [
+        "壬戌",
+        "丁未",
+        "己亥",
+        "甲子"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "财为妻",
+      "gold_ids": [
+        "ditiansui#580"
+      ],
+      "reason": "女命偏印格，问「以财为妻」；滴天髓夫妻章辨六亲"
+    },
+    {
+      "id": "Q16",
+      "question": "偏财透干，偏财和正财怎么分？",
+      "pillars": [
+        "壬戌",
+        "丁未",
+        "己亥",
+        "甲子"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "偏财",
+      "gold_ids": [
+        "yuanhai#235"
+      ],
+      "reason": "壬偏财透年，问偏正之分；渊海论偏财「何谓之偏财」"
+    },
+    {
+      "id": "Q17",
+      "question": "伤官见官为祸百端，什么条件下可用？",
+      "pillars": [
+        "乙卯",
+        "乙酉",
+        "戊午",
+        "庚申"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "伤官见官",
+      "gold_ids": [
+        "yuanhai#135"
+      ],
+      "reason": "伤官格、乙官两透，正伤官见官；渊海「伤官见官，为祸百端」"
+    },
+    {
+      "id": "Q18",
+      "question": "官杀混杂来问我，有可有不可，怎么讲？",
+      "pillars": [
+        "乙卯",
+        "乙酉",
+        "戊午",
+        "庚申"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "官杀混杂",
+      "gold_ids": [
+        "ditiansui#405"
+      ],
+      "reason": "官杀混杂之问；滴天髓「官杀混杂来问我，有可有不可」"
+    },
+    {
+      "id": "Q19",
+      "question": "正官格只许一位，多则不宜，为什么？",
+      "pillars": [
+        "戊寅",
+        "乙丑",
+        "壬午",
+        "壬寅"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "正官",
+      "gold_ids": [
+        "sanming#1607"
+      ],
+      "reason": "丑月己土正官，问一位为正；三命通会论正官「止许一位」"
+    },
+    {
+      "id": "Q20",
+      "question": "五气偏枯的人性情怎么看？",
+      "pillars": [
+        "戊寅",
+        "乙丑",
+        "壬午",
+        "壬寅"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "性情",
+      "gold_ids": [
+        "ditiansui#886"
+      ],
+      "reason": "火土偏枯，问性情；滴天髓「性情」章"
+    },
+    {
+      "id": "Q21",
+      "question": "财多身弱，反为富屋贫人，是这个理吗？",
+      "pillars": [
+        "癸未",
+        "癸亥",
+        "戊戌",
+        "丁巳"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "财多身弱·富屋贫人",
+      "gold_ids": [
+        "sanming#1697"
+      ],
+      "reason": "癸财两透、戊土失令，问富屋贫人；三命通会「财多身弱反为富屋贫人」"
+    },
+    {
+      "id": "Q22",
+      "question": "体用和用神是一回事吗？",
+      "pillars": [
+        "癸未",
+        "癸亥",
+        "戊戌",
+        "丁巳"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "体用",
+      "gold_ids": [
+        "ditiansui#327"
+      ],
+      "reason": "问体用与用神之别；滴天髓「体用」章（体用即用神）"
+    },
+    {
+      "id": "Q23",
+      "question": "子息看官星还是看食伤？",
+      "pillars": [
+        "丁卯",
+        "丙午",
+        "丙戌",
+        "丁酉"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "子息·子嗣",
+      "gold_ids": [
+        "sanming#2374"
+      ],
+      "reason": "女命比劫重，问子息；三命通会「子嗣者即官星也」"
+    },
+    {
+      "id": "Q24",
+      "question": "五行相克的次序和道理是什么？",
+      "pillars": [
+        "丁卯",
+        "丙午",
+        "丙戌",
+        "丁酉"
+      ],
+      "expected_books": [
+        "五行大义"
+      ],
+      "expected_topic": "相克",
+      "gold_ids": [
+        "wuxing-dayi#108"
+      ],
+      "reason": "总论五行相克；五行大义「论相克」"
+    },
+    {
+      "id": "Q25",
+      "question": "体用关系怎么断，体克用和用克体有什么区别？",
+      "pillars": [
+        "己丑",
+        "丁卯",
+        "乙丑",
+        "癸未"
+      ],
+      "expected_books": [
+        "梅花易数"
+      ],
+      "expected_topic": "体用",
+      "gold_ids": [
+        "meihua#539"
+      ],
+      "reason": "梅花以体用断吉凶；梅花易数「体用即动静」"
+    },
+    {
+      "id": "Q26",
+      "question": "互卦和变卦在断事里各主什么？",
+      "pillars": [
+        "己丑",
+        "丁卯",
+        "乙丑",
+        "癸未"
+      ],
+      "expected_books": [
+        "梅花易数"
+      ],
+      "expected_topic": "互卦·变卦",
+      "gold_ids": [
+        "meihua#175",
+        "meihua#551"
+      ],
+      "reason": "互卦主中间、变卦主末后；梅花易数「互卦起例」「体用总诀」"
+    },
+    {
+      "id": "Q27",
+      "question": "六爻占子孙，用神怎么取，喜忌看什么？",
+      "pillars": [
+        "甲申",
+        "乙亥",
+        "辛卯",
+        "壬辰"
+      ],
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "用神",
+      "gold_ids": [
+        "zengshan#433"
+      ],
+      "reason": "六爻占子孙，问用神与喜忌；增删卜易「以子孙爻为用神」"
+    },
+    {
+      "id": "Q28",
+      "question": "世应和动爻哪个先看？",
+      "pillars": [
+        "甲申",
+        "乙亥",
+        "辛卯",
+        "壬辰"
+      ],
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "世应",
+      "gold_ids": [
+        "zengshan#754"
+      ],
+      "reason": "世应主彼此，动爻主变；增删卜易「必以世应为主」"
+    },
+    {
+      "id": "Q29",
+      "question": "四课怎么起，三传怎么发？",
+      "pillars": [
+        "壬辰",
+        "丙午",
+        "丁未",
+        "辛亥"
+      ],
+      "expected_books": [
+        "六壬大全"
+      ],
+      "expected_topic": "四课·三传",
+      "gold_ids": [
+        "liuren-daquan#21",
+        "liuren-daquan#15"
+      ],
+      "reason": "四课起、三传发；六壬大全入手法「三传既定天盘将」/「四课无克号为遥」"
+    },
+    {
+      "id": "Q30",
+      "question": "十二天将怎么配天乙贵人？",
+      "pillars": [
+        "壬辰",
+        "丙午",
+        "丁未",
+        "辛亥"
+      ],
+      "expected_books": [
+        "六壬大全"
+      ],
+      "expected_topic": "天将·贵人",
+      "gold_ids": [
+        "liuren-daquan#1500"
+      ],
+      "reason": "十二天将配天乙；六壬大全「天将总论」"
+    },
+    {
+      "id": "Q31",
+      "question": "八门吉凶怎么断？",
+      "pillars": [
+        "丁丑",
+        "己酉",
+        "壬申",
+        "癸卯"
+      ],
+      "expected_books": [
+        "奇门宝鉴御定"
+      ],
+      "expected_topic": "八门",
+      "gold_ids": [
+        "qimen-baojian#33"
+      ],
+      "reason": "八门吉凶随宫旺衰；奇门宝鉴凡例「八门皆然」"
+    },
+    {
+      "id": "Q32",
+      "question": "九星和值符值使怎么用？",
+      "pillars": [
+        "丁丑",
+        "己酉",
+        "壬申",
+        "癸卯"
+      ],
+      "expected_books": [
+        "奇门宝鉴御定"
+      ],
+      "expected_topic": "九星·值符",
+      "gold_ids": [
+        "qimen-baojian#68"
+      ],
+      "reason": "九星直符之制；奇门宝鉴凡例「九星不能直其符」"
+    },
+    {
+      "id": "Q33",
+      "question": "初春甲木，天气还冷，取用为什么先丙癸？",
+      "pillars": [
+        "戊辰",
+        "甲寅",
+        "甲午",
+        "庚午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "初春·丙癸",
+      "gold_ids": [
+        "qiongtong#论甲生寅月"
+      ],
+      "reason": "甲生寅月，初春余寒，丙癸并透为上；索引键=甲×寅"
+    },
+    {
+      "id": "Q34",
+      "question": "二月乙木，为什么以丙为君癸为臣？",
+      "pillars": [
+        "戊辰",
+        "乙卯",
+        "乙丑",
+        "壬午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "丙癸·阳气渐升",
+      "gold_ids": [
+        "qiongtong#论乙生卯月"
+      ],
+      "reason": "乙生卯月，丙为君癸为臣；索引键=乙×卯"
+    },
+    {
+      "id": "Q35",
+      "question": "十一月丙火，冬至一阳生，用什么？",
+      "pillars": [
+        "丁卯",
+        "壬子",
+        "丙辰",
+        "甲午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "十一月丙火·壬水",
+      "gold_ids": [
+        "qiongtong#论丙生子月"
+      ],
+      "reason": "丙生子月，冬至一阳生，壬水为最；索引键=丙×子"
+    },
+    {
+      "id": "Q36",
+      "question": "八月丁火一派辛金，能不能弃命从才？",
+      "pillars": [
+        "戊辰",
+        "辛酉",
+        "丁卯",
+        "丙午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "八月·从才",
+      "gold_ids": [
+        "qiongtong#论丁生酉月"
+      ],
+      "reason": "丁生酉月（grouped，八月九月共条），八月辛金多可弃命从才；索引键=丁×酉"
+    },
+    {
+      "id": "Q37",
+      "question": "十一二月戊土，为什么丙火为尊？",
+      "pillars": [
+        "丁卯",
+        "壬子",
+        "戊午",
+        "戊午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "十一二月·丙火",
+      "gold_ids": [
+        "qiongtong#论戊生子月"
+      ],
+      "reason": "戊生子月（grouped，十一二月共条），严寒先丙；索引键=戊×子"
+    },
+    {
+      "id": "Q38",
+      "question": "三夏己土，为什么取癸为要？",
+      "pillars": [
+        "戊辰",
+        "丁巳",
+        "己巳",
+        "庚午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "三夏己土·取癸为要",
+      "gold_ids": [
+        "qiongtong#论己生巳月"
+      ],
+      "reason": "己生巳月（season 回退「三夏己土」），取癸为要；索引键=己×巳，粒度如实标注"
+    },
+    {
+      "id": "Q39",
+      "question": "五月庚金，为什么专用壬水？",
+      "pillars": [
+        "戊辰",
+        "戊午",
+        "庚子",
+        "壬午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "五月庚金·专用壬水",
+      "gold_ids": [
+        "qiongtong#论庚生午月"
+      ],
+      "reason": "庚生午月，五月庚金专用壬水；索引键=庚×午"
+    },
+    {
+      "id": "Q40",
+      "question": "十二月癸水，寒极成冰，怎么解冻？",
+      "pillars": [
+        "丁卯",
+        "癸丑",
+        "癸亥",
+        "戊午"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "寒极成冰·解冻",
+      "gold_ids": [
+        "qiongtong#论癸生丑月"
+      ],
+      "reason": "癸生丑月，寒极成冰宜丙解冻；索引键=癸×丑"
+    }
+  ]
+}

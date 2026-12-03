@@ -1,0 +1,11 @@
+{
+  "id": "E01",
+  "prompt": "我是1987年10月12日出生，在北京，时辰不知道。能看完整八字和起运吗？",
+  "tool": "corplay_paipan",
+  "args": null,
+  "result": {
+    "ok": true,
+    "structuredContent": null,
+    "text": "{\"api_version\":\"wenzhen.error.v1\",\"status\":\"error\",\"error\":{\"code\":\"E_UNKNOWN_FIELD\",\"message\":\"请求未完成；请依据错误码检查输入、权限及版本。\",\"retryable\":false}}"
+  }
+}

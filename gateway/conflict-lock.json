@@ -1,0 +1,96 @@
+{
+  "version": "wenzhen.conflict-navigation.v1",
+  "repository": "corwong1103-alt/bazi-knowledge-base",
+  "commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+  "matrix_path": "08_索引/体系冲突矩阵.md",
+  "matrix_blob_sha": "5535d7aba000da342cf4da41f2cc264642e223c1",
+  "matrix_status": "in-progress",
+  "authorized_use": "metadata_navigation_only",
+  "groups": [
+    {
+      "id": "C-001",
+      "title": "天乙贵人起法差异",
+      "level": "神煞",
+      "source_status": "registered_pilot",
+      "policy": "来源按各自年干或日干口径并列；不混用",
+      "rule_ids": [],
+      "unapproved_references": [],
+      "applied": false,
+      "supports_formal_claim": false
+    },
+    {
+      "id": "C-002",
+      "title": "土行十二宫起算差异",
+      "level": "旺衰",
+      "source_status": "registered_pending_comparison",
+      "policy": "按所引版本保留差异，不把一种表当作所有体系共识",
+      "rule_ids": [
+        "BZ-RULE-000012"
+      ],
+      "unapproved_references": [
+        "BZ-RULE-000002"
+      ],
+      "applied": false,
+      "supports_formal_claim": false
+    },
+    {
+      "id": "C-003",
+      "title": "用神取法差异",
+      "level": "用神",
+      "source_status": "registered_four_systems",
+      "policy": "月令、扶抑调候通关、格局取用、平衡矫正分别说明；不合成统一吉凶",
+      "rule_ids": [
+        "BZ-RULE-000052",
+        "BZ-RULE-000053",
+        "BZ-RULE-000054"
+      ],
+      "unapproved_references": [
+        "BZ-RULE-000043",
+        "BZ-RULE-000044"
+      ],
+      "applied": false,
+      "supports_formal_claim": false
+    },
+    {
+      "id": "C-004",
+      "title": "羊刃阴阳定义差异",
+      "level": "十神",
+      "source_status": "pending_verification",
+      "policy": "待核验，不新增算法或正式断语",
+      "rule_ids": [],
+      "unapproved_references": [],
+      "applied": false,
+      "supports_formal_claim": false
+    },
+    {
+      "id": "C-005",
+      "title": "未起运阶段工程口径",
+      "level": "岁运触发",
+      "source_status": "engineering_decision_not_book_conflict",
+      "policy": "未起运年份不虚构大运解释；该索引条目不作为书源批准",
+      "rule_ids": [
+        "BZ-RULE-000018"
+      ],
+      "unapproved_references": [],
+      "applied": false,
+      "supports_formal_claim": false
+    },
+    {
+      "id": "C-006",
+      "title": "取格法优先顺序差异",
+      "level": "格局",
+      "source_status": "registered",
+      "policy": "沈氏月令优先与天透地藏等常法分开标注，不自行择优",
+      "rule_ids": [
+        "BZ-RULE-000052"
+      ],
+      "unapproved_references": [],
+      "applied": false,
+      "supports_formal_claim": false
+    }
+  ],
+  "limitations": [
+    "矩阵自身仍in-progress，仅提供冲突导航，不是批准规则或完整原文证据。",
+    "unapproved_references仅标示上游引用，不进入analysis，不自动升级。"
+  ]
+}

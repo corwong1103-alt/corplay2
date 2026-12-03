@@ -1,0 +1,249 @@
+{
+  "product_version": "3.0.0",
+  "cases": [
+    {
+      "case": 0,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "2020-06-15T12:30:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts_sha256": "10f3542011079a5918e6c717d4509a372b0b1ad7d02399de569d81b248314705",
+      "before_bytes": 223586,
+      "after_summary_bytes": 5996,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 1,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1984-02-04T23:17:44",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts_sha256": "eff6ee8cc32a2f5a06c00649503d4c1cd80c22197d94779c726aa10efb350813",
+      "before_bytes": 229619,
+      "after_summary_bytes": 5996,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 2,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1984-02-04T23:19:44",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts_sha256": "846e4c17b6497eb233a6bb575a2a9a167fea9ddc84feba9f9910ba1c3d7aee5f",
+      "before_bytes": 225035,
+      "after_summary_bytes": 5996,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 3,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1984-09-17T12:00:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "analysis_school": "沈氏子平真诠"
+      },
+      "facts_sha256": "a98f3eb3e5852baa219f58ef6d9e1945b4d55cea0453f73d697aa1c76900d466",
+      "before_bytes": 176411,
+      "after_summary_bytes": 6026,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 4,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "lunar",
+        "birth_datetime": "2020-04-01T12:30:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "lunar_is_leap": false
+      },
+      "facts_sha256": "015d41ecd8df161032e1bc77628a512b83819ea303ba09cf41579c124f31881c",
+      "before_bytes": 218823,
+      "after_summary_bytes": 6026,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 5,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "2020-06-15T12:30:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 113.264,
+        "true_solar_time": "on",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts_sha256": "98c11cf92e7bde54086bb89706f5ca0e1937c6254488ce97e257a62be56ad59d",
+      "before_bytes": 224583,
+      "after_summary_bytes": 5990,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 6,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1990-02-04T23:30:00",
+        "time_precision": "second",
+        "sex": "female",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "on",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "facts_sha256": "cfeeb863d48e1f62fe456e240d52ff74a2ba9b5ec6713fe10cda674383a7c108",
+      "before_bytes": 220900,
+      "after_summary_bytes": 6004,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 7,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1990-02-04T23:30:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "analysis_school": "梁湘润"
+      },
+      "facts_sha256": "adcf5264bd443038252e194a9a8e275567180dd59109d393ec07765a5dbcdbe3",
+      "before_bytes": 178894,
+      "after_summary_bytes": 6008,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    },
+    {
+      "case": 8,
+      "input": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1984-02-04T10:00:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "analysis_school": "朱鹊桥"
+      },
+      "facts_sha256": "dc638bff72c07865f35df083a1eee43541e4dd26ec305536ca6f0ce94bab3a71",
+      "before_bytes": 175324,
+      "after_summary_bytes": 6008,
+      "sections": 16,
+      "quality": {
+        "status": "PASS_SCOPED",
+        "failures": [],
+        "human_review": "NOT_RUN",
+        "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+      }
+    }
+  ],
+  "max_pessimistic_wire_bytes": 11639,
+  "page_calls": 831,
+  "negative_classes": 17,
+  "low_budget_client": "SIMULATED_16KiB",
+  "real_agent_client": "NOT_RUN",
+  "human_expert_review": "NOT_RUN"
+}

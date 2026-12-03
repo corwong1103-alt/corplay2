@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/paipan.response.schema.json",
+  "title": "Wenzhen paipan response v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "api_version",
+    "status",
+    "engine",
+    "input",
+    "facts",
+    "warnings",
+    "caveats",
+    "scope"
+  ],
+  "properties": {
+    "api_version": {
+      "const": "wenzhen.paipan.v1"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "partial"
+      ]
+    },
+    "engine": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "fingerprint"
+      ],
+      "properties": {
+        "name": {
+          "const": "bazi-offline"
+        },
+        "version": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "$ref": "paipan.request.schema.json"
+    },
+    "facts": {
+      "type": "object",
+      "required": [
+        "pillars",
+        "yun",
+        "extras",
+        "resolved",
+        "provenance"
+      ],
+      "properties": {
+        "pillars": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": [
+              "pos",
+              "gz",
+              "gan",
+              "zhi",
+              "ss",
+              "cg",
+              "cgss",
+              "changSheng",
+              "ziZuo",
+              "nayin",
+              "kongWang",
+              "shensha"
+            ],
+            "properties": {
+              "pos": {
+                "enum": [
+                  "year",
+                  "month",
+                  "day",
+                  "hour"
+                ]
+              },
+              "gz": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 2,
+                "pattern": "^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]$"
+              }
+            }
+          }
+        },
+        "yun": {
+          "type": "object",
+          "required": [
+            "direction",
+            "start",
+            "jiaoYun",
+            "dayun"
+          ],
+          "properties": {
+            "direction": {
+              "enum": [
+                "forward",
+                "backward"
+              ]
+            },
+            "start": {
+              "$ref": "#/$defs/moment"
+            },
+            "jiaoYun": {
+              "type": "string"
+            },
+            "dayun": {
+              "type": "array",
+              "minItems": 12,
+              "maxItems": 12,
+              "items": {
+                "type": "object",
+                "required": [
+                  "gz",
+                  "startAge",
+                  "endAge",
+                  "startAt",
+                  "ss",
+                  "ssZhi"
+                ],
+                "properties": {
+                  "gz": {
+                    "type": "string",
+                    "pattern": "^[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥]$"
+                  },
+                  "startAge": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "endAge": {
+                    "type": "integer",
+                    "minimum": 10
+                  },
+                  "startAt": {
+                    "$ref": "#/$defs/moment"
+                  },
+                  "ss": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ssZhi": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "extras": {
+          "type": "object"
+        },
+        "resolved": {
+          "type": "object"
+        },
+        "provenance": {
+          "type": "object",
+          "required": [
+            "year",
+            "month",
+            "day",
+            "hour",
+            "yun"
+          ]
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "caveats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "status",
+        "full_product_release",
+        "timezone",
+        "traditional_interpretation_validated"
+      ],
+      "properties": {
+        "full_product_release": {
+          "const": false
+        },
+        "traditional_interpretation_validated": {
+          "const": false
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commit_sha",
+        "mode",
+        "run_id",
+        "run_attempt",
+        "case_id"
+      ],
+      "properties": {
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "mode": {
+          "const": "github-actions-synthetic"
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "run_attempt": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "case_id": {
+          "enum": [
+            "synthetic-2020-male-001",
+            "synthetic-2020-male-002"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "moment": {
+      "type": "object",
+      "required": [
+        "y",
+        "m",
+        "d",
+        "h",
+        "mi",
+        "s"
+      ],
+      "properties": {
+        "y": {
+          "type": "integer"
+        },
+        "m": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "d": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 31
+        },
+        "h": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 23
+        },
+        "mi": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 59
+        },
+        "s": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 59
+        }
+      }
+    }
+  }
+}

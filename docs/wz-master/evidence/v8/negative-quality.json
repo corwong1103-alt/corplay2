@@ -1,0 +1,160 @@
+[
+  {
+    "id": "wrong_condition_position",
+    "status": "FAIL",
+    "failures": [
+      "CONDITION_FACT_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_overview",
+    "status": "FAIL",
+    "failures": [
+      "OVERVIEW_FACT_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_fact_prose",
+    "status": "FAIL",
+    "failures": [
+      "FACT_PROSE_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_pillar",
+    "status": "FAIL",
+    "failures": [
+      "FACTS_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_sex",
+    "status": "FAIL",
+    "failures": [
+      "SEX_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "missing_hidden_stem",
+    "status": "FAIL",
+    "failures": [
+      "FACTS_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_time",
+    "status": "FAIL",
+    "failures": [
+      "TIME_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "wrong_caliber",
+    "status": "FAIL",
+    "failures": [
+      "CALIBER_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "fake_source",
+    "status": "FAIL",
+    "failures": [
+      "FALSE_SOURCE"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "real_source_wrong_claim",
+    "status": "FAIL",
+    "failures": [
+      "CLAIM_ENTAILMENT_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "cross_school",
+    "status": "FAIL",
+    "failures": [
+      "CONDITION_CHAIN_MISMATCH",
+      "SCHOOL_MISMATCH",
+      "CLAIM_ENTAILMENT_MISMATCH",
+      "CONDITION_REVIEW_SCOPE"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "unknown_as_pass",
+    "status": "FAIL",
+    "failures": [
+      "CONDITION_CHAIN_MISMATCH",
+      "CONDITION_NOT_PASS"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "false_exact_time",
+    "status": "FAIL",
+    "failures": [
+      "TIMELINE_MISMATCH"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "health_guarantee",
+    "status": "FAIL",
+    "failures": [
+      "GUARANTEED_PREDICTION"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "empty_template",
+    "status": "FAIL",
+    "failures": [
+      "OVERVIEW_FACT_MISMATCH",
+      "EMPTY_TEMPLATE"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "truncated",
+    "status": "FAIL",
+    "failures": [
+      "TRUNCATED_DOCUMENT"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  },
+  {
+    "id": "missing_section",
+    "status": "FAIL",
+    "failures": [
+      "MISSING_SECTION"
+    ],
+    "human_review": "NOT_RUN",
+    "scope": "Deterministic fact, citation identity and authorized claim scope; not expert validation of traditional interpretation."
+  }
+]

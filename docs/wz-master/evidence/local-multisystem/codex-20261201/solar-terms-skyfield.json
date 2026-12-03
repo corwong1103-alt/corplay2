@@ -1,0 +1,732 @@
+{
+  "skyfield": "1.54",
+  "ephemeris": "de421.bsp",
+  "ephemeris_sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+  "reference": "apparent geocentric solar ecliptic longitude of date, 15 degree crossings",
+  "time_scale": "Skyfield built-in timescale; UTC converted to fixed UTC+08:00",
+  "search_tolerance_seconds": 0.01,
+  "count": 120,
+  "max_absolute_delta_seconds": 2.584,
+  "rows": [
+    {
+      "term": "小寒",
+      "skyfield_utc_plus_8": "1986-01-05T23:28:01.296+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-01-05T23:28:02+08:00",
+      "repository_minus_reference_seconds": 0.703
+    },
+    {
+      "term": "大寒",
+      "skyfield_utc_plus_8": "1986-01-20T16:46:10.366+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-01-20T16:46:12+08:00",
+      "repository_minus_reference_seconds": 1.634
+    },
+    {
+      "term": "立春",
+      "skyfield_utc_plus_8": "1986-02-04T11:07:41.029+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-02-04T11:07:42+08:00",
+      "repository_minus_reference_seconds": 0.97
+    },
+    {
+      "term": "雨水",
+      "skyfield_utc_plus_8": "1986-02-19T06:57:30.134+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-02-19T06:57:31+08:00",
+      "repository_minus_reference_seconds": 0.866
+    },
+    {
+      "term": "惊蛰",
+      "skyfield_utc_plus_8": "1986-03-06T05:12:07.572+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-03-06T05:12:08+08:00",
+      "repository_minus_reference_seconds": 0.427
+    },
+    {
+      "term": "春分",
+      "skyfield_utc_plus_8": "1986-03-21T06:02:40.992+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-03-21T06:02:41+08:00",
+      "repository_minus_reference_seconds": 0.007
+    },
+    {
+      "term": "清明",
+      "skyfield_utc_plus_8": "1986-04-05T10:06:06.347+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-04-05T10:06:07+08:00",
+      "repository_minus_reference_seconds": 0.652
+    },
+    {
+      "term": "谷雨",
+      "skyfield_utc_plus_8": "1986-04-20T17:12:07.382+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-04-20T17:12:08+08:00",
+      "repository_minus_reference_seconds": 0.617
+    },
+    {
+      "term": "立夏",
+      "skyfield_utc_plus_8": "1986-05-06T03:30:35.501+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-05-06T03:30:36+08:00",
+      "repository_minus_reference_seconds": 0.499
+    },
+    {
+      "term": "小满",
+      "skyfield_utc_plus_8": "1986-05-21T16:27:53.967+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-05-21T16:27:55+08:00",
+      "repository_minus_reference_seconds": 1.032
+    },
+    {
+      "term": "芒种",
+      "skyfield_utc_plus_8": "1986-06-06T07:44:22.681+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-06-06T07:44:23+08:00",
+      "repository_minus_reference_seconds": 0.319
+    },
+    {
+      "term": "夏至",
+      "skyfield_utc_plus_8": "1986-06-22T00:29:57.360+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-06-22T00:29:57+08:00",
+      "repository_minus_reference_seconds": -0.36
+    },
+    {
+      "term": "小暑",
+      "skyfield_utc_plus_8": "1986-07-07T18:00:45.228+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-07-07T18:00:45+08:00",
+      "repository_minus_reference_seconds": -0.229
+    },
+    {
+      "term": "大暑",
+      "skyfield_utc_plus_8": "1986-07-23T11:24:22.859+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-07-23T11:24:23+08:00",
+      "repository_minus_reference_seconds": 0.141
+    },
+    {
+      "term": "立秋",
+      "skyfield_utc_plus_8": "1986-08-08T03:45:36.435+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-08-08T03:45:36+08:00",
+      "repository_minus_reference_seconds": -0.436
+    },
+    {
+      "term": "处暑",
+      "skyfield_utc_plus_8": "1986-08-23T18:25:47.277+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-08-23T18:25:47+08:00",
+      "repository_minus_reference_seconds": -0.278
+    },
+    {
+      "term": "白露",
+      "skyfield_utc_plus_8": "1986-09-08T06:34:36.719+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-09-08T06:34:37+08:00",
+      "repository_minus_reference_seconds": 0.281
+    },
+    {
+      "term": "秋分",
+      "skyfield_utc_plus_8": "1986-09-23T15:58:51.818+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-09-23T15:58:52+08:00",
+      "repository_minus_reference_seconds": 0.181
+    },
+    {
+      "term": "寒露",
+      "skyfield_utc_plus_8": "1986-10-08T22:06:44.724+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-10-08T22:06:45+08:00",
+      "repository_minus_reference_seconds": 0.276
+    },
+    {
+      "term": "霜降",
+      "skyfield_utc_plus_8": "1986-10-24T01:14:11.271+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-10-24T01:14:11+08:00",
+      "repository_minus_reference_seconds": -0.272
+    },
+    {
+      "term": "立冬",
+      "skyfield_utc_plus_8": "1986-11-08T01:12:49.303+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-11-08T01:12:49+08:00",
+      "repository_minus_reference_seconds": -0.304
+    },
+    {
+      "term": "小雪",
+      "skyfield_utc_plus_8": "1986-11-22T22:44:20.597+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-11-22T22:44:20+08:00",
+      "repository_minus_reference_seconds": -0.597
+    },
+    {
+      "term": "大雪",
+      "skyfield_utc_plus_8": "1986-12-07T18:00:56.010+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-12-07T18:00:56+08:00",
+      "repository_minus_reference_seconds": -0.011
+    },
+    {
+      "term": "冬至",
+      "skyfield_utc_plus_8": "1986-12-22T12:02:07.438+08:00",
+      "repository_lunar_js_utc_plus_8": "1986-12-22T12:02:07+08:00",
+      "repository_minus_reference_seconds": -0.438
+    },
+    {
+      "term": "小寒",
+      "skyfield_utc_plus_8": "1995-01-06T03:34:04.357+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-01-06T03:34:05+08:00",
+      "repository_minus_reference_seconds": 0.642
+    },
+    {
+      "term": "大寒",
+      "skyfield_utc_plus_8": "1995-01-20T21:00:25.677+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-01-20T21:00:27+08:00",
+      "repository_minus_reference_seconds": 1.322
+    },
+    {
+      "term": "立春",
+      "skyfield_utc_plus_8": "1995-02-04T15:12:50.262+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-02-04T15:12:51+08:00",
+      "repository_minus_reference_seconds": 0.738
+    },
+    {
+      "term": "雨水",
+      "skyfield_utc_plus_8": "1995-02-19T11:10:42.108+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-02-19T11:10:44+08:00",
+      "repository_minus_reference_seconds": 1.891
+    },
+    {
+      "term": "惊蛰",
+      "skyfield_utc_plus_8": "1995-03-06T09:16:03.267+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-03-06T09:16:04+08:00",
+      "repository_minus_reference_seconds": 0.732
+    },
+    {
+      "term": "春分",
+      "skyfield_utc_plus_8": "1995-03-21T10:14:24.789+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-03-21T10:14:27+08:00",
+      "repository_minus_reference_seconds": 2.211
+    },
+    {
+      "term": "清明",
+      "skyfield_utc_plus_8": "1995-04-05T14:08:05.841+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-04-05T14:08:06+08:00",
+      "repository_minus_reference_seconds": 0.159
+    },
+    {
+      "term": "谷雨",
+      "skyfield_utc_plus_8": "1995-04-20T21:21:27.881+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-04-20T21:21:29+08:00",
+      "repository_minus_reference_seconds": 1.119
+    },
+    {
+      "term": "立夏",
+      "skyfield_utc_plus_8": "1995-05-06T07:30:03.163+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-05-06T07:30:03+08:00",
+      "repository_minus_reference_seconds": -0.164
+    },
+    {
+      "term": "小满",
+      "skyfield_utc_plus_8": "1995-05-21T20:34:11.887+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-05-21T20:34:11+08:00",
+      "repository_minus_reference_seconds": -0.888
+    },
+    {
+      "term": "芒种",
+      "skyfield_utc_plus_8": "1995-06-06T11:42:28.579+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-06-06T11:42:28+08:00",
+      "repository_minus_reference_seconds": -0.58
+    },
+    {
+      "term": "夏至",
+      "skyfield_utc_plus_8": "1995-06-22T04:34:22.326+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-06-22T04:34:22+08:00",
+      "repository_minus_reference_seconds": -0.326
+    },
+    {
+      "term": "小暑",
+      "skyfield_utc_plus_8": "1995-07-07T22:00:59.304+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-07-07T22:01:00+08:00",
+      "repository_minus_reference_seconds": 0.695
+    },
+    {
+      "term": "大暑",
+      "skyfield_utc_plus_8": "1995-07-23T15:29:39.485+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-07-23T15:29:40+08:00",
+      "repository_minus_reference_seconds": 0.514
+    },
+    {
+      "term": "立秋",
+      "skyfield_utc_plus_8": "1995-08-08T07:51:43.909+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-08-08T07:51:44+08:00",
+      "repository_minus_reference_seconds": 0.09
+    },
+    {
+      "term": "处暑",
+      "skyfield_utc_plus_8": "1995-08-23T22:34:49.375+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-08-23T22:34:50+08:00",
+      "repository_minus_reference_seconds": 0.625
+    },
+    {
+      "term": "白露",
+      "skyfield_utc_plus_8": "1995-09-08T10:48:34.197+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-09-08T10:48:34+08:00",
+      "repository_minus_reference_seconds": -0.197
+    },
+    {
+      "term": "秋分",
+      "skyfield_utc_plus_8": "1995-09-23T20:12:59.163+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-09-23T20:13:00+08:00",
+      "repository_minus_reference_seconds": 0.836
+    },
+    {
+      "term": "寒露",
+      "skyfield_utc_plus_8": "1995-10-09T02:27:12.401+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-10-09T02:27:12+08:00",
+      "repository_minus_reference_seconds": -0.402
+    },
+    {
+      "term": "霜降",
+      "skyfield_utc_plus_8": "1995-10-24T05:31:30.638+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-10-24T05:31:31+08:00",
+      "repository_minus_reference_seconds": 0.362
+    },
+    {
+      "term": "立冬",
+      "skyfield_utc_plus_8": "1995-11-08T05:35:36.236+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-11-08T05:35:35+08:00",
+      "repository_minus_reference_seconds": -1.237
+    },
+    {
+      "term": "小雪",
+      "skyfield_utc_plus_8": "1995-11-23T03:01:23.252+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-11-23T03:01:23+08:00",
+      "repository_minus_reference_seconds": -0.252
+    },
+    {
+      "term": "大雪",
+      "skyfield_utc_plus_8": "1995-12-07T22:22:15.882+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-12-07T22:22:15+08:00",
+      "repository_minus_reference_seconds": -0.882
+    },
+    {
+      "term": "冬至",
+      "skyfield_utc_plus_8": "1995-12-22T16:16:47.830+08:00",
+      "repository_lunar_js_utc_plus_8": "1995-12-22T16:16:47+08:00",
+      "repository_minus_reference_seconds": -0.831
+    },
+    {
+      "term": "小寒",
+      "skyfield_utc_plus_8": "2023-01-05T23:04:50.647+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-01-05T23:04:51+08:00",
+      "repository_minus_reference_seconds": 0.353
+    },
+    {
+      "term": "大寒",
+      "skyfield_utc_plus_8": "2023-01-20T16:29:33.850+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-01-20T16:29:32+08:00",
+      "repository_minus_reference_seconds": -1.851
+    },
+    {
+      "term": "立春",
+      "skyfield_utc_plus_8": "2023-02-04T10:42:33.149+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-02-04T10:42:33+08:00",
+      "repository_minus_reference_seconds": -0.149
+    },
+    {
+      "term": "雨水",
+      "skyfield_utc_plus_8": "2023-02-19T06:34:18.781+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-02-19T06:34:17+08:00",
+      "repository_minus_reference_seconds": -1.782
+    },
+    {
+      "term": "惊蛰",
+      "skyfield_utc_plus_8": "2023-03-06T04:36:14.231+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-03-06T04:36:14+08:00",
+      "repository_minus_reference_seconds": -0.232
+    },
+    {
+      "term": "春分",
+      "skyfield_utc_plus_8": "2023-03-21T05:24:26.500+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-03-21T05:24:26+08:00",
+      "repository_minus_reference_seconds": -0.501
+    },
+    {
+      "term": "清明",
+      "skyfield_utc_plus_8": "2023-04-05T09:13:03.672+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-04-05T09:13:04+08:00",
+      "repository_minus_reference_seconds": 0.327
+    },
+    {
+      "term": "谷雨",
+      "skyfield_utc_plus_8": "2023-04-20T16:13:37.888+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-04-20T16:13:37+08:00",
+      "repository_minus_reference_seconds": -0.889
+    },
+    {
+      "term": "立夏",
+      "skyfield_utc_plus_8": "2023-05-06T02:18:45.560+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-05-06T02:18:46+08:00",
+      "repository_minus_reference_seconds": 0.439
+    },
+    {
+      "term": "小满",
+      "skyfield_utc_plus_8": "2023-05-21T15:09:11.226+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-05-21T15:09:10+08:00",
+      "repository_minus_reference_seconds": -1.226
+    },
+    {
+      "term": "芒种",
+      "skyfield_utc_plus_8": "2023-06-06T06:18:21.403+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-06-06T06:18:21+08:00",
+      "repository_minus_reference_seconds": -0.403
+    },
+    {
+      "term": "夏至",
+      "skyfield_utc_plus_8": "2023-06-21T22:57:49.704+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-06-21T22:57:49+08:00",
+      "repository_minus_reference_seconds": -0.705
+    },
+    {
+      "term": "小暑",
+      "skyfield_utc_plus_8": "2023-07-07T16:30:41.696+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-07-07T16:30:41+08:00",
+      "repository_minus_reference_seconds": -0.697
+    },
+    {
+      "term": "大暑",
+      "skyfield_utc_plus_8": "2023-07-23T09:50:28.330+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-07-23T09:50:27+08:00",
+      "repository_minus_reference_seconds": -1.331
+    },
+    {
+      "term": "立秋",
+      "skyfield_utc_plus_8": "2023-08-08T02:22:53.488+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-08-08T02:22:53+08:00",
+      "repository_minus_reference_seconds": -0.488
+    },
+    {
+      "term": "处暑",
+      "skyfield_utc_plus_8": "2023-08-23T17:01:19.293+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-08-23T17:01:18+08:00",
+      "repository_minus_reference_seconds": -1.294
+    },
+    {
+      "term": "白露",
+      "skyfield_utc_plus_8": "2023-09-08T05:26:42.314+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-09-08T05:26:43+08:00",
+      "repository_minus_reference_seconds": 0.685
+    },
+    {
+      "term": "秋分",
+      "skyfield_utc_plus_8": "2023-09-23T14:49:59.563+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-09-23T14:49:58+08:00",
+      "repository_minus_reference_seconds": -1.564
+    },
+    {
+      "term": "寒露",
+      "skyfield_utc_plus_8": "2023-10-08T21:15:35.030+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-10-08T21:15:34+08:00",
+      "repository_minus_reference_seconds": -1.03
+    },
+    {
+      "term": "霜降",
+      "skyfield_utc_plus_8": "2023-10-24T00:20:52.446+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-10-24T00:20:50+08:00",
+      "repository_minus_reference_seconds": -2.446
+    },
+    {
+      "term": "立冬",
+      "skyfield_utc_plus_8": "2023-11-08T00:35:35.832+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-11-08T00:35:35+08:00",
+      "repository_minus_reference_seconds": -0.833
+    },
+    {
+      "term": "小雪",
+      "skyfield_utc_plus_8": "2023-11-22T22:02:42.363+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-11-22T22:02:41+08:00",
+      "repository_minus_reference_seconds": -1.363
+    },
+    {
+      "term": "大雪",
+      "skyfield_utc_plus_8": "2023-12-07T17:32:57.091+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-12-07T17:32:55+08:00",
+      "repository_minus_reference_seconds": -2.092
+    },
+    {
+      "term": "冬至",
+      "skyfield_utc_plus_8": "2023-12-22T11:27:21.885+08:00",
+      "repository_lunar_js_utc_plus_8": "2023-12-22T11:27:20+08:00",
+      "repository_minus_reference_seconds": -1.886
+    },
+    {
+      "term": "小寒",
+      "skyfield_utc_plus_8": "2024-01-06T04:49:22.527+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-01-06T04:49:22+08:00",
+      "repository_minus_reference_seconds": -0.528
+    },
+    {
+      "term": "大寒",
+      "skyfield_utc_plus_8": "2024-01-20T22:07:20.740+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-01-20T22:07:22+08:00",
+      "repository_minus_reference_seconds": 1.259
+    },
+    {
+      "term": "立春",
+      "skyfield_utc_plus_8": "2024-02-04T16:27:07.599+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-02-04T16:27:07+08:00",
+      "repository_minus_reference_seconds": -0.6
+    },
+    {
+      "term": "雨水",
+      "skyfield_utc_plus_8": "2024-02-19T12:13:10.336+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-02-19T12:13:12+08:00",
+      "repository_minus_reference_seconds": 1.663
+    },
+    {
+      "term": "惊蛰",
+      "skyfield_utc_plus_8": "2024-03-05T10:22:46.170+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-03-05T10:22:45+08:00",
+      "repository_minus_reference_seconds": -1.17
+    },
+    {
+      "term": "春分",
+      "skyfield_utc_plus_8": "2024-03-20T11:06:24.155+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-03-20T11:06:25+08:00",
+      "repository_minus_reference_seconds": 0.844
+    },
+    {
+      "term": "清明",
+      "skyfield_utc_plus_8": "2024-04-04T15:02:17.686+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-04-04T15:02:17+08:00",
+      "repository_minus_reference_seconds": -0.686
+    },
+    {
+      "term": "谷雨",
+      "skyfield_utc_plus_8": "2024-04-19T21:59:45.460+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-04-19T21:59:47+08:00",
+      "repository_minus_reference_seconds": 1.54
+    },
+    {
+      "term": "立夏",
+      "skyfield_utc_plus_8": "2024-05-05T08:10:05.069+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-05-05T08:10:05+08:00",
+      "repository_minus_reference_seconds": -0.069
+    },
+    {
+      "term": "小满",
+      "skyfield_utc_plus_8": "2024-05-20T20:59:30.357+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-05-20T20:59:31+08:00",
+      "repository_minus_reference_seconds": 0.643
+    },
+    {
+      "term": "芒种",
+      "skyfield_utc_plus_8": "2024-06-05T12:09:53.675+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-06-05T12:09:54+08:00",
+      "repository_minus_reference_seconds": 0.324
+    },
+    {
+      "term": "夏至",
+      "skyfield_utc_plus_8": "2024-06-21T04:50:59.807+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-06-21T04:51:00+08:00",
+      "repository_minus_reference_seconds": 0.192
+    },
+    {
+      "term": "小暑",
+      "skyfield_utc_plus_8": "2024-07-06T22:20:03.404+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-07-06T22:20:03+08:00",
+      "repository_minus_reference_seconds": -0.405
+    },
+    {
+      "term": "大暑",
+      "skyfield_utc_plus_8": "2024-07-22T15:44:25.734+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-07-22T15:44:26+08:00",
+      "repository_minus_reference_seconds": 0.266
+    },
+    {
+      "term": "立秋",
+      "skyfield_utc_plus_8": "2024-08-07T08:09:16.458+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-08-07T08:09:16+08:00",
+      "repository_minus_reference_seconds": -0.459
+    },
+    {
+      "term": "处暑",
+      "skyfield_utc_plus_8": "2024-08-22T22:55:02.962+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-08-22T22:55:03+08:00",
+      "repository_minus_reference_seconds": 0.038
+    },
+    {
+      "term": "白露",
+      "skyfield_utc_plus_8": "2024-09-07T11:11:20.838+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-09-07T11:11:20+08:00",
+      "repository_minus_reference_seconds": -0.839
+    },
+    {
+      "term": "秋分",
+      "skyfield_utc_plus_8": "2024-09-22T20:43:39.600+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-09-22T20:43:42+08:00",
+      "repository_minus_reference_seconds": 2.4
+    },
+    {
+      "term": "寒露",
+      "skyfield_utc_plus_8": "2024-10-08T02:59:57.351+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-10-08T02:59:57+08:00",
+      "repository_minus_reference_seconds": -0.352
+    },
+    {
+      "term": "霜降",
+      "skyfield_utc_plus_8": "2024-10-23T06:14:44.415+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-10-23T06:14:47+08:00",
+      "repository_minus_reference_seconds": 2.584
+    },
+    {
+      "term": "立冬",
+      "skyfield_utc_plus_8": "2024-11-07T06:20:04.551+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-11-07T06:20:04+08:00",
+      "repository_minus_reference_seconds": -0.552
+    },
+    {
+      "term": "小雪",
+      "skyfield_utc_plus_8": "2024-11-22T03:56:29.766+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-11-22T03:56:31+08:00",
+      "repository_minus_reference_seconds": 1.234
+    },
+    {
+      "term": "大雪",
+      "skyfield_utc_plus_8": "2024-12-06T23:17:02.635+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-12-06T23:17:03+08:00",
+      "repository_minus_reference_seconds": 0.365
+    },
+    {
+      "term": "冬至",
+      "skyfield_utc_plus_8": "2024-12-21T17:20:34.207+08:00",
+      "repository_lunar_js_utc_plus_8": "2024-12-21T17:20:35+08:00",
+      "repository_minus_reference_seconds": 0.793
+    },
+    {
+      "term": "小寒",
+      "skyfield_utc_plus_8": "2026-01-05T16:23:09.460+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-01-05T16:23:10+08:00",
+      "repository_minus_reference_seconds": 0.54
+    },
+    {
+      "term": "大寒",
+      "skyfield_utc_plus_8": "2026-01-20T09:44:56.073+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-01-20T09:44:56+08:00",
+      "repository_minus_reference_seconds": -0.073
+    },
+    {
+      "term": "立春",
+      "skyfield_utc_plus_8": "2026-02-04T04:02:07.935+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-02-04T04:02:08+08:00",
+      "repository_minus_reference_seconds": 0.065
+    },
+    {
+      "term": "雨水",
+      "skyfield_utc_plus_8": "2026-02-18T23:51:55.513+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-02-18T23:51:56+08:00",
+      "repository_minus_reference_seconds": 0.486
+    },
+    {
+      "term": "惊蛰",
+      "skyfield_utc_plus_8": "2026-03-05T21:58:59.104+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-03-05T21:59:00+08:00",
+      "repository_minus_reference_seconds": 0.895
+    },
+    {
+      "term": "春分",
+      "skyfield_utc_plus_8": "2026-03-20T22:45:57.449+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-03-20T22:45:59+08:00",
+      "repository_minus_reference_seconds": 1.55
+    },
+    {
+      "term": "清明",
+      "skyfield_utc_plus_8": "2026-04-05T02:39:59.190+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-04-05T02:40:00+08:00",
+      "repository_minus_reference_seconds": 0.809
+    },
+    {
+      "term": "谷雨",
+      "skyfield_utc_plus_8": "2026-04-20T09:39:06.498+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-04-20T09:39:08+08:00",
+      "repository_minus_reference_seconds": 1.502
+    },
+    {
+      "term": "立夏",
+      "skyfield_utc_plus_8": "2026-05-05T19:48:43.668+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-05-05T19:48:44+08:00",
+      "repository_minus_reference_seconds": 0.332
+    },
+    {
+      "term": "小满",
+      "skyfield_utc_plus_8": "2026-05-21T08:36:44.330+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-05-21T08:36:45+08:00",
+      "repository_minus_reference_seconds": 0.67
+    },
+    {
+      "term": "芒种",
+      "skyfield_utc_plus_8": "2026-06-05T23:48:21.892+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-06-05T23:48:21+08:00",
+      "repository_minus_reference_seconds": -0.892
+    },
+    {
+      "term": "夏至",
+      "skyfield_utc_plus_8": "2026-06-21T16:24:30.347+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-06-21T16:24:30+08:00",
+      "repository_minus_reference_seconds": -0.347
+    },
+    {
+      "term": "小暑",
+      "skyfield_utc_plus_8": "2026-07-07T09:56:57.373+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-07-07T09:56:57+08:00",
+      "repository_minus_reference_seconds": -0.373
+    },
+    {
+      "term": "大暑",
+      "skyfield_utc_plus_8": "2026-07-23T03:13:05.226+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-07-23T03:13:05+08:00",
+      "repository_minus_reference_seconds": -0.227
+    },
+    {
+      "term": "立秋",
+      "skyfield_utc_plus_8": "2026-08-07T19:42:44.544+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-08-07T19:42:43+08:00",
+      "repository_minus_reference_seconds": -1.544
+    },
+    {
+      "term": "处暑",
+      "skyfield_utc_plus_8": "2026-08-23T10:18:48.435+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-08-23T10:18:49+08:00",
+      "repository_minus_reference_seconds": 0.564
+    },
+    {
+      "term": "白露",
+      "skyfield_utc_plus_8": "2026-09-07T22:41:17.247+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-09-07T22:41:16+08:00",
+      "repository_minus_reference_seconds": -1.247
+    },
+    {
+      "term": "秋分",
+      "skyfield_utc_plus_8": "2026-09-23T08:05:13.172+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-09-23T08:05:14+08:00",
+      "repository_minus_reference_seconds": 0.828
+    },
+    {
+      "term": "寒露",
+      "skyfield_utc_plus_8": "2026-10-08T14:29:17.501+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-10-08T14:29:17+08:00",
+      "repository_minus_reference_seconds": -0.502
+    },
+    {
+      "term": "霜降",
+      "skyfield_utc_plus_8": "2026-10-23T17:37:56.300+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-10-23T17:37:57+08:00",
+      "repository_minus_reference_seconds": 0.7
+    },
+    {
+      "term": "立冬",
+      "skyfield_utc_plus_8": "2026-11-07T17:52:04.345+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-11-07T17:52:05+08:00",
+      "repository_minus_reference_seconds": 0.654
+    },
+    {
+      "term": "小雪",
+      "skyfield_utc_plus_8": "2026-11-22T15:23:20.567+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-11-22T15:23:21+08:00",
+      "repository_minus_reference_seconds": 0.432
+    },
+    {
+      "term": "大雪",
+      "skyfield_utc_plus_8": "2026-12-07T10:52:31.474+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-12-07T10:52:32+08:00",
+      "repository_minus_reference_seconds": 0.525
+    },
+    {
+      "term": "冬至",
+      "skyfield_utc_plus_8": "2026-12-22T04:50:14.180+08:00",
+      "repository_lunar_js_utc_plus_8": "2026-12-22T04:50:14+08:00",
+      "repository_minus_reference_seconds": -0.18
+    }
+  ]
+}

@@ -1,0 +1,4428 @@
+{
+  "meta": {
+    "version": "classic-recall-holdout3-v1",
+    "date": "2026-12-02",
+    "gold": "classic-recall-holdout3.v1.json",
+    "labeling": "single_labeler_no_blind_review",
+    "primary_k": 10,
+    "threshold": 0.95,
+    "ks": [
+      10,
+      6
+    ],
+    "judge_rule": "R_topic=命中gold段 或 top-k段逐字含主题词(不限书,受system过滤); R_book=再要求expected_books; R_para=id∈gold_ids; 一条1分/分母40",
+    "limits": {
+      "single_labeler": true,
+      "blind_review": false,
+      "note": "单标注者、无盲审：结果只能作基线，不能当终值，也不能据此宣称总体召回≥95%"
+    },
+    "corpus": {
+      "total_paragraphs": 22090,
+      "books": 8,
+      "qiongtong_sections": 120
+    },
+    "gold_sha256": "80ee712270e1dc5bf50c21d6d83005dbdf8e506e7947549251a1aa6a135424fb"
+  },
+  "summary": {
+    "n": 15,
+    "primary_k": 10,
+    "gate": {
+      "metric": "R_topic@10",
+      "threshold": 0.95,
+      "pass": false
+    },
+    "by_k": {
+      "6": {
+        "summary": {
+          "k": 6,
+          "n": 15,
+          "R_topic": {
+            "hits": 13,
+            "n": 15,
+            "rate": 0.8667
+          },
+          "R_book": {
+            "hits": 12,
+            "n": 15,
+            "rate": 0.8
+          },
+          "R_para": {
+            "hits": 7,
+            "n": 15,
+            "rate": 0.4667
+          },
+          "miss_topic": [
+            "Q03",
+            "Q06"
+          ]
+        },
+        "rows": [
+          {
+            "id": "Q01",
+            "system": "bazi",
+            "question": "正印是什么意思？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "正印",
+            "gold_ids": [
+              "yuanhai#326"
+            ],
+            "rank_topic": 1,
+            "rank_book": 5,
+            "rank_para": 5,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#624",
+                "book": "三命通会",
+                "score": 35.86378,
+                "chars": 52,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#623",
+                "book": "三命通会",
+                "score": 35.603233,
+                "chars": 183,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 3,
+                "id": "sanming#628",
+                "book": "三命通会",
+                "score": 29.247337,
+                "chars": 46,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 27.373423,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#326",
+                "book": "渊海子平",
+                "score": 22.884761,
+                "chars": 56,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正印"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q02",
+            "system": "bazi",
+            "question": "偏官偏印怎么讲？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "偏印",
+            "gold_ids": [
+              "yuanhai#286"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "yuanhai#286",
+                "book": "渊海子平",
+                "score": 38.29602,
+                "chars": 37,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "yuanhai#532",
+                "book": "渊海子平",
+                "score": 37.729951,
+                "chars": 54,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 3,
+                "id": "sanming#4765",
+                "book": "三命通会",
+                "score": 34.462524,
+                "chars": 35,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "sanming#2608",
+                "book": "三命通会",
+                "score": 34.267445,
+                "chars": 28,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "sanming#3805",
+                "book": "三命通会",
+                "score": 33.985634,
+                "chars": 22,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q03",
+            "system": "bazi",
+            "question": "伤官在十神里怎么分？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "分之阴阳",
+            "gold_ids": [
+              "yuanhai#49"
+            ],
+            "rank_topic": null,
+            "rank_book": null,
+            "rank_para": null,
+            "hit_topic": false,
+            "hit_book": false,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#487",
+                "book": "滴天髓阐微",
+                "score": 43.915897,
+                "chars": 596,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 40.649258,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#6245",
+                "book": "三命通会",
+                "score": 39.703053,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#447",
+                "book": "滴天髓阐微",
+                "score": 37.522718,
+                "chars": 210,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 34.113343,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q04",
+            "system": "bazi",
+            "question": "阳刃桃花同时出现怎么看？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "桃花",
+            "gold_ids": [
+              "yuanhai#82"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "yuanhai#82",
+                "book": "渊海子平",
+                "score": 27.359373,
+                "chars": 67,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "桃花"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#377",
+                "book": "渊海子平",
+                "score": 21.500573,
+                "chars": 30,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q05",
+            "system": "bazi",
+            "question": "五行从哪里来？",
+            "expected_books": [
+              "五行大义"
+            ],
+            "expected_topic": "五行",
+            "gold_ids": [
+              "wuxing-dayi#4"
+            ],
+            "rank_topic": 1,
+            "rank_book": null,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": false,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 29.852903,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#5844",
+                "book": "三命通会",
+                "score": 28.563818,
+                "chars": 29,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 24.452539,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#89",
+                "book": "渊海子平",
+                "score": 17.153108,
+                "chars": 82,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q06",
+            "system": "daliuren",
+            "question": "六壬最重什么？",
+            "expected_books": [
+              "六壬大全"
+            ],
+            "expected_topic": "天乙",
+            "gold_ids": [
+              "liuren-daquan#5"
+            ],
+            "rank_topic": null,
+            "rank_book": null,
+            "rank_para": null,
+            "hit_topic": false,
+            "hit_book": false,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "liuren-daquan#1",
+                "book": "六壬大全",
+                "score": 22.75942,
+                "chars": 10,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "liuren-daquan#6359",
+                "book": "六壬大全",
+                "score": 18.825184,
+                "chars": 190,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "liuren-daquan#2129",
+                "book": "六壬大全",
+                "score": 18.23921,
+                "chars": 46,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q07",
+            "system": "qimen",
+            "question": "奇门最重什么？",
+            "expected_books": [
+              "奇门宝鉴御定"
+            ],
+            "expected_topic": "格局",
+            "gold_ids": [
+              "qimen-baojian#32"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": 0,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qimen-baojian#32",
+                "book": "奇门宝鉴御定",
+                "score": 16.360339,
+                "chars": 77,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "格局"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "qimen-baojian#1",
+                "book": "奇门宝鉴御定",
+                "score": 12.825711,
+                "chars": 8,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "qimen-baojian#33",
+                "book": "奇门宝鉴御定",
+                "score": 10.958281,
+                "chars": 87,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q08",
+            "system": "liuyao",
+            "question": "六爻占六亲病怎么取用神？",
+            "expected_books": [
+              "增删卜易"
+            ],
+            "expected_topic": "六亲",
+            "gold_ids": [
+              "zengshan#14"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": 0,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "zengshan#14",
+                "book": "增删卜易",
+                "score": 39.826258,
+                "chars": 31,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "六亲"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "zengshan#444",
+                "book": "增删卜易",
+                "score": 37.022867,
+                "chars": 298,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "六亲"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "zengshan#1508",
+                "book": "增删卜易",
+                "score": 36.578547,
+                "chars": 44,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q09",
+            "system": "meihua",
+            "question": "梅花体用是什么？",
+            "expected_books": [
+              "梅花易数"
+            ],
+            "expected_topic": "体用",
+            "gold_ids": [
+              "meihua#539"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "meihua#702",
+                "book": "梅花易数",
+                "score": 19.294491,
+                "chars": 337,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "meihua#551",
+                "book": "梅花易数",
+                "score": 18.41224,
+                "chars": 163,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "meihua#549",
+                "book": "梅花易数",
+                "score": 17.03017,
+                "chars": 178,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q10",
+            "system": "meihua",
+            "question": "梅花变卦怎么看？",
+            "expected_books": [
+              "梅花易数"
+            ],
+            "expected_topic": "变卦",
+            "gold_ids": [
+              "meihua#551"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "meihua#796",
+                "book": "梅花易数",
+                "score": 19.58644,
+                "chars": 44,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "meihua#935",
+                "book": "梅花易数",
+                "score": 17.449282,
+                "chars": 11,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "meihua#794",
+                "book": "梅花易数",
+                "score": 16.95054,
+                "chars": 123,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q11",
+            "system": "bazi",
+            "question": "滴天髓讲理气进退是什么意思？",
+            "expected_books": [
+              "滴天髓阐微"
+            ],
+            "expected_topic": "理气",
+            "gold_ids": [
+              "ditiansui#90"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#90",
+                "book": "滴天髓阐微",
+                "score": 25.291586,
+                "chars": 224,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "理气"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "ditiansui#85",
+                "book": "滴天髓阐微",
+                "score": 24.608927,
+                "chars": 115,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q12",
+            "system": "bazi",
+            "question": "干支里的人元是什么？",
+            "expected_books": [
+              "滴天髓阐微"
+            ],
+            "expected_topic": "人元",
+            "gold_ids": [
+              "ditiansui#67"
+            ],
+            "rank_topic": 4,
+            "rank_book": 4,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#209",
+                "book": "滴天髓阐微",
+                "score": 9.569464,
+                "chars": 61,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "人元"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "ditiansui#176",
+                "book": "滴天髓阐微",
+                "score": 8.423863,
+                "chars": 245,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q13",
+            "system": "bazi",
+            "question": "辛金生正月调候用什么？",
+            "expected_books": [
+              "穷通宝鉴"
+            ],
+            "expected_topic": "正月辛金",
+            "gold_ids": [
+              "qiongtong#论辛生寅月"
+            ],
+            "rank_topic": 4,
+            "rank_book": 4,
+            "rank_para": 4,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 25.7132,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 23.466306,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "qiongtong#论辛生寅月",
+                "book": "穷通宝鉴",
+                "score": 19.800914,
+                "chars": 312,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正月辛金"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "qiongtong#论癸生寅月",
+                "book": "穷通宝鉴",
+                "score": 18.074991,
+                "chars": 259,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q14",
+            "system": "bazi",
+            "question": "三命通会里的贵人怎么讲？",
+            "expected_books": [
+              "三命通会"
+            ],
+            "expected_topic": "贵人",
+            "gold_ids": [
+              "sanming#141"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#589",
+                "book": "三命通会",
+                "score": 29.99116,
+                "chars": 233,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#2141",
+                "book": "三命通会",
+                "score": 26.407112,
+                "chars": 20,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#573",
+                "book": "三命通会",
+                "score": 25.38202,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "yuanhai#448",
+                "book": "渊海子平",
+                "score": 12.612191,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#444",
+                "book": "渊海子平",
+                "score": 12.534273,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q15",
+            "system": "liuyao",
+            "question": "六爻子孙持世代表什么？",
+            "expected_books": [
+              "增删卜易"
+            ],
+            "expected_topic": "子孙",
+            "gold_ids": [
+              "zengshan#4"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "zengshan#2757",
+                "book": "增删卜易",
+                "score": 28.097996,
+                "chars": 98,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "子孙"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "zengshan#2851",
+                "book": "增删卜易",
+                "score": 23.304082,
+                "chars": 150,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "zengshan#3529",
+                "book": "增删卜易",
+                "score": 22.367771,
+                "chars": 40,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "子孙"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "k": 6,
+          "slots": 72,
+          "heading_slots": 0,
+          "short_slots": 7,
+          "book_mix": {
+            "穷通宝鉴": 11,
+            "三命通会": 26,
+            "滴天髓阐微": 9,
+            "渊海子平": 8,
+            "六壬大全": 3,
+            "奇门宝鉴御定": 3,
+            "增删卜易": 6,
+            "梅花易数": 6
+          }
+        }
+      },
+      "10": {
+        "summary": {
+          "k": 10,
+          "n": 15,
+          "R_topic": {
+            "hits": 13,
+            "n": 15,
+            "rate": 0.8667
+          },
+          "R_book": {
+            "hits": 13,
+            "n": 15,
+            "rate": 0.8667
+          },
+          "R_para": {
+            "hits": 8,
+            "n": 15,
+            "rate": 0.5333
+          },
+          "miss_topic": [
+            "Q03",
+            "Q06"
+          ]
+        },
+        "rows": [
+          {
+            "id": "Q01",
+            "system": "bazi",
+            "question": "正印是什么意思？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "正印",
+            "gold_ids": [
+              "yuanhai#326"
+            ],
+            "rank_topic": 1,
+            "rank_book": 5,
+            "rank_para": 5,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#624",
+                "book": "三命通会",
+                "score": 35.86378,
+                "chars": 52,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#623",
+                "book": "三命通会",
+                "score": 35.603233,
+                "chars": 183,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 3,
+                "id": "sanming#628",
+                "book": "三命通会",
+                "score": 29.247337,
+                "chars": 46,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 27.373423,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#326",
+                "book": "渊海子平",
+                "score": 22.884761,
+                "chars": 56,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 6,
+                "id": "yuanhai#469",
+                "book": "渊海子平",
+                "score": 22.594373,
+                "chars": 11,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 7,
+                "id": "yuanhai#452",
+                "book": "渊海子平",
+                "score": 20.67131,
+                "chars": 87,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正印"
+                ]
+              },
+              {
+                "rank": 8,
+                "id": "ditiansui#487",
+                "book": "滴天髓阐微",
+                "score": 20.194828,
+                "chars": 596,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "ditiansui#389",
+                "book": "滴天髓阐微",
+                "score": 10.411523,
+                "chars": 697,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "正印"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q02",
+            "system": "bazi",
+            "question": "偏官偏印怎么讲？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "偏印",
+            "gold_ids": [
+              "yuanhai#286"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "yuanhai#286",
+                "book": "渊海子平",
+                "score": 38.29602,
+                "chars": 37,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "yuanhai#532",
+                "book": "渊海子平",
+                "score": 37.729951,
+                "chars": 54,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 3,
+                "id": "sanming#4765",
+                "book": "三命通会",
+                "score": 34.462524,
+                "chars": 35,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "sanming#2608",
+                "book": "三命通会",
+                "score": 34.267445,
+                "chars": 28,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "sanming#3805",
+                "book": "三命通会",
+                "score": 33.985634,
+                "chars": 22,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 6,
+                "id": "yuanhai#1284",
+                "book": "渊海子平",
+                "score": 30.833092,
+                "chars": 12,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "偏印"
+                ]
+              },
+              {
+                "rank": 7,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 30.371259,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "ditiansui#487",
+                "book": "滴天髓阐微",
+                "score": 22.997159,
+                "chars": 596,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "ditiansui#453",
+                "book": "滴天髓阐微",
+                "score": 11.719041,
+                "chars": 75,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q03",
+            "system": "bazi",
+            "question": "伤官在十神里怎么分？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "分之阴阳",
+            "gold_ids": [
+              "yuanhai#49"
+            ],
+            "rank_topic": null,
+            "rank_book": null,
+            "rank_para": null,
+            "hit_topic": false,
+            "hit_book": false,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#487",
+                "book": "滴天髓阐微",
+                "score": 43.915897,
+                "chars": 596,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 40.649258,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#6245",
+                "book": "三命通会",
+                "score": 39.703053,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#447",
+                "book": "滴天髓阐微",
+                "score": 37.522718,
+                "chars": 210,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 34.113343,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 6,
+                "id": "sanming#6202",
+                "book": "三命通会",
+                "score": 29.146047,
+                "chars": 107,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 7,
+                "id": "yuanhai#385",
+                "book": "渊海子平",
+                "score": 24.428864,
+                "chars": 126,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "yuanhai#233",
+                "book": "渊海子平",
+                "score": 23.408675,
+                "chars": 269,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "yuanhai#151",
+                "book": "渊海子平",
+                "score": 22.873,
+                "chars": 40,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q04",
+            "system": "bazi",
+            "question": "阳刃桃花同时出现怎么看？",
+            "expected_books": [
+              "渊海子平"
+            ],
+            "expected_topic": "桃花",
+            "gold_ids": [
+              "yuanhai#82"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "yuanhai#82",
+                "book": "渊海子平",
+                "score": 27.359373,
+                "chars": 67,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "桃花"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#377",
+                "book": "渊海子平",
+                "score": 21.500573,
+                "chars": 30,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 6,
+                "id": "yuanhai#386",
+                "book": "渊海子平",
+                "score": 21.233796,
+                "chars": 102,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 7,
+                "id": "ditiansui#556",
+                "book": "滴天髓阐微",
+                "score": 15.109827,
+                "chars": 127,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "ditiansui#948",
+                "book": "滴天髓阐微",
+                "score": 15.108269,
+                "chars": 77,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "ditiansui#1026",
+                "book": "滴天髓阐微",
+                "score": 14.349676,
+                "chars": 84,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q05",
+            "system": "bazi",
+            "question": "五行从哪里来？",
+            "expected_books": [
+              "五行大义"
+            ],
+            "expected_topic": "五行",
+            "gold_ids": [
+              "wuxing-dayi#4"
+            ],
+            "rank_topic": 1,
+            "rank_book": 6,
+            "rank_para": 8,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#486",
+                "book": "滴天髓阐微",
+                "score": 29.852903,
+                "chars": 198,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#5844",
+                "book": "三命通会",
+                "score": 28.563818,
+                "chars": 29,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 24.452539,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#89",
+                "book": "渊海子平",
+                "score": 17.153108,
+                "chars": 82,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 6,
+                "id": "wuxing-dayi#53",
+                "book": "五行大义",
+                "score": 16.979517,
+                "chars": 701,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 7,
+                "id": "wuxing-dayi#5",
+                "book": "五行大义",
+                "score": 16.89509,
+                "chars": 241,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 8,
+                "id": "wuxing-dayi#4",
+                "book": "五行大义",
+                "score": 16.891312,
+                "chars": 700,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "五行"
+                ]
+              },
+              {
+                "rank": 9,
+                "id": "yuanhai#64",
+                "book": "渊海子平",
+                "score": 15.125999,
+                "chars": 27,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "五行"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q06",
+            "system": "daliuren",
+            "question": "六壬最重什么？",
+            "expected_books": [
+              "六壬大全"
+            ],
+            "expected_topic": "天乙",
+            "gold_ids": [
+              "liuren-daquan#5"
+            ],
+            "rank_topic": null,
+            "rank_book": null,
+            "rank_para": null,
+            "hit_topic": false,
+            "hit_book": false,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "liuren-daquan#1",
+                "book": "六壬大全",
+                "score": 22.75942,
+                "chars": 10,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "liuren-daquan#6359",
+                "book": "六壬大全",
+                "score": 18.825184,
+                "chars": 190,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "liuren-daquan#2129",
+                "book": "六壬大全",
+                "score": 18.23921,
+                "chars": 46,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q07",
+            "system": "qimen",
+            "question": "奇门最重什么？",
+            "expected_books": [
+              "奇门宝鉴御定"
+            ],
+            "expected_topic": "格局",
+            "gold_ids": [
+              "qimen-baojian#32"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": 0,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qimen-baojian#32",
+                "book": "奇门宝鉴御定",
+                "score": 16.360339,
+                "chars": 77,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "格局"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "qimen-baojian#1",
+                "book": "奇门宝鉴御定",
+                "score": 12.825711,
+                "chars": 8,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "qimen-baojian#33",
+                "book": "奇门宝鉴御定",
+                "score": 10.958281,
+                "chars": 87,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q08",
+            "system": "liuyao",
+            "question": "六爻占六亲病怎么取用神？",
+            "expected_books": [
+              "增删卜易"
+            ],
+            "expected_topic": "六亲",
+            "gold_ids": [
+              "zengshan#14"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": 0,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "zengshan#14",
+                "book": "增删卜易",
+                "score": 39.826258,
+                "chars": 31,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "六亲"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "zengshan#444",
+                "book": "增删卜易",
+                "score": 37.022867,
+                "chars": 298,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "六亲"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "zengshan#1508",
+                "book": "增删卜易",
+                "score": 36.578547,
+                "chars": 44,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q09",
+            "system": "meihua",
+            "question": "梅花体用是什么？",
+            "expected_books": [
+              "梅花易数"
+            ],
+            "expected_topic": "体用",
+            "gold_ids": [
+              "meihua#539"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "meihua#702",
+                "book": "梅花易数",
+                "score": 19.294491,
+                "chars": 337,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "meihua#551",
+                "book": "梅花易数",
+                "score": 18.41224,
+                "chars": 163,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "meihua#549",
+                "book": "梅花易数",
+                "score": 17.03017,
+                "chars": 178,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "体用"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q10",
+            "system": "meihua",
+            "question": "梅花变卦怎么看？",
+            "expected_books": [
+              "梅花易数"
+            ],
+            "expected_topic": "变卦",
+            "gold_ids": [
+              "meihua#551"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "meihua#796",
+                "book": "梅花易数",
+                "score": 19.58644,
+                "chars": 44,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "meihua#935",
+                "book": "梅花易数",
+                "score": 17.449282,
+                "chars": 11,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "meihua#794",
+                "book": "梅花易数",
+                "score": 16.95054,
+                "chars": 123,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "变卦"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Q11",
+            "system": "bazi",
+            "question": "滴天髓讲理气进退是什么意思？",
+            "expected_books": [
+              "滴天髓阐微"
+            ],
+            "expected_topic": "理气",
+            "gold_ids": [
+              "ditiansui#90"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": 1,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "ditiansui#90",
+                "book": "滴天髓阐微",
+                "score": 25.291586,
+                "chars": 224,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "理气"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "ditiansui#85",
+                "book": "滴天髓阐微",
+                "score": 24.608927,
+                "chars": 115,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 5,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 6,
+                "id": "ditiansui#67",
+                "book": "滴天髓阐微",
+                "score": 15.865534,
+                "chars": 97,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 7,
+                "id": "qiongtong#论丙生丑月",
+                "book": "穷通宝鉴",
+                "score": 9.074667,
+                "chars": 202,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "yuanhai#1053",
+                "book": "渊海子平",
+                "score": 5.693854,
+                "chars": 191,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "wuxing-dayi#101",
+                "book": "五行大义",
+                "score": 5.623489,
+                "chars": 459,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q12",
+            "system": "bazi",
+            "question": "干支里的人元是什么？",
+            "expected_books": [
+              "滴天髓阐微"
+            ],
+            "expected_topic": "人元",
+            "gold_ids": [
+              "ditiansui#67"
+            ],
+            "rank_topic": 4,
+            "rank_book": 4,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 22.588624,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#3464",
+                "book": "三命通会",
+                "score": 22.505099,
+                "chars": 32,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "ditiansui#209",
+                "book": "滴天髓阐微",
+                "score": 9.569464,
+                "chars": 61,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "人元"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "ditiansui#176",
+                "book": "滴天髓阐微",
+                "score": 8.423863,
+                "chars": 245,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 6,
+                "id": "ditiansui#347",
+                "book": "滴天髓阐微",
+                "score": 8.294411,
+                "chars": 386,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "人元"
+                ]
+              },
+              {
+                "rank": 7,
+                "id": "qiongtong#论丁生午月",
+                "book": "穷通宝鉴",
+                "score": 5.86729,
+                "chars": 385,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "wuxing-dayi#158",
+                "book": "五行大义",
+                "score": 5.738579,
+                "chars": 449,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "人元"
+                ]
+              },
+              {
+                "rank": 9,
+                "id": "qiongtong#论辛生申月",
+                "book": "穷通宝鉴",
+                "score": 5.244631,
+                "chars": 192,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q13",
+            "system": "bazi",
+            "question": "辛金生正月调候用什么？",
+            "expected_books": [
+              "穷通宝鉴"
+            ],
+            "expected_topic": "正月辛金",
+            "gold_ids": [
+              "qiongtong#论辛生寅月"
+            ],
+            "rank_topic": 4,
+            "rank_book": 4,
+            "rank_para": 4,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": true,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#5040",
+                "book": "三命通会",
+                "score": 25.7132,
+                "chars": 43,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "sanming#1608",
+                "book": "三命通会",
+                "score": 23.466306,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#2400",
+                "book": "三命通会",
+                "score": 22.954246,
+                "chars": 88,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 4,
+                "id": "qiongtong#论辛生寅月",
+                "book": "穷通宝鉴",
+                "score": 19.800914,
+                "chars": 312,
+                "heading": false,
+                "id_hit": true,
+                "book_expected": true,
+                "keyword_hits": [
+                  "正月辛金"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "qiongtong#论癸生寅月",
+                "book": "穷通宝鉴",
+                "score": 18.074991,
+                "chars": 259,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 6,
+                "id": "ditiansui#808",
+                "book": "滴天髓阐微",
+                "score": 13.815134,
+                "chars": 75,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 7,
+                "id": "yuanhai#2223",
+                "book": "渊海子平",
+                "score": 13.771785,
+                "chars": 20,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 8,
+                "id": "ditiansui#1048",
+                "book": "滴天髓阐微",
+                "score": 13.699774,
+                "chars": 104,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "ditiansui#653",
+                "book": "滴天髓阐微",
+                "score": 13.587757,
+                "chars": 85,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q14",
+            "system": "bazi",
+            "question": "三命通会里的贵人怎么讲？",
+            "expected_books": [
+              "三命通会"
+            ],
+            "expected_topic": "贵人",
+            "gold_ids": [
+              "sanming#141"
+            ],
+            "rank_topic": 1,
+            "rank_book": 1,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "qiongtong#论甲生酉月",
+                "book": "穷通宝鉴",
+                "score": 100,
+                "chars": 158,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 1,
+                "id": "sanming#589",
+                "book": "三命通会",
+                "score": 29.99116,
+                "chars": 233,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 2,
+                "id": "sanming#2141",
+                "book": "三命通会",
+                "score": 26.407112,
+                "chars": 20,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 3,
+                "id": "sanming#573",
+                "book": "三命通会",
+                "score": 25.38202,
+                "chars": 700,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 4,
+                "id": "yuanhai#448",
+                "book": "渊海子平",
+                "score": 12.612191,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 5,
+                "id": "yuanhai#444",
+                "book": "渊海子平",
+                "score": 12.534273,
+                "chars": 37,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 6,
+                "id": "yuanhai#405",
+                "book": "渊海子平",
+                "score": 12.43623,
+                "chars": 65,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 7,
+                "id": "qiongtong#论甲生戌月",
+                "book": "穷通宝鉴",
+                "score": 7.352388,
+                "chars": 618,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": [
+                  "贵人"
+                ]
+              },
+              {
+                "rank": 8,
+                "id": "ditiansui#346",
+                "book": "滴天髓阐微",
+                "score": 4.98172,
+                "chars": 117,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              },
+              {
+                "rank": 9,
+                "id": "ditiansui#1086",
+                "book": "滴天髓阐微",
+                "score": 4.435981,
+                "chars": 171,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": false,
+                "keyword_hits": []
+              }
+            ]
+          },
+          {
+            "id": "Q15",
+            "system": "liuyao",
+            "question": "六爻子孙持世代表什么？",
+            "expected_books": [
+              "增删卜易"
+            ],
+            "expected_topic": "子孙",
+            "gold_ids": [
+              "zengshan#4"
+            ],
+            "rank_topic": 0,
+            "rank_book": 0,
+            "rank_para": null,
+            "hit_topic": true,
+            "hit_book": true,
+            "hit_para": false,
+            "top": [
+              {
+                "rank": 0,
+                "id": "zengshan#2757",
+                "book": "增删卜易",
+                "score": 28.097996,
+                "chars": 98,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "子孙"
+                ]
+              },
+              {
+                "rank": 1,
+                "id": "zengshan#2851",
+                "book": "增删卜易",
+                "score": 23.304082,
+                "chars": 150,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": []
+              },
+              {
+                "rank": 2,
+                "id": "zengshan#3529",
+                "book": "增删卜易",
+                "score": 22.367771,
+                "chars": 40,
+                "heading": false,
+                "id_hit": false,
+                "book_expected": true,
+                "keyword_hits": [
+                  "子孙"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "k": 10,
+          "slots": 108,
+          "heading_slots": 0,
+          "short_slots": 11,
+          "book_mix": {
+            "穷通宝鉴": 15,
+            "三命通会": 27,
+            "滴天髓阐微": 24,
+            "渊海子平": 19,
+            "五行大义": 5,
+            "六壬大全": 3,
+            "奇门宝鉴御定": 3,
+            "增删卜易": 6,
+            "梅花易数": 6
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "system": "bazi",
+      "question": "正印是什么意思？",
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "正印",
+      "gold_ids": [
+        "yuanhai#326"
+      ],
+      "rank_topic": 1,
+      "rank_book": 5,
+      "rank_para": 5,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "sanming#624",
+          "book": "三命通会",
+          "score": 35.86378,
+          "chars": 52,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "sanming#623",
+          "book": "三命通会",
+          "score": 35.603233,
+          "chars": 183,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 3,
+          "id": "sanming#628",
+          "book": "三命通会",
+          "score": 29.247337,
+          "chars": 46,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "ditiansui#486",
+          "book": "滴天髓阐微",
+          "score": 27.373423,
+          "chars": 198,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 5,
+          "id": "yuanhai#326",
+          "book": "渊海子平",
+          "score": 22.884761,
+          "chars": 56,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "yuanhai#469",
+          "book": "渊海子平",
+          "score": 22.594373,
+          "chars": 11,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "yuanhai#452",
+          "book": "渊海子平",
+          "score": 20.67131,
+          "chars": 87,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "正印"
+          ]
+        },
+        {
+          "rank": 8,
+          "id": "ditiansui#487",
+          "book": "滴天髓阐微",
+          "score": 20.194828,
+          "chars": 596,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "ditiansui#389",
+          "book": "滴天髓阐微",
+          "score": 10.411523,
+          "chars": 697,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "正印"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "system": "bazi",
+      "question": "偏官偏印怎么讲？",
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "偏印",
+      "gold_ids": [
+        "yuanhai#286"
+      ],
+      "rank_topic": 1,
+      "rank_book": 1,
+      "rank_para": 1,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "yuanhai#286",
+          "book": "渊海子平",
+          "score": 38.29602,
+          "chars": 37,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "yuanhai#532",
+          "book": "渊海子平",
+          "score": 37.729951,
+          "chars": 54,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 3,
+          "id": "sanming#4765",
+          "book": "三命通会",
+          "score": 34.462524,
+          "chars": 35,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "sanming#2608",
+          "book": "三命通会",
+          "score": 34.267445,
+          "chars": 28,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "sanming#3805",
+          "book": "三命通会",
+          "score": 33.985634,
+          "chars": 22,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "yuanhai#1284",
+          "book": "渊海子平",
+          "score": 30.833092,
+          "chars": 12,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "偏印"
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "ditiansui#486",
+          "book": "滴天髓阐微",
+          "score": 30.371259,
+          "chars": 198,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "ditiansui#487",
+          "book": "滴天髓阐微",
+          "score": 22.997159,
+          "chars": 596,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "ditiansui#453",
+          "book": "滴天髓阐微",
+          "score": 11.719041,
+          "chars": 75,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "system": "bazi",
+      "question": "伤官在十神里怎么分？",
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "分之阴阳",
+      "gold_ids": [
+        "yuanhai#49"
+      ],
+      "rank_topic": null,
+      "rank_book": null,
+      "rank_para": null,
+      "hit_topic": false,
+      "hit_book": false,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "ditiansui#487",
+          "book": "滴天髓阐微",
+          "score": 43.915897,
+          "chars": 596,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "ditiansui#486",
+          "book": "滴天髓阐微",
+          "score": 40.649258,
+          "chars": 198,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#6245",
+          "book": "三命通会",
+          "score": 39.703053,
+          "chars": 37,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 4,
+          "id": "ditiansui#447",
+          "book": "滴天髓阐微",
+          "score": 37.522718,
+          "chars": 210,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 5,
+          "id": "sanming#1608",
+          "book": "三命通会",
+          "score": 34.113343,
+          "chars": 700,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 6,
+          "id": "sanming#6202",
+          "book": "三命通会",
+          "score": 29.146047,
+          "chars": 107,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 7,
+          "id": "yuanhai#385",
+          "book": "渊海子平",
+          "score": 24.428864,
+          "chars": 126,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "yuanhai#233",
+          "book": "渊海子平",
+          "score": 23.408675,
+          "chars": 269,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "yuanhai#151",
+          "book": "渊海子平",
+          "score": 22.873,
+          "chars": 40,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "system": "bazi",
+      "question": "阳刃桃花同时出现怎么看？",
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "桃花",
+      "gold_ids": [
+        "yuanhai#82"
+      ],
+      "rank_topic": 1,
+      "rank_book": 1,
+      "rank_para": 1,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "yuanhai#82",
+          "book": "渊海子平",
+          "score": 27.359373,
+          "chars": 67,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "桃花"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "sanming#2400",
+          "book": "三命通会",
+          "score": 22.954246,
+          "chars": 88,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#5040",
+          "book": "三命通会",
+          "score": 22.588624,
+          "chars": 43,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 4,
+          "id": "sanming#3464",
+          "book": "三命通会",
+          "score": 22.505099,
+          "chars": 32,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 5,
+          "id": "yuanhai#377",
+          "book": "渊海子平",
+          "score": 21.500573,
+          "chars": 30,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 6,
+          "id": "yuanhai#386",
+          "book": "渊海子平",
+          "score": 21.233796,
+          "chars": 102,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 7,
+          "id": "ditiansui#556",
+          "book": "滴天髓阐微",
+          "score": 15.109827,
+          "chars": 127,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "ditiansui#948",
+          "book": "滴天髓阐微",
+          "score": 15.108269,
+          "chars": 77,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "ditiansui#1026",
+          "book": "滴天髓阐微",
+          "score": 14.349676,
+          "chars": 84,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "system": "bazi",
+      "question": "五行从哪里来？",
+      "expected_books": [
+        "五行大义"
+      ],
+      "expected_topic": "五行",
+      "gold_ids": [
+        "wuxing-dayi#4"
+      ],
+      "rank_topic": 1,
+      "rank_book": 6,
+      "rank_para": 8,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "ditiansui#486",
+          "book": "滴天髓阐微",
+          "score": 29.852903,
+          "chars": 198,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "sanming#5844",
+          "book": "三命通会",
+          "score": 28.563818,
+          "chars": 29,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#1608",
+          "book": "三命通会",
+          "score": 24.452539,
+          "chars": 700,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "sanming#2400",
+          "book": "三命通会",
+          "score": 22.954246,
+          "chars": 88,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 5,
+          "id": "yuanhai#89",
+          "book": "渊海子平",
+          "score": 17.153108,
+          "chars": 82,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "wuxing-dayi#53",
+          "book": "五行大义",
+          "score": 16.979517,
+          "chars": 701,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "wuxing-dayi#5",
+          "book": "五行大义",
+          "score": 16.89509,
+          "chars": 241,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 8,
+          "id": "wuxing-dayi#4",
+          "book": "五行大义",
+          "score": 16.891312,
+          "chars": 700,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "五行"
+          ]
+        },
+        {
+          "rank": 9,
+          "id": "yuanhai#64",
+          "book": "渊海子平",
+          "score": 15.125999,
+          "chars": 27,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "五行"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "system": "daliuren",
+      "question": "六壬最重什么？",
+      "expected_books": [
+        "六壬大全"
+      ],
+      "expected_topic": "天乙",
+      "gold_ids": [
+        "liuren-daquan#5"
+      ],
+      "rank_topic": null,
+      "rank_book": null,
+      "rank_para": null,
+      "hit_topic": false,
+      "hit_book": false,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "liuren-daquan#1",
+          "book": "六壬大全",
+          "score": 22.75942,
+          "chars": 10,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "liuren-daquan#6359",
+          "book": "六壬大全",
+          "score": 18.825184,
+          "chars": 190,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "liuren-daquan#2129",
+          "book": "六壬大全",
+          "score": 18.23921,
+          "chars": 46,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "system": "qimen",
+      "question": "奇门最重什么？",
+      "expected_books": [
+        "奇门宝鉴御定"
+      ],
+      "expected_topic": "格局",
+      "gold_ids": [
+        "qimen-baojian#32"
+      ],
+      "rank_topic": 0,
+      "rank_book": 0,
+      "rank_para": 0,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qimen-baojian#32",
+          "book": "奇门宝鉴御定",
+          "score": 16.360339,
+          "chars": 77,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "格局"
+          ]
+        },
+        {
+          "rank": 1,
+          "id": "qimen-baojian#1",
+          "book": "奇门宝鉴御定",
+          "score": 12.825711,
+          "chars": 8,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "qimen-baojian#33",
+          "book": "奇门宝鉴御定",
+          "score": 10.958281,
+          "chars": 87,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "system": "liuyao",
+      "question": "六爻占六亲病怎么取用神？",
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "六亲",
+      "gold_ids": [
+        "zengshan#14"
+      ],
+      "rank_topic": 0,
+      "rank_book": 0,
+      "rank_para": 0,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "zengshan#14",
+          "book": "增删卜易",
+          "score": 39.826258,
+          "chars": 31,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "六亲"
+          ]
+        },
+        {
+          "rank": 1,
+          "id": "zengshan#444",
+          "book": "增删卜易",
+          "score": 37.022867,
+          "chars": 298,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "六亲"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "zengshan#1508",
+          "book": "增删卜易",
+          "score": 36.578547,
+          "chars": 44,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "system": "meihua",
+      "question": "梅花体用是什么？",
+      "expected_books": [
+        "梅花易数"
+      ],
+      "expected_topic": "体用",
+      "gold_ids": [
+        "meihua#539"
+      ],
+      "rank_topic": 0,
+      "rank_book": 0,
+      "rank_para": null,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "meihua#702",
+          "book": "梅花易数",
+          "score": 19.294491,
+          "chars": 337,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "体用"
+          ]
+        },
+        {
+          "rank": 1,
+          "id": "meihua#551",
+          "book": "梅花易数",
+          "score": 18.41224,
+          "chars": 163,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "体用"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "meihua#549",
+          "book": "梅花易数",
+          "score": 17.03017,
+          "chars": 178,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "体用"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "system": "meihua",
+      "question": "梅花变卦怎么看？",
+      "expected_books": [
+        "梅花易数"
+      ],
+      "expected_topic": "变卦",
+      "gold_ids": [
+        "meihua#551"
+      ],
+      "rank_topic": 0,
+      "rank_book": 0,
+      "rank_para": null,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "meihua#796",
+          "book": "梅花易数",
+          "score": 19.58644,
+          "chars": 44,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "变卦"
+          ]
+        },
+        {
+          "rank": 1,
+          "id": "meihua#935",
+          "book": "梅花易数",
+          "score": 17.449282,
+          "chars": 11,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "变卦"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "meihua#794",
+          "book": "梅花易数",
+          "score": 16.95054,
+          "chars": 123,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "变卦"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "system": "bazi",
+      "question": "滴天髓讲理气进退是什么意思？",
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "理气",
+      "gold_ids": [
+        "ditiansui#90"
+      ],
+      "rank_topic": 1,
+      "rank_book": 1,
+      "rank_para": 1,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "ditiansui#90",
+          "book": "滴天髓阐微",
+          "score": 25.291586,
+          "chars": 224,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "理气"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "ditiansui#85",
+          "book": "滴天髓阐微",
+          "score": 24.608927,
+          "chars": 115,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#2400",
+          "book": "三命通会",
+          "score": 22.954246,
+          "chars": 88,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 4,
+          "id": "sanming#5040",
+          "book": "三命通会",
+          "score": 22.588624,
+          "chars": 43,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 5,
+          "id": "sanming#3464",
+          "book": "三命通会",
+          "score": 22.505099,
+          "chars": 32,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 6,
+          "id": "ditiansui#67",
+          "book": "滴天髓阐微",
+          "score": 15.865534,
+          "chars": 97,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 7,
+          "id": "qiongtong#论丙生丑月",
+          "book": "穷通宝鉴",
+          "score": 9.074667,
+          "chars": 202,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "yuanhai#1053",
+          "book": "渊海子平",
+          "score": 5.693854,
+          "chars": 191,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "wuxing-dayi#101",
+          "book": "五行大义",
+          "score": 5.623489,
+          "chars": 459,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "system": "bazi",
+      "question": "干支里的人元是什么？",
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "人元",
+      "gold_ids": [
+        "ditiansui#67"
+      ],
+      "rank_topic": 4,
+      "rank_book": 4,
+      "rank_para": null,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "sanming#2400",
+          "book": "三命通会",
+          "score": 22.954246,
+          "chars": 88,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "sanming#5040",
+          "book": "三命通会",
+          "score": 22.588624,
+          "chars": 43,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#3464",
+          "book": "三命通会",
+          "score": 22.505099,
+          "chars": 32,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 4,
+          "id": "ditiansui#209",
+          "book": "滴天髓阐微",
+          "score": 9.569464,
+          "chars": 61,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "人元"
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "ditiansui#176",
+          "book": "滴天髓阐微",
+          "score": 8.423863,
+          "chars": 245,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 6,
+          "id": "ditiansui#347",
+          "book": "滴天髓阐微",
+          "score": 8.294411,
+          "chars": 386,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "人元"
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "qiongtong#论丁生午月",
+          "book": "穷通宝鉴",
+          "score": 5.86729,
+          "chars": 385,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "wuxing-dayi#158",
+          "book": "五行大义",
+          "score": 5.738579,
+          "chars": 449,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "人元"
+          ]
+        },
+        {
+          "rank": 9,
+          "id": "qiongtong#论辛生申月",
+          "book": "穷通宝鉴",
+          "score": 5.244631,
+          "chars": 192,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "system": "bazi",
+      "question": "辛金生正月调候用什么？",
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "正月辛金",
+      "gold_ids": [
+        "qiongtong#论辛生寅月"
+      ],
+      "rank_topic": 4,
+      "rank_book": 4,
+      "rank_para": 4,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": true,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "sanming#5040",
+          "book": "三命通会",
+          "score": 25.7132,
+          "chars": 43,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "sanming#1608",
+          "book": "三命通会",
+          "score": 23.466306,
+          "chars": 700,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#2400",
+          "book": "三命通会",
+          "score": 22.954246,
+          "chars": 88,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 4,
+          "id": "qiongtong#论辛生寅月",
+          "book": "穷通宝鉴",
+          "score": 19.800914,
+          "chars": 312,
+          "heading": false,
+          "id_hit": true,
+          "book_expected": true,
+          "keyword_hits": [
+            "正月辛金"
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "qiongtong#论癸生寅月",
+          "book": "穷通宝鉴",
+          "score": 18.074991,
+          "chars": 259,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 6,
+          "id": "ditiansui#808",
+          "book": "滴天髓阐微",
+          "score": 13.815134,
+          "chars": 75,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 7,
+          "id": "yuanhai#2223",
+          "book": "渊海子平",
+          "score": 13.771785,
+          "chars": 20,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 8,
+          "id": "ditiansui#1048",
+          "book": "滴天髓阐微",
+          "score": 13.699774,
+          "chars": 104,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "ditiansui#653",
+          "book": "滴天髓阐微",
+          "score": 13.587757,
+          "chars": 85,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "system": "bazi",
+      "question": "三命通会里的贵人怎么讲？",
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "贵人",
+      "gold_ids": [
+        "sanming#141"
+      ],
+      "rank_topic": 1,
+      "rank_book": 1,
+      "rank_para": null,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "qiongtong#论甲生酉月",
+          "book": "穷通宝鉴",
+          "score": 100,
+          "chars": 158,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 1,
+          "id": "sanming#589",
+          "book": "三命通会",
+          "score": 29.99116,
+          "chars": 233,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "sanming#2141",
+          "book": "三命通会",
+          "score": 26.407112,
+          "chars": 20,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 3,
+          "id": "sanming#573",
+          "book": "三命通会",
+          "score": 25.38202,
+          "chars": 700,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "yuanhai#448",
+          "book": "渊海子平",
+          "score": 12.612191,
+          "chars": 37,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "yuanhai#444",
+          "book": "渊海子平",
+          "score": 12.534273,
+          "chars": 37,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "yuanhai#405",
+          "book": "渊海子平",
+          "score": 12.43623,
+          "chars": 65,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "qiongtong#论甲生戌月",
+          "book": "穷通宝鉴",
+          "score": 7.352388,
+          "chars": 618,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": [
+            "贵人"
+          ]
+        },
+        {
+          "rank": 8,
+          "id": "ditiansui#346",
+          "book": "滴天髓阐微",
+          "score": 4.98172,
+          "chars": 117,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        },
+        {
+          "rank": 9,
+          "id": "ditiansui#1086",
+          "book": "滴天髓阐微",
+          "score": 4.435981,
+          "chars": 171,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": false,
+          "keyword_hits": []
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "system": "liuyao",
+      "question": "六爻子孙持世代表什么？",
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "子孙",
+      "gold_ids": [
+        "zengshan#4"
+      ],
+      "rank_topic": 0,
+      "rank_book": 0,
+      "rank_para": null,
+      "hit_topic": true,
+      "hit_book": true,
+      "hit_para": false,
+      "top": [
+        {
+          "rank": 0,
+          "id": "zengshan#2757",
+          "book": "增删卜易",
+          "score": 28.097996,
+          "chars": 98,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "子孙"
+          ]
+        },
+        {
+          "rank": 1,
+          "id": "zengshan#2851",
+          "book": "增删卜易",
+          "score": 23.304082,
+          "chars": 150,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": []
+        },
+        {
+          "rank": 2,
+          "id": "zengshan#3529",
+          "book": "增删卜易",
+          "score": 22.367771,
+          "chars": 40,
+          "heading": false,
+          "id_hit": false,
+          "book_expected": true,
+          "keyword_hits": [
+            "子孙"
+          ]
+        }
+      ]
+    }
+  ]
+}

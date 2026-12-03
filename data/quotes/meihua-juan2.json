@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "source_id": "MH-WIKISOURCE-1441921",
+    "system": "meihua",
+    "edition": "维基文库 oldid 1441921",
+    "document_url": "https://zh.wikisource.org/w/index.php?oldid=1441921",
+    "document_sha256": "239523c6bb8b59d7ed3fe229c681cd1a1124a5216617e198f05dbf19cc6d2939",
+    "license": "public_domain_classical_text",
+    "note": "卷二原文中关于体、用所指的完整定义句；校勘与专业审核仍待核。",
+    "stored_sha256": "c0dad73a73c7645a15a3c620ec43c23e0981af062ddab9826286497e6f5a2408"
+  },
+  "sections": [
+    {
+      "key": "MH-QIUMOU-01",
+      "title": "求謀占第八",
+      "locator": {
+        "section": "求謀占第八",
+        "oldid": 1441921
+      },
+      "paras": [
+        "占求謀，以體為主，用為所謀之事。"
+      ]
+    },
+    {
+      "key": "MH-CHUXING-01",
+      "title": "出行占第十二",
+      "locator": {
+        "section": "出行占第十二",
+        "oldid": 1441921
+      },
+      "paras": [
+        "占出行，以體為主，用為所行之應。"
+      ]
+    }
+  ]
+}

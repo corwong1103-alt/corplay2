@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "task": "WZ-MASTER-001",
+  "product_name": "corplay",
+  "delivery": "INSTALLABLE_CANDIDATE_READY",
+  "final_acceptance": "BLOCKED",
+  "source_commit": "218996158ecd137409c9b01539b41ae14c7c9950",
+  "source_tree": "fc99f03341897f55ee8a7ce2c3f88e4ead9476e6",
+  "package_version": "2.0.0",
+  "engine_version": "1.3.6",
+  "package_name": "corplay-2.0.0.tar.gz",
+  "package_sha256": "49d8e08238b553919e111859f2048c3c8c4ccf8d8f0d2a70166e9226b19304ec",
+  "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+  "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+  "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+  "artifact_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43220567374/artifacts/13944633297",
+  "artifact_id": 13944633297,
+  "artifact_zip_sha256": "2b591d78832678c46d1654606999f180721c5e6083073de6e9ffa238d649a75a",
+  "artifact_expires_at": "2027-02-10T12:43:48Z",
+  "run_id": 43220567374,
+  "source_ref": "codex/wz-master-001",
+  "packed_bytes": 748344,
+  "installed_bytes": 2970193,
+  "installed_files": 92,
+  "node_required": ">=22",
+  "build_node": "v22.23.5",
+  "build_zlib": "1.3.1-e00f703",
+  "case_id": "synthetic-2020-male-001",
+  "agent_install_entry": "INSTALL_FOR_AGENT.md",
+  "skill_layouts": ["SKILL.md", "skill/corplay/SKILL.md", "skills/corplay/SKILL.md"],
+  "zcode_actual_install": {
+    "agent": "ZCode",
+    "host": "macOS 26.5.2 arm64 (user MacBookAir)",
+    "prefix": "/Users/bigcor/.local/share/corplay",
+    "runtime": "/Users/bigcor/.local/share/corplay/corplay-2.0.0",
+    "zcode_session": "sess_d0eeb27b-e255-493f-b4ec-751fb5ebd2f5",
+    "real_mcp_tools_called": [
+      "mcp__corplay__corplay_paipan",
+      "mcp__corplay__corplay_analyze",
+      "mcp__corplay__corplay_report",
+      "mcp__corplay__corplay_evidence"
+    ],
+    "pillars": ["己亥", "丁丑", "丁巳", "庚子"],
+    "engine_fingerprint_verified": true,
+    "fact_digest_verified": true,
+    "note": "analyze/report results were truncated by ZCode's 50,000 model-bytes budget; retained prefixes match CLI output byte-for-byte.",
+    "report": "docs/wz-master/ZCODE-V7-REPORT-2026-11-12.md"
+  },
+  "previous_candidate": {
+    "source_commit": "59ca47d2761110a131fcd35c471a89171cd4367b",
+    "package_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+    "artifact_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43206074458/artifacts/13936764037",
+    "unchanged": true
+  },
+  "legacy_candidate": {
+    "source_commit": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+    "package_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+    "artifact_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43189917023/artifacts/13929379439",
+    "unchanged": true
+  }
+}

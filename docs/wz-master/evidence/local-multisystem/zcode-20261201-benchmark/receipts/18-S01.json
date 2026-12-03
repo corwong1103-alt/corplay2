@@ -1,0 +1,188 @@
+{
+  "id": "S01",
+  "prompt": "用小六壬看农历三月初五辰时的约见，能说明是怎么数出来的吗？",
+  "tool": "corplay_divination",
+  "args": {
+    "system": "xiaoliuren",
+    "method": "yuxia_month_day_hour",
+    "lunar_month": 3,
+    "lunar_day": 5,
+    "hour_branch": "辰",
+    "question": "看辰时的约见，能说明是怎么数出来的吗？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "xiaoliuren",
+        "method": "yuxia_month_day_hour",
+        "lunar_month": 3,
+        "lunar_day": 5,
+        "hour_branch": "辰",
+        "question": "看辰时的约见，能说明是怎么数出来的吗？"
+      },
+      "sources": [
+        "https://zh.wikisource.org/wiki/玉匣記#雜占篇　李淳風六壬時課"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "steps": [
+        {
+          "by": "month",
+          "index": 3,
+          "position": "速喜"
+        },
+        {
+          "by": "day",
+          "index": 5,
+          "position": "大安"
+        },
+        {
+          "by": "hour",
+          "index": 5,
+          "position": "小吉"
+        }
+      ],
+      "report": {
+        "status": "insufficient_evidence",
+        "sections": [
+          {
+            "id": "structure",
+            "title": "排盘结构",
+            "text": "按所给月、日、时顺数，依次落在速喜、大安、小吉。所列名称是课位。",
+            "facts_paths": [
+              "/steps"
+            ],
+            "origins": [
+              {
+                "title": "玉匣記",
+                "locator": "雜占篇・李淳風六壬時課",
+                "url": "https://zh.wikisource.org/w/index.php?oldid=2637999"
+              }
+            ]
+          },
+          {
+            "id": "limits",
+            "title": "解释范围",
+            "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+          },
+          {
+            "id": "classical",
+            "title": "古籍语义正文",
+            "status": "quoted",
+            "topic": {
+              "status": "research_only",
+              "topic": "meeting",
+              "selected": [
+                {
+                  "quote_id": "YX-XIAOJI-MEETING",
+                  "title": "雜占篇·小吉·商量",
+                  "paras": [
+                    "路上好商量"
+                  ],
+                  "locator": {
+                    "section": "雜占篇　李淳風六壬時課",
+                    "anchor": "L3854",
+                    "oldid": 2637999
+                  },
+                  "license": "public_domain_classical_text",
+                  "document_sha256": "225a59e14098c01e4730f553e3c6f619bfee8c4d40f1d6dd4777e49a5ed1cc35",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=2637999"
+                }
+              ],
+              "integrity": "verified",
+              "application": {
+                "position": "小吉",
+                "facts_paths": [
+                  "/steps/2/position"
+                ],
+                "counterevidence_status": "not_evaluated",
+                "limitation": "该句为小吉课位的商谈题意，不能独立判断对方会否赴约。"
+              }
+            },
+            "integrity": "verified",
+            "document": {
+              "edition": "维基文库 oldid 2637999",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=2637999",
+              "document_sha256": "225a59e14098c01e4730f553e3c6f619bfee8c4d40f1d6dd4777e49a5ed1cc35",
+              "license": "public_domain_classical_text"
+            },
+            "quotes": [
+              {
+                "quote_id": "YX-FA-01",
+                "title": "雜占篇·李淳風六壬時課（法）",
+                "paras": [
+                  "其法：每從“大安”上起正月，月上起日，日上起時。"
+                ],
+                "locator": {
+                  "section": "雜占篇　李淳風六壬時課",
+                  "anchor": "L3826前半"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "225a59e14098c01e4730f553e3c6f619bfee8c4d40f1d6dd4777e49a5ed1cc35",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=2637999"
+              },
+              {
+                "quote_id": "YX-LI-01",
+                "title": "雜占篇·李淳風六壬時課（算例）",
+                "paras": [
+                  "假如三月初五日辰時，三月在“速喜”上，就“速喜”上起初一，初五在“大安”，“大安”上起子時，數至辰時是“小吉”，就以“小吉”推占。餘皆仿此。"
+                ],
+                "locator": {
+                  "section": "雜占篇　李淳風六壬時課",
+                  "anchor": "L3826后半"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "225a59e14098c01e4730f553e3c6f619bfee8c4d40f1d6dd4777e49a5ed1cc35",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=2637999"
+              }
+            ],
+            "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+          },
+          {
+            "id": "verification",
+            "title": "自洽校验",
+            "checks": [
+              {
+                "id": "step_arithmetic",
+                "result": "pass",
+                "detail": "月日时三步取位独立复算一致"
+              }
+            ],
+            "text": "内置校验全部通过。"
+          },
+          {
+            "id": "interpretation_brief",
+            "title": "解读合同",
+            "allowed_claims": [
+              "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+              "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+              "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+              "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+              "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+            ],
+            "forbidden_claims": [
+              "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+              "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+              "脱离引文凭记忆补写卦辞爻辞或断法。"
+            ],
+            "verification_required": [
+              "复算 moving_flip/mutual_derivation 等内置校验全过",
+              "引用逐条核对 quote_id 与 locator",
+              "交付时附 identity（facts/sources/version）供复核"
+            ],
+            "status": "ready_for_agent_interpretation"
+          }
+        ],
+        "evidence_identity": {
+          "version": "corplay.divination-evidence.v1",
+          "input_sha256": "4f5175a4dccdbff9ed817b0c60bd2c02123e09c3e5cb7399f4466d8790e31a01",
+          "facts_sha256": "4e1f8f22cec0a051e50dcd8b9420686bb9236f837483b7cc9d8d615245ec1bc9",
+          "sources_sha256": "558fd170f155c426114e39841e37a154c0bb9b079717169bb02065c2f5ebe7bb"
+        }
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

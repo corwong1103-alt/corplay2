@@ -1,0 +1,37 @@
+{
+  "task": "WZ-MASTER-001",
+  "mode": "local-install",
+  "case_id": "synthetic-2020-male-001",
+  "tests": [
+    {
+      "agent": "Codex",
+      "status": "NOT_RUN",
+      "reason": "本地可安装工具已就绪；需用户本人安装并按 docs/wz-master/USER-CONTROLLED-CLIENT-TEST.md 完成 MCP stdio 调用与回执。",
+      "client_type": null
+    },
+    {
+      "agent": "Claude Code",
+      "status": "NOT_RUN",
+      "reason": "候选第二客户端；需用户先核对本地版本是否支持 MCP stdio，再按同一文档执行。",
+      "client_type": null
+    },
+    {
+      "agent": "DSH",
+      "status": "NOT_RUN",
+      "reason": "未由用户启动；仅在确认支持 MCP stdio 后才能作为第二客户端。",
+      "client_type": null
+    },
+    {
+      "agent": "official-typescript-sdk-1.32.2",
+      "status": "SIMULATED_PASS",
+      "evidence_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43085442434",
+      "reason": "SDK 传输测试，不是真实 Agent 客户端，不计入 two-real-agent-local-install。",
+      "client_type": null
+    }
+  ],
+  "production_deploy": {
+    "authorized": false,
+    "status": "N/A_LOCAL_TOOL",
+    "note": "V5 产品为本地可安装 Agent 工具，公网部署不再适用；历史记录保留。"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "corplay.knowledge.audit-pass1.v1",
+  "generated_at": "2026-11-29T21:00:06.581Z",
+  "totals": {
+    "inventory": 1946,
+    "knowledge_base": 977,
+    "zhuqiao_legacy": 969,
+    "blobs": 977,
+    "lock_rules": 26
+  },
+  "issue_counts": {
+    "duplicate_title": 10
+  },
+  "not_in_scope": "卡片正文与来源页逐字核验未做（另行批次）；结论仅覆盖上列机器可验项",
+  "issues": [
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "地支六合",
+        "paths": [
+          "03_命局判断/BZ-RULE-000006-地支六合.md",
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000136-地支六合.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000258-地支六合.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "天乙贵人",
+        "paths": [
+          "candidates/SRC-00004/BZ-RULE-000015-天乙贵人.md",
+          "candidates/intake-2026-11-10/SRC-00004/BZ-RULE-000804-天乙贵人.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "华盖",
+        "paths": [
+          "candidates/SRC-00004/BZ-RULE-000017-华盖.md",
+          "candidates/intake-2026-11-10/SRC-00004/BZ-RULE-000813-华盖.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "年上起月表-五虎遁",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000101-年上起月表-五虎遁.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000202-年上起月表-五虎遁.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "日上起時表-五鼠遁",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000102-日上起時表-五鼠遁.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000205-日上起時表-五鼠遁.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "地支藏干表",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000112-地支藏干表.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000214-地支藏干表.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "得令-月提主氣為比劫",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000115-得令-月提主氣為比劫.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000224-得令-月提主氣為比劫.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "地支六沖",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000137-地支六沖.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000252-地支六沖.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "三刑與自刑",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00014/BZ-RULE-000138-三刑與自刑.md",
+          "candidates/intake-2026-11-10/SRC-00018/BZ-RULE-000265-三刑與自刑.md"
+        ]
+      }
+    },
+    {
+      "kind": "duplicate_title",
+      "detail": {
+        "title": "伏吟-天同地同",
+        "paths": [
+          "candidates/intake-2026-11-10/SRC-00015/BZ-RULE-000181-伏吟-天同地同.md",
+          "candidates/intake-2026-11-10/SRC-00020/BZ-RULE-000371-伏吟-天同地同.md"
+        ]
+      }
+    }
+  ]
+}

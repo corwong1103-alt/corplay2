@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "repository": "corwong1103-alt/wenzhen",
+  "commit": "d734f62fb79138534c7119a407956b60571e45d8",
+  "observation_date": "2026-10-15",
+  "date_precision": "day",
+  "date_basis": "explicit dated contemporaneous observation report and per-session logs, not Git commit timestamps or invented PNG metadata",
+  "source_report_path": "reports/05-八字算法研究.md",
+  "source_report_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+  "source_report_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+  "observations_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/tests/observations.json",
+  "observations_blob_sha": "fc21f803ebb981ecb8f4867ea69149e7a65e0c37",
+  "records": [
+    {
+      "id": "T0002",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "己巳/丙子/丁卯/庚子",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+      "source_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+      "dated_report_row_sha256": "f3a7f8d06a436ea11cb4c1cc751ef2058a2a3b36a3864b5e5cea184d3b996bf5",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0003",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "己巳/丙子/丙寅/己亥",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+      "source_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+      "dated_report_row_sha256": "e1d522681984439500e0424b2e893f2d99d4e06b8fd6fa34b4bda4af32d27f5d",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0004",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "己巳/丙子/丁卯/庚子",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+      "source_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+      "dated_report_row_sha256": "eb16fa7c422382aaf01568ae82c57634fb73170196dd6604f8db7109d69606a3",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0005",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "甲辰/丙寅/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+      "source_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+      "dated_report_row_sha256": "07df0a18f2ff5f63195cd78b8e4f6f7963e2f0ec205d723fb71b58a6744fe8d7",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0007",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "己巳/丙子/丙寅/戊子",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%8D%A2%E6%9C%BA%E6%8E%A5%E7%BB%AD.md",
+      "source_blob_sha": "a3f46949f61b59e0f8e04fdc7092ba2a509bb764",
+      "dated_report_row_sha256": "63a9eb8e83286e37cfd0215ee6e3b9f106bc57596a231a098adc3fbcf5d17b80",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0008",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙丑/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "59ea380164a4b2bc3d7d63f985693d2b5a55944223e78a7d72080f6539d3810f",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0009",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "甲辰/丙寅/己亥/壬申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "509482a5e15bc33fa63d9fb79ae045a836aa7d588545283cc20b160d3648ffa4",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0010",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "甲辰/丙寅/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "82d6b75e4e48226f8d477e69f1eafe609676059265a36abe2ab4fa8180993db2",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0011",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "甲辰/丙寅/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "333aa8358892289ccf05336746217bc02bc493e00aa997a17129a9b74cd51414",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0012",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "甲辰/丙寅/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "0a8bc59c90b605f1f0bec226ddbc4778e22b85210742db167848ac93d9abb36c",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0013",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙丑/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "fe6813c29c495cce6b3c42c38176fe34b517afbb572ff80187b47c8316563567",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0014",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙丑/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E6%BB%9A%E8%BD%AE%E5%85%B7%E5%90%8D%E7%BB%AD%E7%A0%94.md",
+      "source_blob_sha": "33c8604dfd204d72838af3f2c3c6f2af4a36c5f9",
+      "dated_report_row_sha256": "d902dba72f4e1755794a3141b3ba91b1204b020bc247d951ef27eea6170586b8",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0015",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙丑/戊戌/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "531e8ddb62160f609600ecc946643aa59eb98f6dcd104c8bf10f004c63b92215",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0016",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/丙辰/癸卯/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "7d9ecefe3d0dd5121dfb50eca43f69553d352ba4fc28b08ca6d4becb028d4528",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0017",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/癸酉/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "6c2d230845a55f7c3806bd2c5cc6dd8630ac2d1f3b5028e831c2ac3ed4a997d9",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0018",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/癸酉/庚申",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "ee2f4dcd914a9a0f08e3c0e5e85fcdce25d826d1bdf2434a07bd6efcf24545c7",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0019",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/癸酉/辛酉",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "dbf2568da17925cb02d2d1bc355a54229ac5eef703527387257d4e7528846d69",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0020",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/甲戌/甲子",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "a7e4f126588755912a1cf363398b12a68452975e48aca55f3b7268c848e55a36",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0021",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/癸酉/甲子",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "02d663b3aeeb3547125703dbedeffcc70429b71e03dcecf832b6a5707f1f42f6",
+      "source_kind": "dated_synthetic_observation_record"
+    },
+    {
+      "id": "T0022",
+      "observed_on": "2026-10-15",
+      "reported_pillars": "癸卯/乙卯/癸酉/壬戌",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/logs/2026-10-15-%E4%B8%93%E4%B8%9A%E7%9B%98%E4%B8%8E%E8%A7%84%E5%88%99%E5%AF%B9%E7%85%A7.md",
+      "source_blob_sha": "172dd768cee1bc7325fcb4f450390a5fc0486653",
+      "dated_report_row_sha256": "16e6292b2a73aa5e8bb05a3140b81a1c41e724e291383fcc6798669be4d7fb28",
+      "source_kind": "dated_synthetic_observation_record"
+    }
+  ],
+  "limitations": [
+    "日期只确认到观察记录所载会话日，没有EXIF/文件系统精确拍摄时刻。",
+    "20个受控状态不等于20位独立个体；原T0001/T0006不加入正式黄金集。"
+  ]
+}

@@ -1,0 +1,726 @@
+{
+"source": "问真 getbasebz8.php，2020 年 12 个月中旬 × 12 个时支，共 144 盘",
+"captured_at": "2026-11-11",
+"cases": [
+{
+"bz": "己亥丁丑丁巳庚子",
+"minggong": "戊辰",
+"shenggong": "丙寅"
+},
+{
+"bz": "己亥丁丑丁巳辛丑",
+"minggong": "丁卯",
+"shenggong": "丁卯"
+},
+{
+"bz": "己亥丁丑丁巳壬寅",
+"minggong": "丙寅",
+"shenggong": "戊辰"
+},
+{
+"bz": "己亥丁丑丁巳癸卯",
+"minggong": "丁丑",
+"shenggong": "己巳"
+},
+{
+"bz": "己亥丁丑丁巳甲辰",
+"minggong": "丙子",
+"shenggong": "庚午"
+},
+{
+"bz": "己亥丁丑丁巳乙巳",
+"minggong": "乙亥",
+"shenggong": "辛未"
+},
+{
+"bz": "己亥丁丑丁巳丙午",
+"minggong": "甲戌",
+"shenggong": "壬申"
+},
+{
+"bz": "己亥丁丑丁巳丁未",
+"minggong": "癸酉",
+"shenggong": "癸酉"
+},
+{
+"bz": "己亥丁丑丁巳戊申",
+"minggong": "壬申",
+"shenggong": "甲戌"
+},
+{
+"bz": "己亥丁丑丁巳己酉",
+"minggong": "辛未",
+"shenggong": "乙亥"
+},
+{
+"bz": "己亥丁丑丁巳庚戌",
+"minggong": "庚午",
+"shenggong": "丙子"
+},
+{
+"bz": "己亥丁丑丁巳辛亥",
+"minggong": "己巳",
+"shenggong": "丁丑"
+},
+{
+"bz": "庚子戊寅戊子壬子",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子戊寅戊子癸丑",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子戊寅戊子甲寅",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子戊寅戊子乙卯",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子戊寅戊子丙辰",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子戊寅戊子丁巳",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子戊寅戊子戊午",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子戊寅戊子己未",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子戊寅戊子庚申",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子戊寅戊子辛酉",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子戊寅戊子壬戌",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子戊寅戊子癸亥",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子己卯丁巳庚子",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子己卯丁巳辛丑",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子己卯丁巳壬寅",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子己卯丁巳癸卯",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子己卯丁巳甲辰",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子己卯丁巳乙巳",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子己卯丁巳丙午",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子己卯丁巳丁未",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子己卯丁巳戊申",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子己卯丁巳己酉",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子己卯丁巳庚戌",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子己卯丁巳辛亥",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子庚辰戊子壬子",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子庚辰戊子癸丑",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子庚辰戊子甲寅",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子庚辰戊子乙卯",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子庚辰戊子丙辰",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子庚辰戊子丁巳",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子庚辰戊子戊午",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子庚辰戊子己未",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子庚辰戊子庚申",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子庚辰戊子辛酉",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子庚辰戊子壬戌",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子庚辰戊子癸亥",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子辛巳戊午壬子",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子辛巳戊午癸丑",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子辛巳戊午甲寅",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子辛巳戊午乙卯",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子辛巳戊午丙辰",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子辛巳戊午丁巳",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子辛巳戊午戊午",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子辛巳戊午己未",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子辛巳戊午庚申",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子辛巳戊午辛酉",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子辛巳戊午壬戌",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子辛巳戊午癸亥",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子壬午己丑甲子",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子壬午己丑乙丑",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子壬午己丑丙寅",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子壬午己丑丁卯",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子壬午己丑戊辰",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子壬午己丑己巳",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子壬午己丑庚午",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子壬午己丑辛未",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子壬午己丑壬申",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子壬午己丑癸酉",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子壬午己丑甲戌",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子壬午己丑乙亥",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子癸未己未甲子",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子癸未己未乙丑",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子癸未己未丙寅",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子癸未己未丁卯",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子癸未己未戊辰",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子癸未己未己巳",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子癸未己未庚午",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子癸未己未辛未",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子癸未己未壬申",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子癸未己未癸酉",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子癸未己未甲戌",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子癸未己未乙亥",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子甲申庚寅丙子",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子甲申庚寅丁丑",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子甲申庚寅戊寅",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子甲申庚寅己卯",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子甲申庚寅庚辰",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子甲申庚寅辛巳",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子甲申庚寅壬午",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子甲申庚寅癸未",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子甲申庚寅甲申",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子甲申庚寅乙酉",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子甲申庚寅丙戌",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子甲申庚寅丁亥",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子乙酉辛酉戊子",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子乙酉辛酉己丑",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子乙酉辛酉庚寅",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子乙酉辛酉辛卯",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子乙酉辛酉壬辰",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子乙酉辛酉癸巳",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子乙酉辛酉甲午",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子乙酉辛酉乙未",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子乙酉辛酉丙申",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子乙酉辛酉丁酉",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子乙酉辛酉戊戌",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子乙酉辛酉己亥",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子丙戌辛卯戊子",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子丙戌辛卯己丑",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子丙戌辛卯庚寅",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子丙戌辛卯辛卯",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子丙戌辛卯壬辰",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子丙戌辛卯癸巳",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子丙戌辛卯甲午",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子丙戌辛卯乙未",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子丙戌辛卯丙申",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子丙戌辛卯丁酉",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子丙戌辛卯戊戌",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子丙戌辛卯己亥",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子丁亥壬戌庚子",
+"minggong": "壬午",
+"shenggong": "戊子"
+},
+{
+"bz": "庚子丁亥壬戌辛丑",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子丁亥壬戌壬寅",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子丁亥壬戌癸卯",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子丁亥壬戌甲辰",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子丁亥壬戌乙巳",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子丁亥壬戌丙午",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子丁亥壬戌丁未",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子丁亥壬戌戊申",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子丁亥壬戌己酉",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子丁亥壬戌庚戌",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子丁亥壬戌辛亥",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子戊子壬辰庚子",
+"minggong": "辛巳",
+"shenggong": "己丑"
+},
+{
+"bz": "庚子戊子壬辰辛丑",
+"minggong": "庚辰",
+"shenggong": "戊寅"
+},
+{
+"bz": "庚子戊子壬辰壬寅",
+"minggong": "己卯",
+"shenggong": "己卯"
+},
+{
+"bz": "庚子戊子壬辰癸卯",
+"minggong": "戊寅",
+"shenggong": "庚辰"
+},
+{
+"bz": "庚子戊子壬辰甲辰",
+"minggong": "己丑",
+"shenggong": "辛巳"
+},
+{
+"bz": "庚子戊子壬辰乙巳",
+"minggong": "戊子",
+"shenggong": "壬午"
+},
+{
+"bz": "庚子戊子壬辰丙午",
+"minggong": "丁亥",
+"shenggong": "癸未"
+},
+{
+"bz": "庚子戊子壬辰丁未",
+"minggong": "丙戌",
+"shenggong": "甲申"
+},
+{
+"bz": "庚子戊子壬辰戊申",
+"minggong": "乙酉",
+"shenggong": "乙酉"
+},
+{
+"bz": "庚子戊子壬辰己酉",
+"minggong": "甲申",
+"shenggong": "丙戌"
+},
+{
+"bz": "庚子戊子壬辰庚戌",
+"minggong": "癸未",
+"shenggong": "丁亥"
+},
+{
+"bz": "庚子戊子壬辰辛亥",
+"minggong": "壬午",
+"shenggong": "戊子"
+}
+]
+}

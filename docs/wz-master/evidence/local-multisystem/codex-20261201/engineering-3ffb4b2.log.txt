@@ -1,0 +1,695 @@
+Local checks on Darwin arm64 with Node v22.23.5
+3ffb4b2447631ec2ca50b1311aef5f2a4a7a6491
+
+[1/7] 模块自测
+────────────────────────────────────────────────────────────────────────
+  ✓ bazi.test.mjs
+  ✓ gz.test.mjs
+  ✓ jieqi.test.mjs
+  ✓ lunar.test.mjs
+  ✓ derive.test.mjs
+  ✓ extras.test.mjs
+  ✓ gong-parity.test.mjs
+  ✓ pillars.test.mjs
+  ✓ relations.test.mjs
+  ✓ shensha.test.mjs
+  ✓ wenzhen-parity.test.mjs
+  ✓ yun-parity.test.mjs
+  ✓ yun.test.mjs
+  ✓ index.test.mjs
+  ✓ normalize.test.mjs
+  ✓ truesolar.test.mjs
+  ✓ banned.test.mjs
+  ✓ render-brief.test.mjs
+  ✓ render-final.test.mjs
+  ✓ render-html.test.mjs
+  ✓ render-json.test.mjs
+  ✓ render-text.test.mjs
+  ✓ explain-zq.test.mjs
+  ✓ geju.test.mjs
+  ✓ guji.test.mjs
+  ✓ interpret.test.mjs
+  ✓ relations-zq.test.mjs
+  ✓ retrieve.test.mjs
+  ✓ sixkin.test.mjs
+  ✓ strength.test.mjs
+  ✓ tiaohou.test.mjs
+  ✓ hanzi.test.mjs
+  ✓ build-source.test.mjs
+  ✓ corplay-coexist.test.mjs
+  ✓ corplay-rename.test.mjs
+  ✓ duplicate-adjudication.test.mjs
+  ✓ extract-package.test.mjs
+  ✓ knowledge-audit.test.mjs
+  ✓ package-portable.test.mjs
+  ✓ package-reproducibility.test.mjs
+  ✓ package-safety.test.mjs
+  ✓ package.test.mjs
+  ✓ same-source-dossier.test.mjs
+  ✓ v8-report.test.mjs
+  ✓ verify-dayun.test.mjs
+  ✓ verify-interpretation.test.mjs
+  共 46 个模块
+
+[2/7] 离线三查
+────────────────────────────────────────────────────────────────────────
+  [1/3] 网络 API（src, bin）                   PASS  扫描 73 个文件，0 处命中
+  [2/3] 数据清单（data/manifest.sha256）         PASS  38 个数据文件 / 清单 38 条，0 处问题
+  [3/3] 确定性 API（src, bin）                  PASS  扫描 73 个文件，0 处命中
+  结论：PASS（3/3）—— src/bin 无网络依赖、data 清单一致、无时间/随机源
+  ✓ 网络 / 清单 / 确定性 全过
+
+[3/7] 解读成品验收
+────────────────────────────────────────────────────────────────────────
+  ~ 跳过：out/reading 下无成品（不计 PASS；写出第一份成品后本组自动生效）
+  ~ out/reading 无私人成品（不入库）：本组改由公开合成成品执行
+    [① 禁词]   PASS  未出现内部术语
+    [④ 自证]   PASS  含四柱/性别/出生日期（乙亥 甲申 甲申 壬申·女）
+    [⑤ 点名]   PASS  12 个板块（其中 9 个点名板块）均点到具体对象：母、财、朋友、父、兄弟、姐、妹、弟、钱、同辈、婚姻、孩子、子女、孩、工作、身体、健康、肺
+    [⑥ 逐句]   PASS  50 句：挂key 18 / 标推断 32 / 无归属 0（0%）
+    [⑦ 行级]   PASS  引用 18 处：成立 18 / 不成立 0（0%，须 ≤10%）
+    [② 溯源]   PASS  引用 9 条判据，均可在「乙亥甲申甲申壬申_女_brief.md」包内找到
+    [① 禁词]   PASS  未出现内部术语
+    [④ 自证]   PASS  含四柱/性别/出生日期（戊辰 乙卯 丙寅 癸巳·男）
+    [⑤ 点名]   PASS  12 个板块（其中 9 个点名板块）均点到具体对象：钱、财、父、母、兄弟、弟、朋友、同辈、孩子、子女、孩、肝、肺、收入
+    [⑥ 逐句]   PASS  53 句：挂key 30 / 标推断 23 / 无归属 0（0%）
+    [⑦ 行级]   PASS  引用 30 处：成立 29 / 不成立 1（3%，须 ≤10%）
+    [② 溯源]   PASS  引用 13 条判据，均可在「戊辰乙卯丙寅癸巳_男_brief.md」包内找到
+    [③ 雷同]   PASS  乙亥甲申甲申壬申_女.md ↔ 戊辰乙卯丙寅癸巳_男.md：7.8%
+  结论：PASS（全部检查通过）
+  ✓ 公开合成成品 2 份通过七项检查（含跨报告雷同）
+
+[4/7] 数据完整性
+────────────────────────────────────────────────────────────────────────
+  判据 969 条 | 缺锚点 0 | 缺原文 0
+  ✓ 锚点与原文齐备
+
+[5/7] 隐私
+────────────────────────────────────────────────────────────────────────
+  ✓ out/briefs 与 out/reading 均未被跟踪
+
+[6/7] 规格一致性
+────────────────────────────────────────────────────────────────────────
+  规格目录：docs/product/specs
+    ✓ docs/product/specs/001-pillars/spec.md：26 条场景 / 14 条命令（执行 4、静态核对 10）
+    ✓ docs/product/specs/002-fortune/spec.md：22 条场景 / 2 条命令（执行 2、静态核对 0）
+    ✓ docs/product/specs/003-brief/spec.md：22 条场景 / 1 条命令（执行 1、静态核对 0）
+    ✓ docs/product/specs/004-reading-verification/spec.md：43 条场景 / 3 条命令（执行 2、静态核对 1）
+    ✓ docs/product/specs/005-final-and-gates/spec.md：20 条场景 / 9 条命令（执行 1、静态核对 8）
+    合计：133 条场景 / 29 条命令（执行 10、静态核对 19）
+  ✓ spec 里的验收命令可落地（可判定退出码的命令已执行，其余已静态核对）
+
+[7/7] 版本一致性
+────────────────────────────────────────────────────────────────────────
+    版本声明（src/index.js ENGINE.version）：1.3.6
+    CHANGELOG：有 1.3.6 条目
+    发布 tag：最新为 v1.3.0
+    ✓ 版本声明 / CHANGELOG / 发布 tag 一致
+  ✓ 版本声明有 CHANGELOG 条目，发布 tag 无冲突
+
+────────────────────────────────────────────────────────────────────────
+结论：PASS（7/7 组全过）
+
+错误：E_OUT_OF_RANGE: solar  1899 年超出 1900–2100 支持范围
+参数错误：--sex 必填（male / female）。性别决定大运顺逆，不能默认。
+
+离线八字引擎 1.3.6 —— 命令行
+
+用法：
+  node bin/bazi.js --date "1990-01-01 00:00" [选项]
+
+必填：
+  --date <值>            公历 "YYYY-MM-DD HH:mm[:ss]"
+                         或农历 "lunar:YYYY-MM-DD[:leap] HH:mm"
+
+选项：
+  --mode <solar|lunar>   录入口径（默认 solar；--date 带 lunar: 前缀时自动为 lunar）
+  --sex <male|female>    性别（**必填**，决定大运顺逆）
+  --lng <度数>           东经经度（默认 120.0；负数为西经）
+  --tz <480|+08:00>      时区偏移（默认 480 分钟）
+  --truesolar <on|off>   真太阳时修正（默认 off，见自审 P1-2；需要时显式开 on）
+  --late-zi <on|off>     早晚子时（默认 off；on=23:00–24:00 作当日夜子时）
+  --jieqi-source <源>    lunar-js | wz（默认 lunar-js）
+  --caliber <口径>       wenzhen | zhuqiao
+                         wenzhen＝问真口径（排盘默认恒开，写出来只是显式声明）；
+                         zhuqiao＝在上面那套排盘之上再启用朱鹊桥旺弱＋解释层。
+                         只接受这两个值；其余拼写直接报错（HB-01）
+  --xiaoyun <child|full> 小运口径（默认 child）。依据《三命通会·论小运》：
+                         「大运司十年之休咎，小运掌一岁之灾祥…童限未交大运，专用此法」。
+                         child＝童限：从出生年排到交第一步大运那年（含）；
+                         full＝排 110 柱（旧行为，供需要者）
+  --rysl <流派>          zipingzhenquan | sanmingtonghui | yuanhaiziping |
+                         shenfengtongkao | xingpinghuihai | wanyuwu
+                         （默认 zipingzhenquan）
+  --out <json|text|html|report|brief|final> 输出格式
+                         brief＝解读包（给模型读）；final＝成品（需配 --reading）
+                         report=LEGACY（手写解读，已被 final 取代，勿用于新报告）
+  --reading <文件>      配合 --out final：模型写好的人话解读（Markdown）
+  --compact             配合 --out brief：精简模式（去锚点原文，供模型读）
+  --explain              追加每条结论的依据（rule / source / basis）
+  --compare              同一输入并列 lunar-js 与 wz 两种口径的盘与差异
+  --ref-year <年>        流年参考年（默认 2026）
+  --help                 本帮助
+
+示例：
+  node bin/bazi.js --date "1990-01-01 00:00" --out text
+  node bin/bazi.js --date "2023-03-16 23:28" --jieqi-source wz --sex female --out json
+  node bin/bazi.js --date "lunar:2023-02-25:leap 16:28" --lng 103.85 --compare
+参数错误：--date 日期部分需为 YYYY-MM-DD（农历可加 :leap），收到 "不是日期"
+
+离线八字引擎 1.3.6 —— 命令行
+
+用法：
+  node bin/bazi.js --date "1990-01-01 00:00" [选项]
+
+必填：
+  --date <值>            公历 "YYYY-MM-DD HH:mm[:ss]"
+                         或农历 "lunar:YYYY-MM-DD[:leap] HH:mm"
+
+选项：
+  --mode <solar|lunar>   录入口径（默认 solar；--date 带 lunar: 前缀时自动为 lunar）
+  --sex <male|female>    性别（**必填**，决定大运顺逆）
+  --lng <度数>           东经经度（默认 120.0；负数为西经）
+  --tz <480|+08:00>      时区偏移（默认 480 分钟）
+  --truesolar <on|off>   真太阳时修正（默认 off，见自审 P1-2；需要时显式开 on）
+  --late-zi <on|off>     早晚子时（默认 off；on=23:00–24:00 作当日夜子时）
+  --jieqi-source <源>    lunar-js | wz（默认 lunar-js）
+  --caliber <口径>       wenzhen | zhuqiao
+                         wenzhen＝问真口径（排盘默认恒开，写出来只是显式声明）；
+                         zhuqiao＝在上面那套排盘之上再启用朱鹊桥旺弱＋解释层。
+                         只接受这两个值；其余拼写直接报错（HB-01）
+  --xiaoyun <child|full> 小运口径（默认 child）。依据《三命通会·论小运》：
+                         「大运司十年之休咎，小运掌一岁之灾祥…童限未交大运，专用此法」。
+                         child＝童限：从出生年排到交第一步大运那年（含）；
+                         full＝排 110 柱（旧行为，供需要者）
+  --rysl <流派>          zipingzhenquan | sanmingtonghui | yuanhaiziping |
+                         shenfengtongkao | xingpinghuihai | wanyuwu
+                         （默认 zipingzhenquan）
+  --out <json|text|html|report|brief|final> 输出格式
+                         brief＝解读包（给模型读）；final＝成品（需配 --reading）
+                         report=LEGACY（手写解读，已被 final 取代，勿用于新报告）
+  --reading <文件>      配合 --out final：模型写好的人话解读（Markdown）
+  --compact             配合 --out brief：精简模式（去锚点原文，供模型读）
+  --explain              追加每条结论的依据（rule / source / basis）
+  --compare              同一输入并列 lunar-js 与 wz 两种口径的盘与差异
+  --ref-year <年>        流年参考年（默认 2026）
+  --help                 本帮助
+
+示例：
+  node bin/bazi.js --date "1990-01-01 00:00" --out text
+  node bin/bazi.js --date "2023-03-16 23:28" --jieqi-source wz --sex female --out json
+  node bin/bazi.js --date "lunar:2023-02-25:leap 16:28" --lng 103.85 --compare
+参数错误：--sex 只接受 male / female，收到 "x"
+
+离线八字引擎 1.3.6 —— 命令行
+
+用法：
+  node bin/bazi.js --date "1990-01-01 00:00" [选项]
+
+必填：
+  --date <值>            公历 "YYYY-MM-DD HH:mm[:ss]"
+                         或农历 "lunar:YYYY-MM-DD[:leap] HH:mm"
+
+选项：
+  --mode <solar|lunar>   录入口径（默认 solar；--date 带 lunar: 前缀时自动为 lunar）
+  --sex <male|female>    性别（**必填**，决定大运顺逆）
+  --lng <度数>           东经经度（默认 120.0；负数为西经）
+  --tz <480|+08:00>      时区偏移（默认 480 分钟）
+  --truesolar <on|off>   真太阳时修正（默认 off，见自审 P1-2；需要时显式开 on）
+  --late-zi <on|off>     早晚子时（默认 off；on=23:00–24:00 作当日夜子时）
+  --jieqi-source <源>    lunar-js | wz（默认 lunar-js）
+  --caliber <口径>       wenzhen | zhuqiao
+                         wenzhen＝问真口径（排盘默认恒开，写出来只是显式声明）；
+                         zhuqiao＝在上面那套排盘之上再启用朱鹊桥旺弱＋解释层。
+                         只接受这两个值；其余拼写直接报错（HB-01）
+  --xiaoyun <child|full> 小运口径（默认 child）。依据《三命通会·论小运》：
+                         「大运司十年之休咎，小运掌一岁之灾祥…童限未交大运，专用此法」。
+                         child＝童限：从出生年排到交第一步大运那年（含）；
+                         full＝排 110 柱（旧行为，供需要者）
+  --rysl <流派>          zipingzhenquan | sanmingtonghui | yuanhaiziping |
+                         shenfengtongkao | xingpinghuihai | wanyuwu
+                         （默认 zipingzhenquan）
+  --out <json|text|html|report|brief|final> 输出格式
+                         brief＝解读包（给模型读）；final＝成品（需配 --reading）
+                         report=LEGACY（手写解读，已被 final 取代，勿用于新报告）
+  --reading <文件>      配合 --out final：模型写好的人话解读（Markdown）
+  --compact             配合 --out brief：精简模式（去锚点原文，供模型读）
+  --explain              追加每条结论的依据（rule / source / basis）
+  --compare              同一输入并列 lunar-js 与 wz 两种口径的盘与差异
+  --ref-year <年>        流年参考年（默认 2026）
+  --help                 本帮助
+
+示例：
+  node bin/bazi.js --date "1990-01-01 00:00" --out text
+  node bin/bazi.js --date "2023-03-16 23:28" --jieqi-source wz --sex female --out json
+  node bin/bazi.js --date "lunar:2023-02-25:leap 16:28" --lng 103.85 --compare
+
+验收（docs/ACCEPTANCE.md）
+────────────────────────────────────────────────────────────────────────
+✓ L1-01    四柱           144/144 = 100.0%       阈值 100%
+✓ L1-02    命宫           144/144 = 100.0%       阈值 100%
+✓ L1-03    身宫           144/144 = 100.0%       阈值 100%
+✓ L1-04    交运文本         144/144 = 100.0%       阈值 100%
+✓ L1-06    大运十二步        144/144 = 100.0%       阈值 100%
+✓ L1-05    十神/纳音/长生/藏干/空亡 357/357                阈值 100%
+✓ L2-05    tools/ci.sh 总判定 PASS(7/7)              阈值 PASS(7/7)
+✓ L3-01    同输入两次输出一致    逐字节一致                  阈值 一致
+✓ L4-01/02 边界与非法输入明确报错  ✓✓✓✓                   阈值 100%
+✓ L4-03    完整边界与未知时辰契约  23/23                  阈值 100%
+✓ L5-01    计算字段出处完整性    27/27                  阈值 100%
+✓ L5-02    参考样本来源与抓取日期  361/361；未知日期 0         阈值 100%
+────────────────────────────────────────────────────────────────────────
+总分：12/12 PASS → 可交付
+
+已知边界见 docs/ACCEPTANCE.md §6；新增需求池见 §7。
+
+wenzhen gateway contract: PASS (2 frozen reference cases + negative requests)
+MCP stdio: initialize/list/4 tools/errors/sequential/order/oversize/SIGTERM/clean-exit PASS
+{"public_reference_pass":36,"total":36,"failed":[]}
+{"public_reference_pass":16,"total":16,"failed":[]}
+26-card explicit decisions, quarantine, school isolation and complete report PASS
+(node:76336) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Knowledge paging: matched candidates and source lines preserved; scope and research opt-in PASS
+(node:76335) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Source-bound Shen reasoning: dependency, blockers, citations and school isolation PASS
+Source-bound Liang reasoning: exact example, stem presence and school isolation PASS
+Yuanhai reasoning: stage counterexample, timing directions and rescue gates PASS
+(node:76337) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Retrieval linkage: differential charts drive topics, section text, decision states and deep evidence PASS
+(node:76341) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Divination chain: routing negatives, ask-dont-fabricate, mutual/body-use, quotes, verification and brief PASS
+Zhouyi layer: hexagram text, moving-line citations and honest sub-pending PASS
+Liuyao yongshen topics: four new topics cited, ambiguity honest PASS
+Brightness cross-edition v2: triple verified, full grid 168/168 agree, 0 not-compared, v1 superseded PASS
+Ziwei timing scope: differential reference years, three verses, brief PASS
+Seasonal strength observations: source-verified rows, unknown rows and school isolation PASS
+Month changSheng lookup: table value and school isolation PASS
+Roots and peers observations: presence-only with unknown strength PASS
+ZhengGuan pattern: source paths, breaking observations, unknowns and school isolation PASS
+Strength section note and unchanged 26-card decisions PASS
+QiSha pattern: two paths, uniqueness, control and school isolation PASS
+CaiGe and ShiShen: card triggers, breaking factors and school isolation PASS
+A-loop: tiaohou differential, integrated summary with preserved unknowns, useful-section wiring PASS
+A-loop 2: rescue observations, two-direction xiji and integration PASS
+Interpretation counterexample: two roots (chen-yi, wei-yi), peers/seals separate PASS
+(node:76347) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Domain comparison: six domains, structure-only, no term mixing and no agreement claims PASS
+Six-domain both-side evidence PASS
+(node:76367) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Knowledge audit pass 1: inventory/blob/lock cross-checks and tamper detection PASS
+Duplicate adjudication: 10 groups classified, canonicals proposed, no premature merges PASS
+Same-source dossiers: two pending groups with diffs and explicit human-decision gates PASS
+TAP version 13
+# Subtest: preserves transcription, normalizes search separately and records the text hash
+ok 1 - preserves transcription, normalizes search separately and records the text hash
+  ---
+  duration_ms: 1.089417
+  type: 'test'
+  ...
+# Subtest: redistribution requires a documented rights basis
+ok 2 - redistribution requires a documented rights basis
+  ---
+  duration_ms: 0.977125
+  type: 'test'
+  ...
+# Subtest: condition evaluation preserves fail, unknown, applicability and selected source scope
+ok 3 - condition evaluation preserves fail, unknown, applicability and selected source scope
+  ---
+  duration_ms: 2.229542
+  type: 'test'
+  ...
+# Subtest: logical groups, typed comparisons and rule dependencies preserve unknown
+ok 4 - logical groups, typed comparisons and rule dependencies preserve unknown
+  ---
+  duration_ms: 2.771166
+  type: 'test'
+  ...
+# (node:76385) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: short term lookup and scope filters
+ok 5 - short term lookup and scope filters
+  ---
+  duration_ms: 64.622875
+  type: 'test'
+  ...
+# Subtest: FTS query uses exact phrase and rejects cross-source presentation
+ok 6 - FTS query uses exact phrase and rejects cross-source presentation
+  ---
+  duration_ms: 0.922584
+  type: 'test'
+  ...
+# Subtest: pages enumerate complete filtered data and include provenance
+ok 7 - pages enumerate complete filtered data and include provenance
+  ---
+  duration_ms: 0.568583
+  type: 'test'
+  ...
+# Subtest: domain filtering uses existing condition-review domains
+ok 8 - domain filtering uses existing condition-review domains
+  ---
+  duration_ms: 0.186417
+  type: 'test'
+  ...
+# Subtest: indexes all four executable Ziwei pattern definitions as candidates
+ok 9 - indexes all four executable Ziwei pattern definitions as candidates
+  ---
+  duration_ms: 0.29175
+  type: 'test'
+  ...
+# Subtest: indexes distinct BaZi inventory cards without promoting candidates or exposing their text
+ok 10 - indexes distinct BaZi inventory cards without promoting candidates or exposing their text
+  ---
+  duration_ms: 14.637459
+  type: 'test'
+  ...
+# Subtest: versioned on-disk index reproduces search and rejects stale cache
+ok 11 - versioned on-disk index reproduces search and rejects stale cache
+  ---
+  duration_ms: 205.963584
+  type: 'test'
+  ...
+# Subtest: relevance ranks exact card title and preserves traditional terminology
+ok 12 - relevance ranks exact card title and preserves traditional terminology
+  ---
+  duration_ms: 2.680833
+  type: 'test'
+  ...
+# Subtest: source segment index preserves text, enforces rights and rejects duplicate evidence IDs
+ok 13 - source segment index preserves text, enforces rights and rejects duplicate evidence IDs
+  ---
+  duration_ms: 136.30075
+  type: 'test'
+  ...
+# Subtest: cached rows cannot change under the original index identity
+ok 14 - cached rows cannot change under the original index identity
+  ---
+  duration_ms: 68.753125
+  type: 'test'
+  ...
+# Subtest: the included public segment can be rebuilt and gives its edition and licensing evidence
+ok 15 - the included public segment can be rebuilt and gives its edition and licensing evidence
+  ---
+  duration_ms: 78.436708
+  type: 'test'
+  ...
+# Subtest: Jade Casket sample produces three native steps
+ok 16 - Jade Casket sample produces three native steps
+  ---
+  duration_ms: 1.284792
+  type: 'test'
+  ...
+# Subtest: month general rotation and a unique lower control
+ok 17 - month general rotation and a unique lower control
+  ---
+  duration_ms: 1.160583
+  type: 'test'
+  ...
+# Subtest: multiple-control case now resolves through the ZhiNan ladder
+ok 18 - multiple-control case now resolves through the ZhiNan ladder
+  ---
+  duration_ms: 0.180584
+  type: 'test'
+  ...
+# Subtest: the nine-gate ladder reaches every classical gate on a fixed scan
+ok 19 - the nine-gate ladder reaches every classical gate on a fixed scan
+  ---
+  duration_ms: 37.664083
+  type: 'test'
+  ...
+# Subtest: historical four lessons and three transmissions agree with the Liu Ren Da Quan example
+ok 20 - historical four lessons and three transmissions agree with the Liu Ren Da Quan example
+  ---
+  duration_ms: 0.243167
+  type: 'test'
+  ...
+# Subtest: 2024 Xiaoman follows its futou and three-yuan table
+ok 21 - 2024 Xiaoman follows its futou and three-yuan table
+  ---
+  duration_ms: 12.458334
+  type: 'test'
+  ...
+# Subtest: Zi boundary changes the calculation day while preserving civil instant
+ok 22 - Zi boundary changes the calculation day while preserving civil instant
+  ---
+  duration_ms: 0.447125
+  type: 'test'
+  ...
+# Subtest: all binary figures have a unique received sequence and eight-palace entry
+ok 23 - all binary figures have a unique received sequence and eight-palace entry
+  ---
+  duration_ms: 4.433583
+  type: 'test'
+  ...
+# Subtest: six lines preserve moving values and use the original palace
+ok 24 - six lines preserve moving values and use the original palace
+  ---
+  duration_ms: 0.508959
+  type: 'test'
+  ...
+# Subtest: object count applies modulo rules and preserves supplied inputs
+ok 25 - object count applies modulo rules and preserves supplied inputs
+  ---
+  duration_ms: 0.421584
+  type: 'test'
+  ...
+# Subtest: CLI and MCP expose the same explicit six-line calculation
+ok 26 - CLI and MCP expose the same explicit six-line calculation
+  ---
+  duration_ms: 164.0515
+  type: 'test'
+  ...
+# Subtest: public divination entry returns a source-bound structural report
+ok 27 - public divination entry returns a source-bound structural report
+  ---
+  duration_ms: 37.353625
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 646.927459
+school selection and unsupported-school isolation PASS
+TAP version 13
+# (node:76394) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the bundle is a complete paginated projection of computed facts and evidence
+ok 1 - the bundle is a complete paginated projection of computed facts and evidence
+  ---
+  duration_ms: 2192.888708
+  type: 'test'
+  ...
+# Subtest: a cursor does not carry over to another view
+ok 2 - a cursor does not carry over to another view
+  ---
+  duration_ms: 19.990084
+  type: 'test'
+  ...
+# Subtest: default analysis retrieves scoped topics from actual pillar observations
+ok 3 - default analysis retrieves scoped topics from actual pillar observations
+  ---
+  duration_ms: 994.82375
+  type: 'test'
+  ...
+# Subtest: research evidence includes the edition comparison for an observed officer path
+ok 4 - research evidence includes the edition comparison for an observed officer path
+  ---
+  duration_ms: 732.333208
+  type: 'test'
+  ...
+# Subtest: BaZi user questions select scoped catalogue evidence without changing the chart
+ok 5 - BaZi user questions select scoped catalogue evidence without changing the chart
+  ---
+  duration_ms: 14.432041
+  type: 'test'
+  ...
+# Subtest: a focused evidence record matches the whole pack and binds its cursor to the record
+ok 6 - a focused evidence record matches the whole pack and binds its cursor to the record
+  ---
+  duration_ms: 1105.7915
+  type: 'test'
+  ...
+# Subtest: loopback serves the same calculation with session and origin checks
+ok 7 - loopback serves the same calculation with session and origin checks
+  ---
+  duration_ms: 83.5015
+  type: 'test'
+  ...
+# (node:76395) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: report evidence transfer uses the same verifier as the CLI
+ok 8 - report evidence transfer uses the same verifier as the CLI
+  ---
+  duration_ms: 1395.722042
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5205.9275
+(node:76405) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76407) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76408) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76409) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76410) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76411) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Public synthetic CLI and MCP multisystem workflow PASS.
+
+> corplay-ziwei@0.0.0 test
+> node --test ziwei.test.mjs patterns.test.mjs oracle.test.mjs
+
+TAP version 13
+# Subtest: placement tables keep the 30-day bijection and verse anchors
+ok 1 - placement tables keep the 30-day bijection and verse anchors
+  ---
+  duration_ms: 0.960208
+  type: 'test'
+  ...
+# Subtest: oracle reproduces iztro placements on a non-leap grid
+ok 2 - oracle reproduces iztro placements on a non-leap grid
+  ---
+  duration_ms: 25006.344667
+  type: 'test'
+  ...
+# Subtest: leap-month charts differ only through the documented month convention
+ok 3 - leap-month charts differ only through the documented month convention
+  ---
+  duration_ms: 96.731458
+  type: 'test'
+  ...
+# Subtest: late-zi boundary follows the advanced chart date
+ok 4 - late-zi boundary follows the advanced chart date
+  ---
+  duration_ms: 75.790292
+  type: 'test'
+  ...
+# Subtest: leisure-palace caliber is recorded with the iztro divergence
+ok 5 - leisure-palace caliber is recorded with the iztro divergence
+  ---
+  duration_ms: 148.314292
+  type: 'test'
+  ...
+# Subtest: Zi Fu source example keeps unencoded exclusions unknown
+ok 6 - Zi Fu source example keeps unencoded exclusions unknown
+  ---
+  duration_ms: 49.231625
+  type: 'test'
+  ...
+# Subtest: negative chart cannot be promoted through an unknown exclusion
+ok 7 - negative chart cannot be promoted through an unknown exclusion
+  ---
+  duration_ms: 33.137167
+  type: 'test'
+  ...
+# Subtest: ShiZhongYinYu keeps candidate status with recorded observations
+ok 8 - ShiZhongYinYu keeps candidate status with recorded observations
+  ---
+  duration_ms: 126.149916
+  type: 'test'
+  ...
+# Subtest: volume-3 pattern examples fire as candidate structural records
+ok 9 - volume-3 pattern examples fire as candidate structural records
+  ---
+  duration_ms: 84.905958
+  type: 'test'
+  ...
+# Subtest: volume-3 structure follows branch identity and requires two distinct stars
+ok 10 - volume-3 structure follows branch identity and requires two distinct stars
+  ---
+  duration_ms: 29.32125
+  type: 'test'
+  ...
+# Subtest: Qing Yang and Tuo Luo must occupy opposite neighbors
+ok 11 - Qing Yang and Tuo Luo must occupy opposite neighbors
+  ---
+  duration_ms: 26.797958
+  type: 'test'
+  ...
+# Subtest: edition metadata covers all 49 table entries and runtime conditions retain provenance
+ok 12 - edition metadata covers all 49 table entries and runtime conditions retain provenance
+  ---
+  duration_ms: 0.827708
+  type: 'test'
+  ...
+# Subtest: Chou sun-moon and Mao jiju soul charts fire the two new verse-backed entries
+ok 13 - Chou sun-moon and Mao jiju soul charts fire the two new verse-backed entries
+  ---
+  duration_ms: 53.184709
+  type: 'test'
+  ...
+# Subtest: Ziwei volume-one palace conditions preserve exclusions and match real synthetic charts
+ok 14 - Ziwei volume-one palace conditions preserve exclusions and match real synthetic charts
+  ---
+  duration_ms: 105.559375
+  type: 'test'
+  ...
+# [corplay] stdio ready protocol=2025-06-18 fingerprint=5d6398cac6a6
+# (node:76453) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: fixed chart and year snapshot
+ok 15 - fixed chart and year snapshot
+  ---
+  duration_ms: 48.126083
+  type: 'test'
+  ...
+# Subtest: solar and leap lunar inputs identify the same chart
+ok 16 - solar and leap lunar inputs identify the same chart
+  ---
+  duration_ms: 169.899042
+  type: 'test'
+  ...
+# Subtest: reject unsupported and ambiguous civil inputs
+ok 17 - reject unsupported and ambiguous civil inputs
+  ---
+  duration_ms: 20.409458
+  type: 'test'
+  ...
+# Subtest: opt-in CLI uses the same chart and keeps default discovery compatible
+ok 18 - opt-in CLI uses the same chart and keeps default discovery compatible
+  ---
+  duration_ms: 447.316542
+  type: 'test'
+  ...
+# Subtest: opt-in MCP lists and executes the same bounded palace request
+ok 19 - opt-in MCP lists and executes the same bounded palace request
+  ---
+  duration_ms: 335.030708
+  type: 'test'
+  ...
+# Subtest: shared birth request keeps calendar conventions and facts separate
+ok 20 - shared birth request keeps calendar conventions and facts separate
+  ---
+  duration_ms: 374.933583
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 25431.054708
+Completed local checks. See suite output for skips and coverage.

@@ -1,0 +1,23 @@
+{
+  "id": "E02",
+  "prompt": "按北京时间拿公历2023年2月29日10点的北京男命排一下，先看看输入能不能用。",
+  "tool": "corplay_paipan",
+  "args": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2023-02-29T10:00:00",
+    "time_precision": "minute",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 116.41,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": null,
+    "text": "{\"api_version\":\"wenzhen.error.v1\",\"status\":\"error\",\"error\":{\"code\":\"E_INVALID_DATE\",\"message\":\"请求未完成；请依据错误码检查输入、权限及版本。\",\"retryable\":false}}"
+  }
+}

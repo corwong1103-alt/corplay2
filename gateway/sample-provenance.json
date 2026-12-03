@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "scope": "L5 observed-reference provenance; missing historical capture dates fail closed, never synthesized from commit times",
+  "entries": [
+    {
+      "path": "data/wenzhen/命宫身宫-144盘.json",
+      "blob_sha": "757b109d5f56f3db2ab96e9f0f88a782cc276099",
+      "kind": "observed",
+      "source_url": "https://bzapi4.iwzbz.com/getbasebz8.php",
+      "captured_at": "2026-11-11",
+      "metadata_basis": "fixture top-level captured_at and getbasebz8 source label; inherited by all 144 ordinal cases"
+    },
+    {
+      "path": "data/wenzhen/交运-144盘.json",
+      "blob_sha": "f46985050ea6c80d58245c45c6b1bbb1b930998c",
+      "kind": "observed",
+      "source_url": "https://bzapi4.iwzbz.com/getbasebz8.php",
+      "captured_at": "2026-11-11",
+      "metadata_basis": "fixture top-level captured_at and getbasebz8 source label; inherited by all 144 ordinal cases"
+    },
+    {
+      "path": "tests/golden.json",
+      "blob_sha": "a4f860ce15f93a01e606ebf5cf2718eccddbf3d4",
+      "kind": "observed",
+      "source_url": "https://github.com/corwong1103-alt/wenzhen/blob/d734f62fb79138534c7119a407956b60571e45d8/reports/05-%E5%85%AB%E5%AD%97%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6.md",
+      "captured_at": "2026-10-15",
+      "metadata_basis": "20/20 case IDs and pillars matched the original observations and the explicitly 2026-10-15-dated report/session logs. This is documented session day, not Git commit time or EXIF.",
+      "capture_date_precision": "day",
+      "date_proof_report_blob_sha": "278d7f7f1084d826748db548626a363ea165d720",
+      "date_proof_path": "docs/wz-master/evidence/golden-observation-dates.json"
+    },
+    {
+      "path": "tests/edge.json",
+      "blob_sha": "9e4c7b187c1f3644f7153fcd5f67237b11be12b9",
+      "kind": "derived_contract",
+      "source_url": "https://github.com/corwong1103-alt/bazi-offline/blob/fd3e48caf800ecd71938d5b1dba80dfa0e84d4cd/docs/CONTRACT.md",
+      "metadata_basis": "theoretical boundary assertions, not independent observed references"
+    },
+    {
+      "path": "gateway/fixtures/public-reference-2026-11-12.json",
+      "kind": "observed_inline",
+      "metadata_basis": "each frozen synthetic case records exact URL/capture timestamp/raw response SHA256"
+    },
+    {
+      "path": "gateway/fixtures/boundary-reference-2026-11-12.json",
+      "kind": "observed_inline",
+      "metadata_basis": "each frozen synthetic case records exact URL/capture timestamp/raw response SHA256"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {auditL4} from './acceptance-l4.mjs';
+import {auditAlgorithms,auditReferences} from './acceptance-l5.mjs';
+import {paipan} from './paipan.mjs';
+import {SYNTHETIC_CASES} from './synthetic-cases.mjs';
+assert.equal(auditL4().pass,true,'real L4 boundary checks');
+assert.equal(auditL4(()=>({facts:{pillars:[1,2,3,4],yun:{dayun:Array(12)}}})).pass,false,'fail-open adapter must fail L4');
+const chart=paipan(SYNTHETIC_CASES['synthetic-2020-male-001']);
+assert.equal(auditAlgorithms(chart).pass,true);
+for(const field of ['ss','cg','cgss','changSheng','ziZuo','kongWang','nayin','counts']){
+ const broken=structuredClone(chart);delete broken.facts.provenance.derive[field];
+ assert.equal(auditAlgorithms(broken).pass,false,field+' missing cannot pass');
+}
+const manifest=JSON.parse(readFileSync(new URL('./sample-provenance.json',import.meta.url)));
+const refs=auditReferences(manifest);
+assert.equal(refs.failed,0,'all reference dates must now have actual dated source evidence');
+const noGoldenDate=structuredClone(manifest);noGoldenDate.entries.find(x=>x.path==='tests/golden.json').captured_at=null;
+assert.equal(auditReferences(noGoldenDate).rows.filter(x=>x.path==='tests/golden.json'&&!x.pass).length,20,'missing dates still fail all twenty, never waive');
+const fakeGoldenDate=structuredClone(manifest);fakeGoldenDate.entries.find(x=>x.path==='tests/golden.json').captured_at='2026-11-11';
+assert.equal(auditReferences(fakeGoldenDate).rows.filter(x=>x.path==='tests/golden.json'&&!x.pass).length,20,'a valid-looking commit day must not substitute for the documented session day');
+const missing=structuredClone(manifest);missing.entries=[];assert.equal(auditReferences(missing).pass,false);
+const hash=structuredClone(manifest);hash.entries[0].blob_sha='0'.repeat(40);
+assert.ok(auditReferences(hash).rows.some(x=>x.path===hash.entries[0].path&&!x.pass));
+const date=structuredClone(manifest);date.entries[0].captured_at=null;
+assert.ok(auditReferences(date).rows.some(x=>x.path===date.entries[0].path&&!x.pass));
+const proof=JSON.parse(readFileSync(new URL('../docs/wz-master/evidence/golden-observation-dates.json',import.meta.url)));
+const badProof=structuredClone(proof);badProof.records[0].observed_on='2026-11-11';
+assert.ok(auditReferences(manifest,badProof).rows.some(x=>x.id===badProof.records[0].id&&!x.pass));
+const missingProof=structuredClone(proof);missingProof.records.pop();assert.equal(auditReferences(manifest,missingProof).pass,false);
+console.log('L4/L5 gate adversarial tests PASS; dated original observation evidence restored without weakening missing-date rejection');

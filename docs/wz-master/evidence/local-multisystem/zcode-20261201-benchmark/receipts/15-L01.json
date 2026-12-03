@@ -1,0 +1,328 @@
+{
+  "id": "L01",
+  "prompt": "我用三枚钱摇六爻，自下而上是老阴、少阳、少阴、少阳、少阳、少阴。问求财，能说说关键爻和依据吗？",
+  "tool": "corplay_divination",
+  "args": {
+    "system": "liuyao",
+    "method": "supplied_lines",
+    "lines": [
+      6,
+      7,
+      8,
+      7,
+      7,
+      8
+    ],
+    "question": "问求财，能说说关键爻和依据吗？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "liuyao",
+        "method": "supplied_lines",
+        "lines": [
+          6,
+          7,
+          8,
+          7,
+          7,
+          8
+        ],
+        "question": "问求财，能说说关键爻和依据吗？"
+      },
+      "original": {
+        "name": "泽水困",
+        "sequence": 47,
+        "upper": "兑",
+        "lower": "坎",
+        "lines": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "changed": {
+        "name": "兑为泽",
+        "sequence": 58,
+        "upper": "兑",
+        "lower": "兑",
+        "lines": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "moving_positions": [
+        1
+      ],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "palace": {
+        "name": "兑",
+        "stage": "一世卦",
+        "element": "金",
+        "shi": 1,
+        "ying": 4
+      },
+      "six_spirit_status": "missing_day_stem",
+      "lines": [
+        {
+          "position": 1,
+          "supplied_value": 6,
+          "original": {
+            "ganzhi": "戊寅",
+            "element": "木",
+            "relative": "妻财"
+          },
+          "changed": {
+            "ganzhi": "丁巳",
+            "element": "火",
+            "relative": "官鬼"
+          },
+          "six_spirit": null
+        },
+        {
+          "position": 2,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "戊辰",
+            "element": "土",
+            "relative": "父母"
+          },
+          "changed": null,
+          "six_spirit": null
+        },
+        {
+          "position": 3,
+          "supplied_value": 8,
+          "original": {
+            "ganzhi": "戊午",
+            "element": "火",
+            "relative": "官鬼"
+          },
+          "changed": null,
+          "six_spirit": null
+        },
+        {
+          "position": 4,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "丁亥",
+            "element": "水",
+            "relative": "子孙"
+          },
+          "changed": null,
+          "six_spirit": null
+        },
+        {
+          "position": 5,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "丁酉",
+            "element": "金",
+            "relative": "兄弟"
+          },
+          "changed": null,
+          "six_spirit": null
+        },
+        {
+          "position": 6,
+          "supplied_value": 8,
+          "original": {
+            "ganzhi": "丁未",
+            "element": "土",
+            "relative": "父母"
+          },
+          "changed": null,
+          "six_spirit": null
+        }
+      ],
+      "report": {
+        "status": "insufficient_evidence",
+        "sections": [
+          {
+            "id": "structure",
+            "title": "排盘结构",
+            "text": "本卦泽水困（第47卦），上兑下坎。第1爻变，变卦兑为泽。兑宫、世在第1爻，应在第4爻。未提供起卦日干，六神待定。",
+            "facts_paths": [
+              "/original",
+              "/moving_positions",
+              "/changed",
+              "/palace",
+              "/lines",
+              "/six_spirit_status"
+            ],
+            "origins": [
+              {
+                "title": "增刪卜易",
+                "locator": "納甲歌与卦象纳甲条目",
+                "url": "https://zh.wikisource.org/w/index.php?oldid=2572918"
+              }
+            ]
+          },
+          {
+            "id": "limits",
+            "title": "解释范围",
+            "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+          },
+          {
+            "id": "classical",
+            "title": "古籍语义正文",
+            "status": "quoted",
+            "topic": {
+              "status": "research_only",
+              "topic": "wealth",
+              "selected": [
+                {
+                  "quote_id": "LY-YONGSHEN-WEALTH",
+                  "title": "妻財爻",
+                  "paras": [
+                    "占貨財、珠寶、倉庫一切使用之財物亦以妻財爻爲用神。"
+                  ],
+                  "locator": {
+                    "section": "用神章第八・妻財爻",
+                    "oldid": 2100700
+                  },
+                  "license": "public_domain_classical_text",
+                  "document_sha256": "da83c3e47c04bb4813040e6cf5c3e43f8775e2293da3b32c9a8e2fb542e72a90",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=2100700"
+                }
+              ],
+              "integrity": "verified",
+              "application": {
+                "relative": "妻财",
+                "candidates": [
+                  {
+                    "position": 1,
+                    "moving": true,
+                    "fact_path": "/lines/0/original/relative"
+                  }
+                ],
+                "evidence_ids": [
+                  "LY-YONGSHEN-WEALTH"
+                ],
+                "selection_status": "one_visible_candidate",
+                "counterevidence_status": "not_evaluated"
+              }
+            },
+            "integrity": "verified",
+            "document": {
+              "edition": "维基文库 64 卦子页，逐页按 revid 钉定快照",
+              "document_url": "https://zh.wikisource.org/wiki/周易",
+              "license": "public_domain_classical_text"
+            },
+            "quotes": [
+              {
+                "quote_id": "YY-G47",
+                "title": "周易・困（第47卦）（卦辞）",
+                "paras": [
+                  "困：亨，貞大人吉，无咎，有言不信。"
+                ],
+                "locator": {
+                  "hexagram": "困",
+                  "sequence": 47,
+                  "page_revid": 10647032,
+                  "page_sha256": "cc243ac371a6fa4df22160bc14f1d5ce8802849a778522758ec24b87fa562b8b"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "cc243ac371a6fa4df22160bc14f1d5ce8802849a778522758ec24b87fa562b8b",
+                "document_url": "https://zh.wikisource.org/wiki/周易/困"
+              },
+              {
+                "quote_id": "YY-G47:line1",
+                "title": "周易・困（第47卦）（第1爻爻辞）",
+                "paras": [
+                  "初六：臀困于株木，入于幽谷，三歲不覿。"
+                ],
+                "locator": {
+                  "hexagram": "困",
+                  "sequence": 47,
+                  "page_revid": 10647032,
+                  "page_sha256": "cc243ac371a6fa4df22160bc14f1d5ce8802849a778522758ec24b87fa562b8b",
+                  "line_position": 1
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "cc243ac371a6fa4df22160bc14f1d5ce8802849a778522758ec24b87fa562b8b",
+                "document_url": "https://zh.wikisource.org/wiki/周易/困"
+              },
+              {
+                "quote_id": "LY-YONGSHEN-WEALTH",
+                "title": "妻財爻",
+                "paras": [
+                  "占貨財、珠寶、倉庫一切使用之財物亦以妻財爻爲用神。"
+                ],
+                "locator": {
+                  "section": "用神章第八・妻財爻",
+                  "oldid": 2100700
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "da83c3e47c04bb4813040e6cf5c3e43f8775e2293da3b32c9a8e2fb542e72a90",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=2100700"
+              }
+            ],
+            "pending_layers": [
+              {
+                "title": "增刪卜易",
+                "url": "https://zh.wikisource.org/w/index.php?oldid=2572918",
+                "note": "已接入六类用神主题候选；伏神、旺衰与取舍规则待核。"
+              }
+            ],
+            "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+          },
+          {
+            "id": "verification",
+            "title": "自洽校验",
+            "checks": [
+              {
+                "id": "moving_flip",
+                "result": "pass",
+                "detail": "变卦逐爻 = 本卦逐爻按动爻翻转"
+              }
+            ],
+            "text": "内置校验全部通过。"
+          },
+          {
+            "id": "interpretation_brief",
+            "title": "解读合同",
+            "allowed_claims": [
+              "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+              "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+              "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+              "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+              "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+            ],
+            "forbidden_claims": [
+              "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+              "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+              "脱离引文凭记忆补写卦辞爻辞或断法。"
+            ],
+            "verification_required": [
+              "复算 moving_flip/mutual_derivation 等内置校验全过",
+              "引用逐条核对 quote_id 与 locator",
+              "交付时附 identity（facts/sources/version）供复核"
+            ],
+            "status": "ready_for_agent_interpretation"
+          }
+        ],
+        "evidence_identity": {
+          "version": "corplay.divination-evidence.v1",
+          "input_sha256": "fb874354bfbead550239386b275074e629948ab0e5c71968929bea5ef7adf76f",
+          "facts_sha256": "81cca13c6320bc8960309677002917ca346543ec280ecd567e7a0e45da865c32",
+          "sources_sha256": "f9eb4771efb20e672547230edf3ae53020d07c7bc6bbcb67de13bda7b49aaa3c"
+        }
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

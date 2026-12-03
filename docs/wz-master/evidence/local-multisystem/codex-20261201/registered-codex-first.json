@@ -1,0 +1,1215 @@
+{
+  "source": "f9c8f3215cbed96db8d48c06bbc4a3e0adf11684",
+  "method": "Active Codex chat registered MCP; case prompts from BENCHMARK.md",
+  "initial": {
+    "b": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2024-09-27T14:00:00",
+      "time_precision": "minute",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 113.12,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？"
+    },
+    "m": {
+      "system": "meihua",
+      "method": "object_count",
+      "count": 8,
+      "hour_number": 5,
+      "question": "辰时看见8盆花，想用梅花易数看看这次合作，能解释卦从哪儿来吗？"
+    },
+    "calls": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "公历输入2024-09-27T14:00:00，男命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为甲辰、癸酉、甲午、辛未，以日干甲为观察中心。月令为酉。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。"
+          }
+        ],
+        "structuredContent": {
+          "api_version": "corplay.analyze.v2",
+          "status": "RULE_COVERAGE_PARTIAL",
+          "truncated": false,
+          "identity": {
+            "facts_sha256": "49fddb8574c9efc941de3d73c554d03b8d52d9b9433da7c7820ebf21d52cd351",
+            "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+            "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+            "analysis_sha256": "bd2c027ccad8c538e05555315f59134b45aa54df0bb33026f87c5a49d78a1d13",
+            "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+            "input_sha256": "bd6138d4af00160990d6393626f256698182422c8d8885b3fa2c6d7a4f7514d1",
+            "mode": "strict"
+          },
+          "school": "all",
+          "analysis_mode": "strict",
+          "scope": {
+            "facts": "computed",
+            "traditional": "limited_to_reviewed_conditions",
+            "research": "unreviewed_separate",
+            "human_review": "NOT_RUN",
+            "scientific_prediction": false
+          },
+          "view": "summary",
+          "observations": [
+            {
+              "id": "wang-seasonal",
+              "school": "五行大义",
+              "status": "insufficient_evidence",
+              "text": "本盘月支的休王行暂无已批页证据，仅记录缺口，不推测状态。",
+              "facts_paths": [
+                "/facts/pillars/2/gan",
+                "/facts/pillars/1/zhi"
+              ],
+              "rule_ids": [
+                "BZ-RULE-000001"
+              ]
+            },
+            {
+              "id": "changsheng-month",
+              "school": "渊海子平",
+              "status": "conditional_guidance",
+              "text": "日主甲于月支酉的十二长生为「胎」，为表定查读值。",
+              "facts_paths": [
+                "/facts/pillars/1/changSheng"
+              ],
+              "rule_ids": [
+                "BZ-RULE-000012"
+              ]
+            },
+            {
+              "id": "roots-peers",
+              "school": "渊海子平",
+              "status": "conditional_guidance",
+              "text": "日主甲（木）通根年柱辰藏乙、时柱未藏乙；天干比劫年柱甲；印星月柱正印。仅记录出现位置。",
+              "facts_paths": [
+                "/facts/pillars"
+              ],
+              "rule_ids": [
+                "BZ-RULE-000013",
+                "BZ-RULE-000019"
+              ]
+            }
+          ],
+          "knowledge_retrieval": {
+            "status": "APPROVED_CATALOG_LOOKUP",
+            "index_version": "1f092f019fdc3d42a918673a6570f700ca35c1c82dfc0501d22692345a968687",
+            "topics": [
+              {
+                "term": "正官",
+                "facts_paths": [
+                  "/facts/pillars/1/cgss/0",
+                  "/facts/pillars/3/ss"
+                ],
+                "rule_ids": [
+                  "BZ-RULE-000022"
+                ],
+                "rules": []
+              },
+              {
+                "term": "比肩",
+                "facts_paths": [
+                  "/facts/pillars/0/ss"
+                ],
+                "rule_ids": [],
+                "rules": []
+              },
+              {
+                "term": "正印",
+                "facts_paths": [
+                  "/facts/pillars/1/ss"
+                ],
+                "rule_ids": [],
+                "rules": []
+              }
+            ],
+            "question_scope": {
+              "status": "no_matching_topic",
+              "domains": [],
+              "rule_ids": []
+            }
+          },
+          "summary": "公历输入2024-09-27T14:00:00，男命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为甲辰、癸酉、甲午、辛未，以日干甲为观察中心。月令为酉。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。",
+          "sections": [
+            {
+              "id": "overview",
+              "title": "命局概述",
+              "status": "calculated_facts"
+            },
+            {
+              "id": "ten-gods",
+              "title": "十神与藏干",
+              "status": "calculated_facts"
+            },
+            {
+              "id": "structure",
+              "title": "命盘结构",
+              "status": "approved_limited"
+            },
+            {
+              "id": "strength",
+              "title": "旺衰与格局",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "useful",
+              "title": "调候与喜忌",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "personality",
+              "title": "性格",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "parents",
+              "title": "父母",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "siblings",
+              "title": "兄弟姐妹",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "marriage",
+              "title": "婚恋",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "children",
+              "title": "子女",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "career",
+              "title": "事业",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "wealth",
+              "title": "财运",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "health",
+              "title": "健康相关传统解读",
+              "status": "insufficient_evidence"
+            },
+            {
+              "id": "timeline",
+              "title": "大运与流年",
+              "status": "calculated_facts"
+            },
+            {
+              "id": "advice",
+              "title": "实际建议",
+              "status": "general_practical_context"
+            },
+            {
+              "id": "limitations",
+              "title": "重要局限",
+              "status": "insufficient_evidence"
+            }
+          ],
+          "available_views": [
+            "sections",
+            "claims",
+            "timeline",
+            "audit",
+            "reasoning",
+            "evidence_pack"
+          ],
+          "read_more": {
+            "delivery": {
+              "view": "sections",
+              "page_size": 2
+            },
+            "instruction": "用同一请求获取章节分页，将 next_cursor 原样填入 delivery.cursor，直到 complete=true；研究视图必须显式 analysis_mode=research。"
+          }
+        },
+        "isError": false
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "研究排盘结果见 structuredContent。"
+          }
+        ],
+        "structuredContent": {
+          "api_version": "corplay.divination.research.v1",
+          "scope": "research_calculation",
+          "input": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 8,
+            "hour_number": 5,
+            "question": "辰时看见8盆花，想用梅花易数看看这次合作，能解释卦从哪儿来吗？"
+          },
+          "original": {
+            "name": "地风升",
+            "sequence": 46,
+            "upper": "坤",
+            "lower": "巽",
+            "lines": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "changed": {
+            "name": "地天泰",
+            "sequence": 11,
+            "upper": "坤",
+            "lower": "乾",
+            "lines": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "moving_positions": [
+            1
+          ],
+          "sources": [
+            "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend",
+            "https://zh.wikisource.org/w/index.php?oldid=13881655#物數占例"
+          ],
+          "interpretation_status": "insufficient_evidence",
+          "mutual": {
+            "lower_mutual": {
+              "name": "兑",
+              "lines": [
+                1,
+                1,
+                0
+              ]
+            },
+            "upper_mutual": {
+              "name": "震",
+              "lines": [
+                1,
+                0,
+                0
+              ]
+            },
+            "quote": "MH-HUGUA-01"
+          },
+          "body_use": {
+            "body": "坤",
+            "use": "巽",
+            "moving_position": 1,
+            "quote": "MH-GUANMEI-01"
+          },
+          "report": {
+            "status": "insufficient_evidence",
+            "sections": [
+              {
+                "id": "structure",
+                "title": "排盘结构",
+                "text": "本卦地风升（第46卦），上坤下巽。第1爻变，变卦地天泰。",
+                "facts_paths": [
+                  "/original",
+                  "/moving_positions",
+                  "/changed",
+                  "/body_use",
+                  "/mutual"
+                ],
+                "origins": [
+                  {
+                    "title": "梅花易數",
+                    "locator": "卷一・物數占例",
+                    "url": "https://zh.wikisource.org/w/index.php?oldid=13881655#物數占例"
+                  }
+                ]
+              },
+              {
+                "id": "limits",
+                "title": "解释范围",
+                "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+              },
+              {
+                "id": "classical",
+                "title": "古籍语义正文",
+                "status": "quoted",
+                "topic": {
+                  "status": "research_only",
+                  "topic": "planning",
+                  "selected": [
+                    {
+                      "quote_id": "MH-QIUMOU-01",
+                      "title": "求謀占第八",
+                      "paras": [
+                        "占求謀，以體為主，用為所謀之事。"
+                      ],
+                      "locator": {
+                        "section": "求謀占第八",
+                        "oldid": 1441921
+                      },
+                      "license": "public_domain_classical_text",
+                      "document_sha256": "239523c6bb8b59d7ed3fe229c681cd1a1124a5216617e198f05dbf19cc6d2939",
+                      "document_url": "https://zh.wikisource.org/w/index.php?oldid=1441921"
+                    }
+                  ],
+                  "integrity": "verified",
+                  "application": {
+                    "relation": "use_controls_body",
+                    "facts_paths": [
+                      "/body_use/body",
+                      "/body_use/use"
+                    ],
+                    "evidence_ids": [
+                      "MH-QIUMOU-01"
+                    ],
+                    "counterevidence_status": "not_evaluated"
+                  }
+                },
+                "integrity": "verified",
+                "document": {
+                  "edition": "维基文库 oldid 13881655",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655",
+                  "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                  "license": "public_domain_classical_text"
+                },
+                "quotes": [
+                  {
+                    "quote_id": "MH-WUSHU-01",
+                    "title": "卷一·物數占例",
+                    "paras": [
+                      "凡見有可數之物，即以此數起作上卦，以時數配作下卦。即以卦數並時數總除六取動爻。"
+                    ],
+                    "locator": {
+                      "section": "物數占例",
+                      "anchor": "L59-60"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-HUGUA-01",
+                    "title": "卷一·互卦起例",
+                    "paras": [
+                      "互卦只用八卦，不必取六十四卦名。互卦以重卦去了初爻及第六爻，以中間四爻分作兩卦，看得何卦。"
+                    ],
+                    "locator": {
+                      "section": "互卦起例",
+                      "anchor": "L51-52"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-DONGYAO-01",
+                    "title": "卷一·動爻訣",
+                    "paras": [
+                      "凡起動爻，以重卦總數除六，以餘數作動爻。如不滿六，止用此數為動爻，不必再除。如過六數，則除之一六，不盡再除二六、三六，直至除盡，以餘數作動爻。若一爻動，則看此一爻，是陽爻則變陰爻，陰爻則變陽爻。取爻當以時加之。"
+                    ],
+                    "locator": {
+                      "section": "動爻訣",
+                      "anchor": "L49"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-GUANMEI-01",
+                    "title": "卷一·觀梅占·斷曰（體用用例）",
+                    "paras": [
+                      "右兌金為體，離火克之。互中巽木，複三起離火，則克體之卦氣盛。兌為少女，因知女子之被傷，而互中巽木，又逢乾金兌金克之，則巽木被傷，而巽為股，故有傷股之應。幸變為艮土，兌金得生，知女子但被傷，而不至凶危也。"
+                    ],
+                    "locator": {
+                      "section": "觀梅占",
+                      "anchor": "L156"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-MUDAN-01",
+                    "title": "卷一·牡丹占·斷曰（體用用例）",
+                    "paras": [
+                      "巽木為體，乾金克之，互卦又見重乾，克體之卦多矣，卦中無生意，固知牡丹必為踐毀。所謂馬者，乾為馬也。午時者，離明之象，是以知之也。"
+                    ],
+                    "locator": {
+                      "section": "牡丹占",
+                      "anchor": "L158"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  }
+                ],
+                "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+              },
+              {
+                "id": "verification",
+                "title": "自洽校验",
+                "checks": [
+                  {
+                    "id": "moving_flip",
+                    "result": "pass",
+                    "detail": "变卦逐爻 = 本卦逐爻按动爻翻转"
+                  },
+                  {
+                    "id": "mutual_derivation",
+                    "result": "pass",
+                    "detail": "互卦二三四/三四五爻推导与起例一致"
+                  },
+                  {
+                    "id": "body_use_side",
+                    "result": "pass",
+                    "detail": "体=静卦、用=动爻所在卦（卷一占例用法）"
+                  }
+                ],
+                "text": "内置校验全部通过。"
+              },
+              {
+                "id": "interpretation_brief",
+                "title": "解读合同",
+                "allowed_claims": [
+                  "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+                  "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+                  "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+                  "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+                  "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+                ],
+                "forbidden_claims": [
+                  "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+                  "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+                  "脱离引文凭记忆补写卦辞爻辞或断法。"
+                ],
+                "verification_required": [
+                  "复算 moving_flip/mutual_derivation 等内置校验全过",
+                  "引用逐条核对 quote_id 与 locator",
+                  "交付时附 identity（facts/sources/version）供复核"
+                ],
+                "status": "ready_for_agent_interpretation"
+              }
+            ],
+            "evidence_identity": {
+              "version": "corplay.divination-evidence.v1",
+              "input_sha256": "e039b4eeccce612726a60386e2b401b192958c55ebd05c642ea1e26d1bd98039",
+              "facts_sha256": "6a40a257494f1b87b1e8a832ba517ea3d174f1be4df62779508df920a483ffa9",
+              "sources_sha256": "097230ff1a88ca41b3a82876da7a44dce54db6e99f07293803a1c97e7798edcc"
+            }
+          }
+        },
+        "isError": false
+      }
+    ]
+  },
+  "followup": {
+    "queries": [
+      {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "2024-09-27T14:00:00",
+        "time_precision": "minute",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 113.12,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？",
+        "delivery": {
+          "view": "evidence_pack",
+          "page_size": 3
+        }
+      },
+      {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "2024-09-27T14:00:00",
+        "time_precision": "minute",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 113.12,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026,
+        "question": "按北京时间看看八字里木的根在哪，为什么不能光看出生季节？",
+        "delivery": {
+          "view": "reasoning",
+          "page_size": 3
+        }
+      }
+    ],
+    "m2": {
+      "system": "meihua",
+      "method": "object_count",
+      "count": 8,
+      "hour_number": 5,
+      "question": "辰时看见8盆花，想用梅花易数看看这次出行，能解释卦从哪儿来吗？"
+    },
+    "out": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "corplay evidence_pack：本页 3 项；请用 next_cursor 继续。 完整数据见 structuredContent。"
+          }
+        ],
+        "structuredContent": {
+          "api_version": "corplay.analyze.v2",
+          "status": "RULE_COVERAGE_PARTIAL",
+          "truncated": false,
+          "identity": {
+            "facts_sha256": "49fddb8574c9efc941de3d73c554d03b8d52d9b9433da7c7820ebf21d52cd351",
+            "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+            "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+            "analysis_sha256": "bd2c027ccad8c538e05555315f59134b45aa54df0bb33026f87c5a49d78a1d13",
+            "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+            "input_sha256": "bd6138d4af00160990d6393626f256698182422c8d8885b3fa2c6d7a4f7514d1",
+            "mode": "strict"
+          },
+          "school": "all",
+          "analysis_mode": "strict",
+          "scope": {
+            "facts": "computed",
+            "traditional": "limited_to_reviewed_conditions",
+            "research": "unreviewed_separate",
+            "human_review": "NOT_RUN",
+            "scientific_prediction": false
+          },
+          "view": "evidence_pack",
+          "items": [
+            {
+              "item_id": "facts:0",
+              "record_id": "facts",
+              "part": 0,
+              "parts": 19,
+              "encoding": "json-unicode-fragments",
+              "data": "{\"id\":\"facts\",\"kind\":\"calculated_facts\",\"facts\":{\"pillars\":[{\"pos\":\"year\",\"gz\":\"甲辰\",\"gan\":\"甲\",\"zhi\":\"辰\",\"ss\":\"比肩\",\"cg\":[\"戊\",\"乙\",\"癸\"],\"cgss\":[\"偏财\",\"劫财\",\"正印\"],\"changSheng\":\"衰\",\"ziZuo\":\"衰\",\"nayin\":\"覆灯火\",\"kongWang\":\"寅卯\",\"shensha\":[\"金舆\",\"空亡\"]},{\"pos\":\"month\",\"gz\":\"癸酉\",\"gan\":\"癸\",\"zhi\":\"酉\",\"ss\":\"正印\",\"cg\":[\"辛\"],\"cgss\":[\"正官\"],\"changSheng\":\"胎\",\"ziZuo\":\"病\",\"nayin\":\"剑锋金\",\"kongWang\":\"戌亥\",\"shensha\":[\"桃花\",\"流霞\",\"飞刃\"]},{\"pos\":\"day\",\"gz\":\"甲午\",\"gan\":\"甲\",\"zhi\":\"午\",\"ss\":\"元男\",\"cg\":[\"丁\",\"己\"],\"cgss\":[\"伤官\",\"正财\"],\"changSheng\":\"死\",\"z"
+            },
+            {
+              "item_id": "facts:1",
+              "record_id": "facts",
+              "part": 1,
+              "parts": 19,
+              "encoding": "json-unicode-fragments",
+              "data": "iZuo\":\"死\",\"nayin\":\"沙中金\",\"kongWang\":\"辰巳\",\"shensha\":[\"太极贵人\",\"红艳煞\",\"丧门\",\"灾煞\"]},{\"pos\":\"hour\",\"gz\":\"辛未\",\"gan\":\"辛\",\"zhi\":\"未\",\"ss\":\"正官\",\"cg\":[\"己\",\"丁\",\"乙\"],\"cgss\":[\"正财\",\"伤官\",\"劫财\"],\"changSheng\":\"墓\",\"ziZuo\":\"衰\",\"nayin\":\"路旁土\",\"kongWang\":\"戌亥\",\"shensha\":[\"天乙贵人\",\"德秀贵人\",\"勾绞煞\"]}],\"yun\":{\"direction\":\"forward\",\"start\":{\"y\":2028,\"m\":4,\"d\":1,\"h\":13,\"mi\":54,\"s\":0,\"basis\":\"三天一年\",\"age\":{\"y\":3,\"m\":6,\"d\":4},\"jieqi\":{\"name\":\"寒露\",\"at\":{\"y\":2024,\"m\":10,\"d\":8,\"h\":2,\"mi\":59,\"s\":57}},\"daysToJie\":10.54},\"jiaoYun\":\"逢戊、癸年 惊蛰后27天 交大运\",\"dayu"
+            },
+            {
+              "item_id": "facts:2",
+              "record_id": "facts",
+              "part": 2,
+              "parts": 19,
+              "encoding": "json-unicode-fragments",
+              "data": "n\":[{\"startAge\":3,\"endAge\":13,\"gz\":\"甲戌\",\"ss\":\"比肩\",\"ssZhi\":\"偏财\",\"startAt\":{\"y\":2028,\"m\":4,\"d\":1,\"h\":13,\"mi\":54,\"s\":0}},{\"startAge\":13,\"endAge\":23,\"gz\":\"乙亥\",\"ss\":\"劫财\",\"ssZhi\":\"偏印\",\"startAt\":{\"y\":2038,\"m\":4,\"d\":1,\"h\":13,\"mi\":54,\"s\":0}},{\"startAge\":23,\"endAge\":33,\"gz\":\"丙子\",\"ss\":\"食神\",\"ssZhi\":\"正印\",\"startAt\":{\"y\":2048,\"m\":4,\"d\":1,\"h\":13,\"mi\":54,\"s\":0}},{\"startAge\":33,\"endAge\":43,\"gz\":\"丁丑\",\"ss\":\"伤官\",\"ssZhi\":\"正财\",\"startAt\":{\"y\":2058,\"m\":4,\"d\":1,\"h\":13,\"mi\":54,\"s\":0}},{\"startAge\":43,\"endAge\":53,\"gz\":\"戊寅\",\"ss\":\"偏财\",\"s"
+            }
+          ],
+          "pagination": {
+            "total": 306,
+            "offset": 0,
+            "returned": 3,
+            "page_size": 3,
+            "next_cursor": "eyJiIjoiZGQ3ZGI3MTg5NzI5NDY5ODQ0OTA0MzdkNmUzNGU3NjJlZmU2ZmM5NmZiYzhkNDM2ZDU0NDA4ZGRiMDBhNGYxMCIsImkiOjMsImgiOiI5YzNkZDYwNzM2ZjBjYzg2MTNhYjRkMWUxNjBlNGQ5ZGM5OTMxNDFhMzI3OGJlZjY3ZTU5YWE1YjdmYTUxYTIzIn0",
+            "complete": false
+          },
+          "reassembly": "Group by record_id, sort part, join data, JSON.parse. All fragments required."
+        },
+        "isError": false
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "corplay reasoning：本页 3 项；请用 next_cursor 继续。 完整数据见 structuredContent。"
+          }
+        ],
+        "structuredContent": {
+          "api_version": "corplay.analyze.v2",
+          "status": "RULE_COVERAGE_PARTIAL",
+          "truncated": false,
+          "identity": {
+            "facts_sha256": "49fddb8574c9efc941de3d73c554d03b8d52d9b9433da7c7820ebf21d52cd351",
+            "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+            "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+            "analysis_sha256": "bd2c027ccad8c538e05555315f59134b45aa54df0bb33026f87c5a49d78a1d13",
+            "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+            "input_sha256": "bd6138d4af00160990d6393626f256698182422c8d8885b3fa2c6d7a4f7514d1",
+            "mode": "strict"
+          },
+          "school": "all",
+          "analysis_mode": "strict",
+          "scope": {
+            "facts": "computed",
+            "traditional": "limited_to_reviewed_conditions",
+            "research": "unreviewed_separate",
+            "human_review": "NOT_RUN",
+            "scientific_prediction": false
+          },
+          "view": "reasoning",
+          "items": [
+            {
+              "item_id": "shen-support:0",
+              "record_id": "shen-support",
+              "part": 0,
+              "parts": 3,
+              "encoding": "json-unicode-fragments",
+              "data": "{\"id\":\"shen-support\",\"school\":\"沈氏子平真诠\",\"status\":\"conditional_guidance\",\"pattern\":\"正官格\",\"facts_paths\":[\"/facts/pillars/2/gan\",\"/facts/pillars/1/zhi\"],\"checks\":[{\"id\":\"source_example\",\"result\":\"pass\",\"reason\":\"正官格\"},{\"id\":\"support_restriction\",\"result\":\"pass\",\"reason\":\"第53卡明列正官格的扶身限制\"},{\"id\":\"strength\",\"result\":\"unknown\",\"reason\":\"此规则链未建立完整旺衰判准\"},{\"id\":\"pattern_formation\",\"result\":\"unknown\",\"reason\":\"取格名称不足以判定成格、破格或救应\"}],\"citations\":[{\"rule_id\":\"BZ-RULE-000052\",\"title\":\"沈氏取格以月令地支为第一优先，不论藏干透否\",\"systems\":[\"梁湘润\""
+            },
+            {
+              "item_id": "shen-support:1",
+              "record_id": "shen-support",
+              "part": 1,
+              "parts": 3,
+              "encoding": "json-unicode-fragments",
+              "data": ",\"沈氏子平真诠\"],\"source_id\":\"SRC-01426\",\"source_sha256\":\"2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225\",\"pages\":[\"pdf:10\",\"pdf:11\"],\"card_blob_sha\":\"6df1a1d8b4e3b2ee123412edf76b5f464d0b3d64\",\"knowledge_commit\":\"7f380123ae9ab92e002347bfdaca406c07c9d0b9\"},{\"rule_id\":\"BZ-RULE-000053\",\"title\":\"沈氏扶日主七法——不同格局不宜用不同扶法\",\"systems\":[\"梁湘润\",\"沈氏子平真诠\"],\"source_id\":\"SRC-01426\",\"source_sha256\":\"2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225\",\"pages\":[\"pdf:15\"],\"card_blob_sha\":\"34db3b6249bcbd5"
+            },
+            {
+              "item_id": "shen-support:2",
+              "record_id": "shen-support",
+              "part": 2,
+              "parts": 3,
+              "encoding": "json-unicode-fragments",
+              "data": "71b4483f7de0780cb03442a2a\",\"knowledge_commit\":\"7f380123ae9ab92e002347bfdaca406c07c9d0b9\"}],\"discouraged_support\":[\"比肩\",\"劫财\",\"羊刃\"],\"observations\":[{\"path\":\"/facts/pillars/0/ss\",\"value\":\"比肩\"}],\"interpretation\":\"若后续论证确认需要扶日主，沈氏所列正官格口径不宜选用比肩、劫财或羊刃扶身。干上出现相关十神只表示该十神存在。\",\"limitations\":[\"此结果不评价旺衰、成败、救应或岁运吉凶。\",\"观测仅含天干十神，未据此判断羊刃、藏干或全局制化。\"]}"
+            }
+          ],
+          "pagination": {
+            "total": 47,
+            "offset": 0,
+            "returned": 3,
+            "page_size": 3,
+            "next_cursor": "eyJiIjoiN2Y5NjI4ZTlhNTkzY2Y3OTk1MDY0NTQzNjk1ZmE3N2U0YmY3NzRiMWVhMjQ4YTk5YmNiMjJkNGE1Y2M2ZTAzNiIsImkiOjMsImgiOiI3OTY4NjhiYzJiYmY4ZGZmZjNmZjZhN2Q5Y2MzN2U2MGExMjI5MjllZjIxYzA4MzlhMGY4YWI3MTQ3NmE3NjdiIn0",
+            "complete": false
+          },
+          "reassembly": "Group by record_id, sort part, join data, JSON.parse. All fragments required."
+        },
+        "isError": false
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "研究排盘结果见 structuredContent。"
+          }
+        ],
+        "structuredContent": {
+          "api_version": "corplay.divination.research.v1",
+          "scope": "research_calculation",
+          "input": {
+            "system": "meihua",
+            "method": "object_count",
+            "count": 8,
+            "hour_number": 5,
+            "question": "辰时看见8盆花，想用梅花易数看看这次出行，能解释卦从哪儿来吗？"
+          },
+          "original": {
+            "name": "地风升",
+            "sequence": 46,
+            "upper": "坤",
+            "lower": "巽",
+            "lines": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "changed": {
+            "name": "地天泰",
+            "sequence": 11,
+            "upper": "坤",
+            "lower": "乾",
+            "lines": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "moving_positions": [
+            1
+          ],
+          "sources": [
+            "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend",
+            "https://zh.wikisource.org/w/index.php?oldid=13881655#物數占例"
+          ],
+          "interpretation_status": "insufficient_evidence",
+          "mutual": {
+            "lower_mutual": {
+              "name": "兑",
+              "lines": [
+                1,
+                1,
+                0
+              ]
+            },
+            "upper_mutual": {
+              "name": "震",
+              "lines": [
+                1,
+                0,
+                0
+              ]
+            },
+            "quote": "MH-HUGUA-01"
+          },
+          "body_use": {
+            "body": "坤",
+            "use": "巽",
+            "moving_position": 1,
+            "quote": "MH-GUANMEI-01"
+          },
+          "report": {
+            "status": "insufficient_evidence",
+            "sections": [
+              {
+                "id": "structure",
+                "title": "排盘结构",
+                "text": "本卦地风升（第46卦），上坤下巽。第1爻变，变卦地天泰。",
+                "facts_paths": [
+                  "/original",
+                  "/moving_positions",
+                  "/changed",
+                  "/body_use",
+                  "/mutual"
+                ],
+                "origins": [
+                  {
+                    "title": "梅花易數",
+                    "locator": "卷一・物數占例",
+                    "url": "https://zh.wikisource.org/w/index.php?oldid=13881655#物數占例"
+                  }
+                ]
+              },
+              {
+                "id": "limits",
+                "title": "解释范围",
+                "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+              },
+              {
+                "id": "classical",
+                "title": "古籍语义正文",
+                "status": "quoted",
+                "topic": {
+                  "status": "research_only",
+                  "topic": "travel",
+                  "selected": [
+                    {
+                      "quote_id": "MH-CHUXING-01",
+                      "title": "出行占第十二",
+                      "paras": [
+                        "占出行，以體為主，用為所行之應。"
+                      ],
+                      "locator": {
+                        "section": "出行占第十二",
+                        "oldid": 1441921
+                      },
+                      "license": "public_domain_classical_text",
+                      "document_sha256": "239523c6bb8b59d7ed3fe229c681cd1a1124a5216617e198f05dbf19cc6d2939",
+                      "document_url": "https://zh.wikisource.org/w/index.php?oldid=1441921"
+                    }
+                  ],
+                  "integrity": "verified",
+                  "application": {
+                    "relation": "use_controls_body",
+                    "facts_paths": [
+                      "/body_use/body",
+                      "/body_use/use"
+                    ],
+                    "evidence_ids": [
+                      "MH-CHUXING-01"
+                    ],
+                    "counterevidence_status": "not_evaluated"
+                  }
+                },
+                "integrity": "verified",
+                "document": {
+                  "edition": "维基文库 oldid 13881655",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655",
+                  "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                  "license": "public_domain_classical_text"
+                },
+                "quotes": [
+                  {
+                    "quote_id": "MH-WUSHU-01",
+                    "title": "卷一·物數占例",
+                    "paras": [
+                      "凡見有可數之物，即以此數起作上卦，以時數配作下卦。即以卦數並時數總除六取動爻。"
+                    ],
+                    "locator": {
+                      "section": "物數占例",
+                      "anchor": "L59-60"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-HUGUA-01",
+                    "title": "卷一·互卦起例",
+                    "paras": [
+                      "互卦只用八卦，不必取六十四卦名。互卦以重卦去了初爻及第六爻，以中間四爻分作兩卦，看得何卦。"
+                    ],
+                    "locator": {
+                      "section": "互卦起例",
+                      "anchor": "L51-52"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-DONGYAO-01",
+                    "title": "卷一·動爻訣",
+                    "paras": [
+                      "凡起動爻，以重卦總數除六，以餘數作動爻。如不滿六，止用此數為動爻，不必再除。如過六數，則除之一六，不盡再除二六、三六，直至除盡，以餘數作動爻。若一爻動，則看此一爻，是陽爻則變陰爻，陰爻則變陽爻。取爻當以時加之。"
+                    ],
+                    "locator": {
+                      "section": "動爻訣",
+                      "anchor": "L49"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-GUANMEI-01",
+                    "title": "卷一·觀梅占·斷曰（體用用例）",
+                    "paras": [
+                      "右兌金為體，離火克之。互中巽木，複三起離火，則克體之卦氣盛。兌為少女，因知女子之被傷，而互中巽木，又逢乾金兌金克之，則巽木被傷，而巽為股，故有傷股之應。幸變為艮土，兌金得生，知女子但被傷，而不至凶危也。"
+                    ],
+                    "locator": {
+                      "section": "觀梅占",
+                      "anchor": "L156"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  },
+                  {
+                    "quote_id": "MH-MUDAN-01",
+                    "title": "卷一·牡丹占·斷曰（體用用例）",
+                    "paras": [
+                      "巽木為體，乾金克之，互卦又見重乾，克體之卦多矣，卦中無生意，固知牡丹必為踐毀。所謂馬者，乾為馬也。午時者，離明之象，是以知之也。"
+                    ],
+                    "locator": {
+                      "section": "牡丹占",
+                      "anchor": "L158"
+                    },
+                    "license": "public_domain_classical_text",
+                    "document_sha256": "e88c437e320bd63b62f0aadf98982fc5c3d0d3913a6c7a28faddbd3a8be3c852",
+                    "document_url": "https://zh.wikisource.org/w/index.php?oldid=13881655"
+                  }
+                ],
+                "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+              },
+              {
+                "id": "verification",
+                "title": "自洽校验",
+                "checks": [
+                  {
+                    "id": "moving_flip",
+                    "result": "pass",
+                    "detail": "变卦逐爻 = 本卦逐爻按动爻翻转"
+                  },
+                  {
+                    "id": "mutual_derivation",
+                    "result": "pass",
+                    "detail": "互卦二三四/三四五爻推导与起例一致"
+                  },
+                  {
+                    "id": "body_use_side",
+                    "result": "pass",
+                    "detail": "体=静卦、用=动爻所在卦（卷一占例用法）"
+                  }
+                ],
+                "text": "内置校验全部通过。"
+              },
+              {
+                "id": "interpretation_brief",
+                "title": "解读合同",
+                "allowed_claims": [
+                  "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+                  "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+                  "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+                  "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+                  "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+                ],
+                "forbidden_claims": [
+                  "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+                  "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+                  "脱离引文凭记忆补写卦辞爻辞或断法。"
+                ],
+                "verification_required": [
+                  "复算 moving_flip/mutual_derivation 等内置校验全过",
+                  "引用逐条核对 quote_id 与 locator",
+                  "交付时附 identity（facts/sources/version）供复核"
+                ],
+                "status": "ready_for_agent_interpretation"
+              }
+            ],
+            "evidence_identity": {
+              "version": "corplay.divination-evidence.v1",
+              "input_sha256": "17ec61353828a7922ce5fc6e0f9a30410d048c86015168dd54cbcbf453adbdbd",
+              "facts_sha256": "6a40a257494f1b87b1e8a832ba517ea3d174f1be4df62779508df920a483ffa9",
+              "sources_sha256": "735afb7895dd6942eadf8cb3728a0beb17f14a51e5854b386f33f183f5ce2dc3"
+            }
+          }
+        },
+        "isError": false
+      }
+    ]
+  },
+  "evidence": {
+    "rq": {
+      "rule_ids": [
+        "BZ-RULE-000001",
+        "BZ-RULE-000012",
+        "BZ-RULE-000013",
+        "BZ-RULE-000019"
+      ]
+    },
+    "ev": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"api_version\":\"wenzhen.evidence.v1\",\"status\":\"ok\",\"knowledge_commit\":\"7f380123ae9ab92e002347bfdaca406c07c9d0b9\",\"knowledge_conflicts\":{\"version\":\"wenzhen.conflict-navigation.v1\",\"repository\":\"corwong1103-alt/bazi-knowledge-base\",\"commit\":\"7f380123ae9ab92e002347bfdaca406c07c9d0b9\",\"matrix_path\":\"08_索引/体系冲突矩阵.md\",\"matrix_blob_sha\":\"5535d7aba000da342cf4da41f2cc264642e223c1\",\"matrix_status\":\"in-progress\",\"authorized_use\":\"metadata_navigation_only\",\"groups\":[{\"id\":\"C-001\",\"title\":\"天乙贵人起法差异\",\"level\":\"神煞\",\"source_status\":\"registered_pilot\",\"policy\":\"来源按各自年干或日干口径并列；不混用\",\"rule_ids\":[],\"unapproved_references\":[],\"applied\":false,\"supports_formal_claim\":false},{\"id\":\"C-002\",\"title\":\"土行十二宫起算差异\",\"level\":\"旺衰\",\"source_status\":\"registered_pending_comparison\",\"policy\":\"按所引版本保留差异，不把一种表当作所有体系共识\",\"rule_ids\":[\"BZ-RULE-000012\"],\"unapproved_references\":[\"BZ-RULE-000002\"],\"applied\":false,\"supports_formal_claim\":false},{\"id\":\"C-003\",\"title\":\"用神取法差异\",\"level\":\"用神\",\"source_status\":\"registered_four_systems\",\"policy\":\"月令、扶抑调候通关、格局取用、平衡矫正分别说明；不合成统一吉凶\",\"rule_ids\":[\"BZ-RULE-000052\",\"BZ-RULE-000053\",\"BZ-RULE-000054\"],\"unapproved_references\":[\"BZ-RULE-000043\",\"BZ-RULE-000044\"],\"applied\":false,\"supports_formal_claim\":false},{\"id\":\"C-004\",\"title\":\"羊刃阴阳定义差异\",\"level\":\"十神\",\"source_status\":\"pending_verification\",\"policy\":\"待核验，不新增算法或正式断语\",\"rule_ids\":[],\"unapproved_references\":[],\"applied\":false,\"supports_formal_claim\":false},{\"id\":\"C-005\",\"title\":\"未起运阶段工程口径\",\"level\":\"岁运触发\",\"source_status\":\"engineering_decision_not_book_conflict\",\"policy\":\"未起运年份不虚构大运解释；该索引条目不作为书源批准\",\"rule_ids\":[\"BZ-RULE-000018\"],\"unapproved_references\":[],\"applied\":false,\"supports_formal_claim\":false},{\"id\":\"C-006\",\"title\":\"取格法优先顺序差异\",\"level\":\"格局\",\"source_status\":\"registered\",\"policy\":\"沈氏月令优先与天透地藏等常法分开标注，不自行择优\",\"rule_ids\":[\"BZ-RULE-000052\"],\"unapproved_references\":[],\"applied\":false,\"supports_formal_claim\":false}],\"limitations\":[\"矩阵自身仍in-progress，仅提供冲突导航，不是批准规则或完整原文证据。\",\"unapproved_references仅标示上游引用，不进入analysis，不自动升级。\"]},\"evidence\":[{\"rule_id\":\"BZ-RULE-000001\",\"path\":\"02_基础知识/BZ-RULE-000001-五行四时旺相休囚死.md\",\"uses\":[\"interpretation\",\"counterevidence\"],\"max_claim_strength\":\"traditional_conditional\",\"status\":\"approved\",\"title\":\"五行四时旺相休囚死\",\"systems\":[\"五行大义\"],\"conditions\":[\"需要判断某五行在具体季节/月份的力量状态\"],\"exclusions\":[],\"source_id\":\"SRC-00004\",\"source_sha256\":\"84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6\",\"pages\":[\"pdf:36\"],\"card_blob_sha\":\"11a2da5a9c8daf7070690dbbca69abde361b3e50\",\"evidence_level\":\"page_verified\",\"reviewed_by\":\"codex\",\"conflicts\":\"conditions_not_fully_machine_encoded\",\"application_status\":\"scope_evaluation_required\"},{\"rule_id\":\"BZ-RULE-000012\",\"path\":\"03_命局判断/BZ-RULE-000012-天干生旺死绝.md\",\"uses\":[\"definition\",\"interpretation\"],\"max_claim_strength\":\"traditional_conditional\",\"status\":\"approved\",\"title\":\"天干生旺死绝（十干十二宫）\",\"systems\":[\"渊海子平\"],\"conditions\":[\"需要查十干沿地支的生旺死绝状态\"],\"exclusions\":[],\"source_id\":\"SRC-00004\",\"source_sha256\":\"84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6\",\"pages\":[\"pdf:158\",\"pdf:159\"],\"card_blob_sha\":\"d4682cf15b37925611f07328efe3a93adce77212\",\"evidence_level\":\"page_verified\",\"reviewed_by\":\"codex\",\"conflicts\":\"conditions_not_fully_machine_encoded\",\"application_status\":\"scope_evaluation_required\"},{\"rule_id\":\"BZ-RULE-000013\",\"path\":\"02_基础知识/BZ-RULE-000013-十神定义.md\",\"uses\":[\"definition\",\"interpretation\"],\"max_claim_strength\":\"traditional_conditional\",\"status\":\"approved\",\"title\":\"十神定义（天干通变）\",\"systems\":[\"渊海子平\"],\"conditions\":[\"需要定义日干与其他天干的十神关系\"],\"exclusions\":[],\"source_id\":\"SRC-00004\",\"source_sha256\":\"84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6\",\"pages\":[\"pdf:161\",\"pdf:162\"],\"card_blob_sha\":\"15d4e0c29fb1daefe0a530f7e34194d24c701b03\",\"evidence_level\":\"page_verified\",\"reviewed_by\":\"codex\",\"conflicts\":\"conditions_not_fully_machine_encoded\",\"application_status\":\"scope_evaluation_required\"},{\"rule_id\":\"BZ-RULE-000019\",\"path\":\"02_基础知识/BZ-RULE-000019-地支藏遁歌.md\",\"uses\":[\"definition\",\"interpretation\"],\"max_claim_strength\":\"traditional_conditional\",\"status\":\"approved\",\"title\":\"地支藏遁歌（支藏人元）\",\"systems\":[\"渊海子平\"],\"conditions\":[\"需要查地支所藏天干（人元）\"],\"exclusions\":[],\"source_id\":\"SRC-00004\",\"source_sha256\":\"84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6\",\"pages\":[\"pdf:177\"],\"card_blob_sha\":\"74857bf4d91a1d69e028cb0208fa4f9b34a3c727\",\"evidence_level\":\"page_verified\",\"reviewed_by\":\"codex\",\"conflicts\":\"conditions_not_fully_machine_encoded\",\"application_status\":\"scope_evaluation_required\"}],\"navigation\":[],\"limitations\":[]}"
+        }
+      ],
+      "structuredContent": {
+        "api_version": "wenzhen.evidence.v1",
+        "status": "ok",
+        "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+        "knowledge_conflicts": {
+          "version": "wenzhen.conflict-navigation.v1",
+          "repository": "corwong1103-alt/bazi-knowledge-base",
+          "commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+          "matrix_path": "08_索引/体系冲突矩阵.md",
+          "matrix_blob_sha": "5535d7aba000da342cf4da41f2cc264642e223c1",
+          "matrix_status": "in-progress",
+          "authorized_use": "metadata_navigation_only",
+          "groups": [
+            {
+              "id": "C-001",
+              "title": "天乙贵人起法差异",
+              "level": "神煞",
+              "source_status": "registered_pilot",
+              "policy": "来源按各自年干或日干口径并列；不混用",
+              "rule_ids": [],
+              "unapproved_references": [],
+              "applied": false,
+              "supports_formal_claim": false
+            },
+            {
+              "id": "C-002",
+              "title": "土行十二宫起算差异",
+              "level": "旺衰",
+              "source_status": "registered_pending_comparison",
+              "policy": "按所引版本保留差异，不把一种表当作所有体系共识",
+              "rule_ids": [
+                "BZ-RULE-000012"
+              ],
+              "unapproved_references": [
+                "BZ-RULE-000002"
+              ],
+              "applied": false,
+              "supports_formal_claim": false
+            },
+            {
+              "id": "C-003",
+              "title": "用神取法差异",
+              "level": "用神",
+              "source_status": "registered_four_systems",
+              "policy": "月令、扶抑调候通关、格局取用、平衡矫正分别说明；不合成统一吉凶",
+              "rule_ids": [
+                "BZ-RULE-000052",
+                "BZ-RULE-000053",
+                "BZ-RULE-000054"
+              ],
+              "unapproved_references": [
+                "BZ-RULE-000043",
+                "BZ-RULE-000044"
+              ],
+              "applied": false,
+              "supports_formal_claim": false
+            },
+            {
+              "id": "C-004",
+              "title": "羊刃阴阳定义差异",
+              "level": "十神",
+              "source_status": "pending_verification",
+              "policy": "待核验，不新增算法或正式断语",
+              "rule_ids": [],
+              "unapproved_references": [],
+              "applied": false,
+              "supports_formal_claim": false
+            },
+            {
+              "id": "C-005",
+              "title": "未起运阶段工程口径",
+              "level": "岁运触发",
+              "source_status": "engineering_decision_not_book_conflict",
+              "policy": "未起运年份不虚构大运解释；该索引条目不作为书源批准",
+              "rule_ids": [
+                "BZ-RULE-000018"
+              ],
+              "unapproved_references": [],
+              "applied": false,
+              "supports_formal_claim": false
+            },
+            {
+              "id": "C-006",
+              "title": "取格法优先顺序差异",
+              "level": "格局",
+              "source_status": "registered",
+              "policy": "沈氏月令优先与天透地藏等常法分开标注，不自行择优",
+              "rule_ids": [
+                "BZ-RULE-000052"
+              ],
+              "unapproved_references": [],
+              "applied": false,
+              "supports_formal_claim": false
+            }
+          ],
+          "limitations": [
+            "矩阵自身仍in-progress，仅提供冲突导航，不是批准规则或完整原文证据。",
+            "unapproved_references仅标示上游引用，不进入analysis，不自动升级。"
+          ]
+        },
+        "evidence": [
+          {
+            "rule_id": "BZ-RULE-000001",
+            "path": "02_基础知识/BZ-RULE-000001-五行四时旺相休囚死.md",
+            "uses": [
+              "interpretation",
+              "counterevidence"
+            ],
+            "max_claim_strength": "traditional_conditional",
+            "status": "approved",
+            "title": "五行四时旺相休囚死",
+            "systems": [
+              "五行大义"
+            ],
+            "conditions": [
+              "需要判断某五行在具体季节/月份的力量状态"
+            ],
+            "exclusions": [],
+            "source_id": "SRC-00004",
+            "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+            "pages": [
+              "pdf:36"
+            ],
+            "card_blob_sha": "11a2da5a9c8daf7070690dbbca69abde361b3e50",
+            "evidence_level": "page_verified",
+            "reviewed_by": "codex",
+            "conflicts": "conditions_not_fully_machine_encoded",
+            "application_status": "scope_evaluation_required"
+          },
+          {
+            "rule_id": "BZ-RULE-000012",
+            "path": "03_命局判断/BZ-RULE-000012-天干生旺死绝.md",
+            "uses": [
+              "definition",
+              "interpretation"
+            ],
+            "max_claim_strength": "traditional_conditional",
+            "status": "approved",
+            "title": "天干生旺死绝（十干十二宫）",
+            "systems": [
+              "渊海子平"
+            ],
+            "conditions": [
+              "需要查十干沿地支的生旺死绝状态"
+            ],
+            "exclusions": [],
+            "source_id": "SRC-00004",
+            "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+            "pages": [
+              "pdf:158",
+              "pdf:159"
+            ],
+            "card_blob_sha": "d4682cf15b37925611f07328efe3a93adce77212",
+            "evidence_level": "page_verified",
+            "reviewed_by": "codex",
+            "conflicts": "conditions_not_fully_machine_encoded",
+            "application_status": "scope_evaluation_required"
+          },
+          {
+            "rule_id": "BZ-RULE-000013",
+            "path": "02_基础知识/BZ-RULE-000013-十神定义.md",
+            "uses": [
+              "definition",
+              "interpretation"
+            ],
+            "max_claim_strength": "traditional_conditional",
+            "status": "approved",
+            "title": "十神定义（天干通变）",
+            "systems": [
+              "渊海子平"
+            ],
+            "conditions": [
+              "需要定义日干与其他天干的十神关系"
+            ],
+            "exclusions": [],
+            "source_id": "SRC-00004",
+            "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+            "pages": [
+              "pdf:161",
+              "pdf:162"
+            ],
+            "card_blob_sha": "15d4e0c29fb1daefe0a530f7e34194d24c701b03",
+            "evidence_level": "page_verified",
+            "reviewed_by": "codex",
+            "conflicts": "conditions_not_fully_machine_encoded",
+            "application_status": "scope_evaluation_required"
+          },
+          {
+            "rule_id": "BZ-RULE-000019",
+            "path": "02_基础知识/BZ-RULE-000019-地支藏遁歌.md",
+            "uses": [
+              "definition",
+              "interpretation"
+            ],
+            "max_claim_strength": "traditional_conditional",
+            "status": "approved",
+            "title": "地支藏遁歌（支藏人元）",
+            "systems": [
+              "渊海子平"
+            ],
+            "conditions": [
+              "需要查地支所藏天干（人元）"
+            ],
+            "exclusions": [],
+            "source_id": "SRC-00004",
+            "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+            "pages": [
+              "pdf:177"
+            ],
+            "card_blob_sha": "74857bf4d91a1d69e028cb0208fa4f9b34a3c727",
+            "evidence_level": "page_verified",
+            "reviewed_by": "codex",
+            "conflicts": "conditions_not_fully_machine_encoded",
+            "application_status": "scope_evaluation_required"
+          }
+        ],
+        "navigation": [],
+        "limitations": []
+      },
+      "isError": false
+    }
+  }
+}

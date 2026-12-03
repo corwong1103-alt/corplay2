@@ -1,0 +1,245 @@
+{
+  "request": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2020-09-10T22:00:00",
+    "time_precision": "second",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 120,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2030,
+    "analysis_school": "渊海子平"
+  },
+  "identity": {
+    "facts_sha256": "4d6a75b3453e056e880d851556ab0deafe6a996316ade1e1dec36726d4115172",
+    "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+    "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+    "analysis_sha256": "31656467d02c16dfe9985b6deb1d5a64359675ef7edb8a694b482e1937c9cf6e",
+    "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+    "input_sha256": "383805b183c20077d3d38030c7e2ee460576093036dab4c6daa91d4817e9d711",
+    "mode": "strict"
+  },
+  "records": [
+    {
+      "id": "yuanhai-stage-counterexample",
+      "school": "渊海子平",
+      "status": "conditional_guidance",
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000021",
+          "title": "论生旺活法与五行生克制化",
+          "systems": [
+            "渊海子平"
+          ],
+          "source_id": "SRC-00004",
+          "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+          "pages": [
+            "pdf:180",
+            "pdf:181",
+            "pdf:182"
+          ],
+          "card_blob_sha": "71246d33884f3dab332f00894135f03eb61a502a",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "facts_paths": [
+        "/facts/pillars/2/gan",
+        "/facts/pillars/3/zhi"
+      ],
+      "observations": [
+        {
+          "path": "/facts/pillars/3/changSheng",
+          "value": "绝"
+        },
+        {
+          "path": "/facts/pillars/3/cg/1",
+          "value": "甲"
+        },
+        {
+          "path": "/facts/pillars/3/cgss/1",
+          "value": "偏印"
+        }
+      ],
+      "checks": [
+        {
+          "id": "source_example",
+          "result": "pass",
+          "reason": "丙日亥时，核对时支十二长生与藏印"
+        },
+        {
+          "id": "overall_strength",
+          "result": "unknown",
+          "reason": "尚未核定全局力量与制化"
+        },
+        {
+          "id": "rescue",
+          "result": "unknown",
+          "reason": "藏印出现尚不足以确认救应"
+        }
+      ],
+      "interpretation": "原文明列亥中藏印作为丙日亥时的反证。此盘可同时定位绝与藏甲偏印，整体旺衰仍需合看全局。"
+    },
+    {
+      "id": "yuanhai-timing-2030",
+      "school": "渊海子平",
+      "status": "insufficient_evidence",
+      "year": 2030,
+      "gz": "庚戌",
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000036",
+          "title": "论大运吉凶与太岁",
+          "systems": [
+            "渊海子平"
+          ],
+          "source_id": "SRC-00004",
+          "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+          "pages": [
+            "pdf:259",
+            "pdf:264"
+          ],
+          "card_blob_sha": "5f6a3e2f2a93bb96bf2b82738b6871411d2d06ac",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "year_controls_day": false,
+      "day_controls_year": true,
+      "periods": [
+        {
+          "dayun_id": "dayun-0",
+          "gz": "丙戌",
+          "start_inclusive": "2030-02-04 03:08:28",
+          "end_exclusive": "2031-02-04 08:58:19",
+          "year_controls_luck": false,
+          "luck_controls_year": true,
+          "branch_clash": false
+        }
+      ],
+      "checks": [
+        {
+          "id": "luck_overlap",
+          "result": "pass",
+          "reason": "按本地节气与交运区间逐段比较"
+        },
+        {
+          "id": "rescue",
+          "result": "unknown",
+          "reason": "喜忌与救应尚未形成可验证条件"
+        }
+      ],
+      "interpretation": "天干按五行相克方向记录，地支只核对六冲。传统岁运解释还需要原局取用、力量与救应证据。"
+    },
+    {
+      "id": "yuanhai-timing-2032",
+      "school": "渊海子平",
+      "status": "insufficient_evidence",
+      "year": 2032,
+      "gz": "壬子",
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000036",
+          "title": "论大运吉凶与太岁",
+          "systems": [
+            "渊海子平"
+          ],
+          "source_id": "SRC-00004",
+          "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+          "pages": [
+            "pdf:259",
+            "pdf:264"
+          ],
+          "card_blob_sha": "5f6a3e2f2a93bb96bf2b82738b6871411d2d06ac",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "year_controls_day": true,
+      "day_controls_year": false,
+      "periods": [
+        {
+          "dayun_id": "dayun-0",
+          "gz": "丙戌",
+          "start_inclusive": "2032-02-04 14:48:59",
+          "end_exclusive": "2033-02-03 20:41:36",
+          "year_controls_luck": true,
+          "luck_controls_year": false,
+          "branch_clash": false
+        }
+      ],
+      "checks": [
+        {
+          "id": "luck_overlap",
+          "result": "pass",
+          "reason": "按本地节气与交运区间逐段比较"
+        },
+        {
+          "id": "rescue",
+          "result": "unknown",
+          "reason": "喜忌与救应尚未形成可验证条件"
+        }
+      ],
+      "interpretation": "天干按五行相克方向记录，地支只核对六冲。传统岁运解释还需要原局取用、力量与救应证据。"
+    },
+    {
+      "id": "yuanhai-timing-2039",
+      "school": "渊海子平",
+      "status": "insufficient_evidence",
+      "year": 2039,
+      "gz": "己未",
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000036",
+          "title": "论大运吉凶与太岁",
+          "systems": [
+            "渊海子平"
+          ],
+          "source_id": "SRC-00004",
+          "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+          "pages": [
+            "pdf:259",
+            "pdf:264"
+          ],
+          "card_blob_sha": "5f6a3e2f2a93bb96bf2b82738b6871411d2d06ac",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "year_controls_day": false,
+      "day_controls_year": false,
+      "periods": [
+        {
+          "dayun_id": "dayun-0",
+          "gz": "丙戌",
+          "start_inclusive": "2039-02-04 07:52:56",
+          "end_exclusive": "2039-10-10 12:32:00",
+          "year_controls_luck": false,
+          "luck_controls_year": false,
+          "branch_clash": false
+        },
+        {
+          "dayun_id": "dayun-1",
+          "gz": "丁亥",
+          "start_inclusive": "2039-10-10 12:32:00",
+          "end_exclusive": "2040-02-04 13:39:56",
+          "year_controls_luck": false,
+          "luck_controls_year": false,
+          "branch_clash": false
+        }
+      ],
+      "checks": [
+        {
+          "id": "luck_overlap",
+          "result": "pass",
+          "reason": "按本地节气与交运区间逐段比较"
+        },
+        {
+          "id": "rescue",
+          "result": "unknown",
+          "reason": "喜忌与救应尚未形成可验证条件"
+        }
+      ],
+      "interpretation": "天干按五行相克方向记录，地支只核对六冲。传统岁运解释还需要原局取用、力量与救应证据。"
+    }
+  ]
+}

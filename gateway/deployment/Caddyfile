@@ -1,0 +1,17 @@
+# 本文件由网关在 WZH_OAUTH_PUBLIC_URL 模式下使用；domain 必须与对外 https 源一致。
+# 证书由 Caddy 自动申请（需要 80/443 可达且域名已解析）。日志丢弃 URL，避免令牌/查询串落盘。
+{$WZH_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8080 {
+		header_up X-Forwarded-Proto https
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+	log {
+		output discard
+	}
+}

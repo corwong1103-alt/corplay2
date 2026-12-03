@@ -1,0 +1,50 @@
+[
+ {
+  "id": "CG_zi",
+  "value": "癸"
+ },
+ {
+  "id": "CG_chou",
+  "value": "己 癸 辛"
+ },
+ {
+  "id": "CG_yin",
+  "value": "甲 丙 戊"
+ },
+ {
+  "id": "CG_mao",
+  "value": "乙"
+ },
+ {
+  "id": "CG_chen",
+  "value": "戊 乙 癸"
+ },
+ {
+  "id": "CG_si",
+  "value": "丙 庚 戊"
+ },
+ {
+  "id": "CG_wu",
+  "value": "丁 己"
+ },
+ {
+  "id": "CG_wei",
+  "value": "己 丁 乙"
+ },
+ {
+  "id": "CG_shen",
+  "value": "庚 壬 戊"
+ },
+ {
+  "id": "CG_you",
+  "value": "辛"
+ },
+ {
+  "id": "CG_xu",
+  "value": "戊 辛 丁"
+ },
+ {
+  "id": "CG_hai",
+  "value": "壬 甲"
+ }
+]

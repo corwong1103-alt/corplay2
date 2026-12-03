@@ -1,0 +1,520 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "system",
+    "method"
+  ],
+  "properties": {
+    "system": {
+      "type": "string",
+      "enum": [
+        "yijing",
+        "liuyao",
+        "meihua",
+        "qimen",
+        "daliuren",
+        "xiaoliuren"
+      ]
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "hexagram_number",
+        "supplied_lines",
+        "object_count",
+        "chaibu_rotating",
+        "supplied_calendar",
+        "yuxia_month_day_hour"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "cast_datetime": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "integer",
+        "enum": [
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "day_stem": {
+      "type": "string",
+      "enum": [
+        "甲",
+        "乙",
+        "丙",
+        "丁",
+        "戊",
+        "己",
+        "庚",
+        "辛",
+        "壬",
+        "癸"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740979
+    },
+    "hour_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "jieqi_source": {
+      "type": "string",
+      "enum": [
+        "lunar-js",
+        "wz"
+      ]
+    },
+    "day_ganzhi": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 2
+    },
+    "lunar_month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "lunar_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "hour_branch": {
+      "type": "string",
+      "enum": [
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ]
+    },
+    "month_general": {
+      "type": "string",
+      "enum": [
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "system": {
+          "const": "yijing"
+        },
+        "method": {
+          "const": "hexagram_number"
+        }
+      },
+      "required": [
+        "sequence"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "count"
+            ]
+          },
+          {
+            "required": [
+              "day_ganzhi"
+            ]
+          },
+          {
+            "required": [
+              "day_stem"
+            ]
+          },
+          {
+            "required": [
+              "hour_branch"
+            ]
+          },
+          {
+            "required": [
+              "hour_number"
+            ]
+          },
+          {
+            "required": [
+              "jieqi_source"
+            ]
+          },
+          {
+            "required": [
+              "lines"
+            ]
+          },
+          {
+            "required": [
+              "lunar_day"
+            ]
+          },
+          {
+            "required": [
+              "lunar_month"
+            ]
+          },
+          {
+            "required": [
+              "month_general"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "system": {
+          "const": "liuyao"
+        },
+        "method": {
+          "const": "supplied_lines"
+        }
+      },
+      "required": [
+        "lines"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "count"
+            ]
+          },
+          {
+            "required": [
+              "day_ganzhi"
+            ]
+          },
+          {
+            "required": [
+              "hour_branch"
+            ]
+          },
+          {
+            "required": [
+              "hour_number"
+            ]
+          },
+          {
+            "required": [
+              "jieqi_source"
+            ]
+          },
+          {
+            "required": [
+              "lunar_day"
+            ]
+          },
+          {
+            "required": [
+              "lunar_month"
+            ]
+          },
+          {
+            "required": [
+              "month_general"
+            ]
+          },
+          {
+            "required": [
+              "sequence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "system": {
+          "const": "meihua"
+        },
+        "method": {
+          "const": "object_count"
+        }
+      },
+      "required": [
+        "count",
+        "hour_number"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "day_ganzhi"
+            ]
+          },
+          {
+            "required": [
+              "day_stem"
+            ]
+          },
+          {
+            "required": [
+              "hour_branch"
+            ]
+          },
+          {
+            "required": [
+              "jieqi_source"
+            ]
+          },
+          {
+            "required": [
+              "lines"
+            ]
+          },
+          {
+            "required": [
+              "lunar_day"
+            ]
+          },
+          {
+            "required": [
+              "lunar_month"
+            ]
+          },
+          {
+            "required": [
+              "month_general"
+            ]
+          },
+          {
+            "required": [
+              "sequence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "system": {
+          "const": "qimen"
+        },
+        "method": {
+          "const": "chaibu_rotating"
+        }
+      },
+      "required": [
+        "cast_datetime",
+        "jieqi_source"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "count"
+            ]
+          },
+          {
+            "required": [
+              "day_ganzhi"
+            ]
+          },
+          {
+            "required": [
+              "day_stem"
+            ]
+          },
+          {
+            "required": [
+              "hour_branch"
+            ]
+          },
+          {
+            "required": [
+              "hour_number"
+            ]
+          },
+          {
+            "required": [
+              "lines"
+            ]
+          },
+          {
+            "required": [
+              "lunar_day"
+            ]
+          },
+          {
+            "required": [
+              "lunar_month"
+            ]
+          },
+          {
+            "required": [
+              "month_general"
+            ]
+          },
+          {
+            "required": [
+              "sequence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "system": {
+          "const": "daliuren"
+        },
+        "method": {
+          "const": "supplied_calendar"
+        }
+      },
+      "required": [
+        "month_general",
+        "day_ganzhi",
+        "hour_branch"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "count"
+            ]
+          },
+          {
+            "required": [
+              "day_stem"
+            ]
+          },
+          {
+            "required": [
+              "hour_number"
+            ]
+          },
+          {
+            "required": [
+              "jieqi_source"
+            ]
+          },
+          {
+            "required": [
+              "lines"
+            ]
+          },
+          {
+            "required": [
+              "lunar_day"
+            ]
+          },
+          {
+            "required": [
+              "lunar_month"
+            ]
+          },
+          {
+            "required": [
+              "sequence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "system": {
+          "const": "xiaoliuren"
+        },
+        "method": {
+          "const": "yuxia_month_day_hour"
+        }
+      },
+      "required": [
+        "lunar_month",
+        "lunar_day",
+        "hour_branch"
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "count"
+            ]
+          },
+          {
+            "required": [
+              "day_ganzhi"
+            ]
+          },
+          {
+            "required": [
+              "day_stem"
+            ]
+          },
+          {
+            "required": [
+              "hour_number"
+            ]
+          },
+          {
+            "required": [
+              "jieqi_source"
+            ]
+          },
+          {
+            "required": [
+              "lines"
+            ]
+          },
+          {
+            "required": [
+              "month_general"
+            ]
+          },
+          {
+            "required": [
+              "sequence"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

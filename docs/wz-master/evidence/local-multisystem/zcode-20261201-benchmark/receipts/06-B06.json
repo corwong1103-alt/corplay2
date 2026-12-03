@@ -1,0 +1,227 @@
+{
+  "id": "B06",
+  "prompt": "如果是2005年1月3日8点上海出生的男命，按北京时间，能不能看2026年的财运？",
+  "tool": "corplay_analyze",
+  "args": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2005-01-03T08:00:00",
+    "time_precision": "minute",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 121.47,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026,
+    "question": "能不能看2026年的财运？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.analyze.v2",
+      "status": "RULE_COVERAGE_PARTIAL",
+      "truncated": false,
+      "identity": {
+        "facts_sha256": "82c205295e38c7582d3153872c515fbdee27caed413f24f8d3332c3d19c85cf1",
+        "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+        "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+        "analysis_sha256": "e5895058086fd31a730bed45c6d3478900b810f521ac30a1a87b28774bfac2ee",
+        "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+        "input_sha256": "bdd48af1d828f2a51cd2924add121fecbdddbc9b60a7620b1958e2018f95f867",
+        "mode": "strict"
+      },
+      "school": "all",
+      "analysis_mode": "strict",
+      "scope": {
+        "facts": "computed",
+        "traditional": "limited_to_reviewed_conditions",
+        "research": "unreviewed_separate",
+        "human_review": "NOT_RUN",
+        "scientific_prediction": false
+      },
+      "view": "summary",
+      "observations": [
+        {
+          "id": "wang-seasonal",
+          "school": "五行大义",
+          "status": "conditional_guidance",
+          "text": "日主丁（火）在子月按原文休王表记为「死」（原文用「王」字）。这只是季节状态标签。",
+          "facts_paths": [
+            "/facts/pillars/2/gan",
+            "/facts/pillars/1/zhi"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000001"
+          ]
+        },
+        {
+          "id": "changsheng-month",
+          "school": "渊海子平",
+          "status": "conditional_guidance",
+          "text": "日主丁于月支子的十二长生为「绝」，为表定查读值。",
+          "facts_paths": [
+            "/facts/pillars/1/changSheng"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000012"
+          ]
+        },
+        {
+          "id": "roots-peers",
+          "school": "渊海子平",
+          "status": "conditional_guidance",
+          "text": "日主丁（火）通根未见（所列藏干无同类五行）；天干比劫月柱丙；印星年柱正印、时柱正印。仅记录出现位置。",
+          "facts_paths": [
+            "/facts/pillars"
+          ],
+          "rule_ids": [
+            "BZ-RULE-000013",
+            "BZ-RULE-000019"
+          ]
+        }
+      ],
+      "knowledge_retrieval": {
+        "status": "APPROVED_CATALOG_LOOKUP",
+        "index_version": "1f092f019fdc3d42a918673a6570f700ca35c1c82dfc0501d22692345a968687",
+        "topics": [
+          {
+            "term": "七杀",
+            "facts_paths": [
+              "/facts/pillars/1/cgss/0"
+            ],
+            "rule_ids": [
+              "BZ-RULE-000023"
+            ],
+            "rules": []
+          },
+          {
+            "term": "正印",
+            "facts_paths": [
+              "/facts/pillars/0/ss",
+              "/facts/pillars/3/ss"
+            ],
+            "rule_ids": [],
+            "rules": []
+          },
+          {
+            "term": "劫财",
+            "facts_paths": [
+              "/facts/pillars/1/ss"
+            ],
+            "rule_ids": [],
+            "rules": []
+          }
+        ],
+        "question_scope": {
+          "status": "catalogue_matches",
+          "domain": "财运",
+          "section": "wealth",
+          "rule_ids": [
+            "BZ-RULE-000025"
+          ]
+        }
+      },
+      "summary": "公历输入2005-01-03T08:00:00，男命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为甲申、丙子、丁亥、甲辰，以日干丁为观察中心。月令为子。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "命局概述",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "ten-gods",
+          "title": "十神与藏干",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "structure",
+          "title": "命盘结构",
+          "status": "approved_limited"
+        },
+        {
+          "id": "strength",
+          "title": "旺衰与格局",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "useful",
+          "title": "调候与喜忌",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "personality",
+          "title": "性格",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "parents",
+          "title": "父母",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "siblings",
+          "title": "兄弟姐妹",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "marriage",
+          "title": "婚恋",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "children",
+          "title": "子女",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "career",
+          "title": "事业",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "wealth",
+          "title": "财运",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "health",
+          "title": "健康相关传统解读",
+          "status": "insufficient_evidence"
+        },
+        {
+          "id": "timeline",
+          "title": "大运与流年",
+          "status": "calculated_facts"
+        },
+        {
+          "id": "advice",
+          "title": "实际建议",
+          "status": "general_practical_context"
+        },
+        {
+          "id": "limitations",
+          "title": "重要局限",
+          "status": "insufficient_evidence"
+        }
+      ],
+      "available_views": [
+        "sections",
+        "claims",
+        "timeline",
+        "audit",
+        "reasoning",
+        "evidence_pack"
+      ],
+      "read_more": {
+        "delivery": {
+          "view": "sections",
+          "page_size": 2,
+          "section": "wealth"
+        },
+        "instruction": "用同一请求获取章节分页，将 next_cursor 原样填入 delivery.cursor，直到 complete=true；研究视图必须显式 analysis_mode=research。"
+      }
+    },
+    "text": "公历输入2005-01-03T08:00:00，男命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为甲申、丙子、丁亥、甲辰，以日干丁为观察中心。月令为子。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n已核对四柱十神、藏干和有限结构。旺衰、格局、喜忌及人生领域判断仍有证据缺口，不能称作完整专业解读。"
+  }
+}

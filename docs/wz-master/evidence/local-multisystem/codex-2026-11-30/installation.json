@@ -1,0 +1,43 @@
+{
+  "source_commit": "4bf65316a30c7d5cbc49cbd217d6685e3b110b3f",
+  "source_tree": "0faf2c471d7ef60257fe1d1395a06c8f68a379d1",
+  "package_sha256": "98121f7c762e2462f76f3173bc054395e19ed0020b14b96729184035f99996a6",
+  "sealed_file_count": 143,
+  "sealed_runtime_bytes": 4144711,
+  "node": "v22.23.5",
+  "platform": "macOS arm64",
+  "variant": "scoped local research resource check",
+  "optional_dependencies": "iztro 2.6.5 installed with npm ci --offline --ignore-scripts",
+  "knowledge": {
+    "mode": "read_only_cache",
+    "index_version": "c556fc511e1714a279a1dc1baf6dc0f7af61a2bf4e20a6223a211493095d8e83",
+    "index_rows": 2004
+  },
+  "discovered_tools": [
+    "paipan",
+    "analyze",
+    "report",
+    "evidence",
+    "ziwei",
+    "compare",
+    "divination",
+    "knowledge"
+  ],
+  "installation": "PASS",
+  "uninstall": {
+    "uninstalled": true,
+    "removed_files": 143,
+    "retained_files": 962
+  },
+  "rollback": {
+    "isolated_previous_source": "f7352d11f052acda18c27e7fd5aa9b807f51ddf2",
+    "doctor": "PASS",
+    "previous_runtime_revalidated_after_side_by_side_update": true,
+    "client_config_changes": false
+  },
+  "network_denied_workflows": {
+    "cases": 10,
+    "protocol_and_cli_fields": "equal",
+    "real_registered_agent": "NOT_RUN"
+  }
+}

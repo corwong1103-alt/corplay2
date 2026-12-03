@@ -1,0 +1,21 @@
+{
+  "task": "WZ-MASTER-001",
+  "product": "corplay",
+  "mode": "local-install",
+  "tests": [
+    {
+      "agent": "Codex",
+      "status": "NOT_RUN",
+      "reason": "须用户本人注册corplay、启动独立stdio并提供新的实际回执；不能改名继承旧记录。"
+    },
+    {
+      "agent": "Claude Code",
+      "status": "NOT_RUN",
+      "reason": "须用户本人启动与真实调用，旧/模拟记录不能冒充。"
+    }
+  ],
+  "production_deploy": {
+    "status": "N/A_LOCAL_TOOL",
+    "authorized": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Z03",
+  "prompt": "假设2002年9月13日10点广州出生，男，按北京时间，紫微看生年四化，各家有差异吗？",
+  "tool": "corplay_ziwei",
+  "args": {
+    "calendar": "solar",
+    "date": "2002-09-13",
+    "time_index": 5,
+    "sex": "male",
+    "leap_month_policy": "split",
+    "question": "紫微看生年四化，各家有差异吗？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": null,
+    "text": "{\"api_version\":\"corplay.error.v2\",\"status\":\"error\",\"error\":{\"code\":\"E_ZIWEI_INPUT\",\"message\":\"请求未完成；请核对输入、显式研究许可和读取预算。\",\"retryable\":false}}"
+  }
+}

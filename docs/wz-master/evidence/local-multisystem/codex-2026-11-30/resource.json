@@ -1,0 +1,49 @@
+{
+  "node": "v22.23.5",
+  "platform": "darwin",
+  "arch": "arm64",
+  "measured": [
+    {
+      "tool": "corplay_paipan",
+      "cold_process_ms": 138.4,
+      "warm_median_ms": 1.9,
+      "stdout_bytes": 15930
+    },
+    {
+      "tool": "corplay_report",
+      "cold_process_ms": 171.9,
+      "warm_median_ms": 6.9,
+      "stdout_bytes": 4024
+    },
+    {
+      "tool": "corplay_knowledge",
+      "cold_process_ms": 136.5,
+      "warm_median_ms": 0.7,
+      "stdout_bytes": 1308
+    },
+    {
+      "tool": "corplay_divination",
+      "cold_process_ms": 66.3,
+      "warm_median_ms": 0,
+      "stdout_bytes": 1955
+    },
+    {
+      "tool": "corplay_ziwei",
+      "cold_process_ms": 144.1,
+      "warm_median_ms": 26.2,
+      "stdout_bytes": 4983
+    }
+  ],
+  "concurrent": {
+    "loopback_requests": 4,
+    "total_ms": 35.3,
+    "status": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "identical_facts": true
+  },
+  "rss_mib": 139
+}

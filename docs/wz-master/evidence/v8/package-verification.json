@@ -1,0 +1,60 @@
+[
+  {
+    "archive_sha256": "3a23030362d624701c2dbbf3c66454dc46fbb7e7fd57fd82e293b8d99ea00b3d",
+    "archive_bytes": 763031,
+    "zip_sha256": "ada286d8470e81f28b69c340cd91c61a36b341a2d6b088ccca05e74d3c4c42ac",
+    "source": {
+      "schema_version": 1,
+      "source_commit": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+      "source_tree": "62a9ffb1705ca0a1ad5ea3c8ed6f7176d23b17ce",
+      "product_name": "corplay",
+      "product_version": "3.0.0",
+      "engine_version": "1.3.6",
+      "archive_format": "canonical-pax-ustar-gzip-v1",
+      "node_required": ">=22",
+      "build_node": "v22.23.5",
+      "build_zlib": "1.3.1-e00f703"
+    },
+    "portable": {
+      "os": "linux",
+      "arch": "x64",
+      "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+      "four_tools_called_via_cli_and_mcp": true,
+      "actual_agent_clients": 0
+    },
+    "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+    "files": 100,
+    "bytes": 3008643,
+    "all_file_sums_verified": true
+  },
+  {
+    "archive_sha256": "3a23030362d624701c2dbbf3c66454dc46fbb7e7fd57fd82e293b8d99ea00b3d",
+    "archive_bytes": 763031,
+    "zip_sha256": "0ced0cd2822db8b5a67db47757d3e662f5b085cb27dbc685004aeace845b79ed",
+    "source": {
+      "schema_version": 1,
+      "source_commit": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+      "source_tree": "62a9ffb1705ca0a1ad5ea3c8ed6f7176d23b17ce",
+      "product_name": "corplay",
+      "product_version": "3.0.0",
+      "engine_version": "1.3.6",
+      "archive_format": "canonical-pax-ustar-gzip-v1",
+      "node_required": ">=22",
+      "build_node": "v22.23.5",
+      "build_zlib": "1.3.1-e00f703"
+    },
+    "portable": {
+      "os": "win32",
+      "arch": "x64",
+      "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+      "four_tools_called_via_cli_and_mcp": true,
+      "actual_agent_clients": 0
+    },
+    "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+    "files": 100,
+    "bytes": 3008643,
+    "all_file_sums_verified": true
+  }
+]

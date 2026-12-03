@@ -1,0 +1,252 @@
+{
+  "task": "WZ-MASTER-001",
+  "observed_at": "2026-11-30T01:24:27+08:00",
+  "engine_version": "1.3.6",
+  "repos": {
+    "wenzhen": {
+      "url": "https://github.com/corwong1103-alt/wenzhen",
+      "default_branch": "codex/research-a",
+      "actions_enabled": false,
+      "branches": {
+        "codex/research-a": {
+          "commit": "d734f62fb79138534c7119a407956b60571e45d8",
+          "tree": "bd1fa56b65249f3912b9e94471f975d55b91dd14",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/research-a"
+        },
+        "codex/wz-master-001-coordination": {
+          "commit": "57bd784e1c67b35cea0c00b3b7762618e111a73c",
+          "tree": "213bb57d550854de461c600c337965f40721c9a4",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/wz-master-001-coordination"
+        },
+        "docs/tool-development-latest-handoff": {
+          "commit": "13fe49014d97248d23968f7cf6182715bfcd406c",
+          "tree": "0c0d69a8854210d1c4bba7fe88d8071d0ef3574b",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/tool-development-latest-handoff"
+        },
+        "docs/tool-development-sop-v1": {
+          "commit": "115caeed10d8bc4e97f5d5b018b94b1ad3f65c6f",
+          "tree": "2091edc09cd9ce7af52b70d4463440afc7b2f4da",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/tool-development-sop-v1"
+        },
+        "docs/tool-development-sop-v1.1-master": {
+          "commit": "069faa01278244187db68c7a70a6b76ccf3ae6e1",
+          "tree": "3c42b18afd138a22bd540b21e58a972b3d368c33",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/tool-development-sop-v1.1-master"
+        },
+        "docs/tool-sop-v1.2-user-controlled-handoff": {
+          "commit": "40a29d32837d0142fd4ffdd4ac9e7b90501439a0",
+          "tree": "bd1fa56b65249f3912b9e94471f975d55b91dd14",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/tool-sop-v1.2-user-controlled-handoff"
+        },
+        "dsh/research-v2": {
+          "commit": "4eb70068bc161b933556b79e538e86eb3bccb519",
+          "tree": "3764b92c8d951d45ae2d688b7f969c206ed301d0",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/dsh/research-v2"
+        },
+        "fix/wenzhen-20261112-research-ci": {
+          "commit": "87c3ac2dc9e4b6216a51487181ec71f6dc1bd34f",
+          "tree": "7b21043b169b62e6948e99a8701669be31af4d6d",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/fix/wenzhen-20261112-research-ci"
+        }
+      },
+      "tags": {},
+      "open_pulls": [
+        {
+          "number": 9,
+          "head": "57bd784e1c67b35cea0c00b3b7762618e111a73c",
+          "base": "d734f62fb79138534c7119a407956b60571e45d8"
+        }
+      ]
+    },
+    "bazi-offline": {
+      "url": "https://github.com/corwong1103-alt/bazi-offline",
+      "default_branch": "main",
+      "actions_enabled": false,
+      "branches": {
+        "archive/codex-local-20261113": {
+          "commit": "51dde58b826d6c759679432b90fd31e80e186763",
+          "tree": "5a958dfcdaf4d07de12c529da5db35c16fba277a",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/archive/codex-local-20261113"
+        },
+        "codex/corplay-candidate-2.0.0-59ca47d2": {
+          "commit": "59ca47d2761110a131fcd35c471a89171cd4367b",
+          "tree": "cd700d405752619f43d26b1f9877fb0e1c70d654",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/corplay-candidate-2.0.0-59ca47d2"
+        },
+        "codex/corplay-candidate-2.0.0-63f3b4d5": {
+          "commit": "63f3b4d5b13f81c94b215573d371f6103de68e1f",
+          "tree": "c65c5f3a447de25f47105e4343ff83e0ac87a78b",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/corplay-candidate-2.0.0-63f3b4d5"
+        },
+        "codex/corplay-v8-3.0.0-final-source": {
+          "commit": "5c51f65717259b68957454ebe913c72879058348",
+          "tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/corplay-v8-3.0.0-final-source"
+        },
+        "codex/corplay-v8-3.0.0-source": {
+          "commit": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+          "tree": "62a9ffb1705ca0a1ad5ea3c8ed6f7176d23b17ce",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/corplay-v8-3.0.0-source"
+        },
+        "codex/wz-candidate-1.3.6-275efcd7": {
+          "commit": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+          "tree": "961ef25d0ac9b85e956a7080c003bcdef0cc0050",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/wz-candidate-1.3.6-275efcd7"
+        },
+        "codex/wz-master-001": {
+          "commit": "5717afa29ed13eb000615454ae5492231b8789f2",
+          "tree": "89f2beb1212b6aeea2a50d28c13549ba09a65a53",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/codex/wz-master-001"
+        },
+        "docs/acceptance-standard": {
+          "commit": "b7c5b00b71372077afb984674dd56dab6fd207ea",
+          "tree": "155306984129dffb71d0a689d01502c503db781c",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/acceptance-standard"
+        },
+        "docs/audit-handoff": {
+          "commit": "027e7a6b672ca03f576dc0b45bbacf1636ef8890",
+          "tree": "1d428548cebe1218c874dcbb27becb8f3207abbe",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/audit-handoff"
+        },
+        "dsh/wenzhen-parity": {
+          "commit": "33fadb59cf5fc7faa881dda5823fbbafbbab0d60",
+          "tree": "5a63e285ad67f9b2870f52f0b7d22ff655356042",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/dsh/wenzhen-parity"
+        },
+        "feat/wenzhen-agent-tool-v1": {
+          "commit": "aa2dd758e009a204aa4150130e72a51c83e9a13b",
+          "tree": "e9de39eae7bc05ad9ffa0a6ed95e49d1709c2299",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/feat/wenzhen-agent-tool-v1"
+        },
+        "fix/wenzhen-20261112-engine-gates": {
+          "commit": "291baf78b2aac3dc9be43fcccc3eb23624cd142f",
+          "tree": "cd6d9bb89f444802298f51447317f9e3949c3999",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/fix/wenzhen-20261112-engine-gates"
+        },
+        "fix/wenzhen-minggong-jiaoyun": {
+          "commit": "6147f11e714017c079a797a04a23ecfa83c23921",
+          "tree": "50f137bac512bddf3691f1345b1fe9430e65c910",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/fix/wenzhen-minggong-jiaoyun"
+        },
+        "main": {
+          "commit": "2a16d4422ca7fbede337b1331890e92739e6975b",
+          "tree": "20314f8df5a486d3ced407dc75a196c96933e3cc",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/main"
+        }
+      },
+      "tags": {
+        "refs/tags/v1.1.0": "3561cecdb65083389b68d6f39ecfa11442ad3efa",
+        "refs/tags/v1.1.0^{}": "3e4cc534c384fb212d20c0b92233ce4600f411c9",
+        "refs/tags/v1.2.0": "23e57e6216f1205861aedee67c9ae2d29214552b",
+        "refs/tags/v1.2.0^{}": "cc5a2c8262bca4c199da9efb10423ff909757f9f",
+        "refs/tags/v1.2.1": "a0242364afed823e47bc8fa87b0cfbfa51ba76f1",
+        "refs/tags/v1.2.1^{}": "6ae8cc92a8ab984db012ada433f94b6e5d35c00f",
+        "refs/tags/v1.3.0": "7c2504d6aa01de46693e5e2208244c6b8b89b91a",
+        "refs/tags/v1.3.0^{}": "e53d28bbd34766173d5f7e833aed43f83edd7b74"
+      },
+      "open_pulls": [
+        {
+          "number": 7,
+          "head": "5717afa29ed13eb000615454ae5492231b8789f2",
+          "base": "fd3e48caf800ecd71938d5b1dba80dfa0e84d4cd"
+        }
+      ]
+    },
+    "bazi-knowledge-base": {
+      "url": "https://github.com/corwong1103-alt/bazi-knowledge-base",
+      "default_branch": "main",
+      "actions_enabled": false,
+      "branches": {
+        "dsh/wenzhen-classics-and-facts": {
+          "commit": "ce6d3efe4709f871eddc949aeb4b3b940504b7f5",
+          "tree": "a42e0a4bc14420345a33814911ff0e0063671e24",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/dsh/wenzhen-classics-and-facts"
+        },
+        "fix/wenzhen-20261112-kb-tests": {
+          "commit": "31affcc28cf68cfc3dbebf5f78a0fbb84318481f",
+          "tree": "48651b60964fadbb1dc20ba27efafc8d7175653f",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/fix/wenzhen-20261112-kb-tests"
+        },
+        "main": {
+          "commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+          "tree": "48651b60964fadbb1dc20ba27efafc8d7175653f",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/main"
+        }
+      },
+      "tags": {
+        "refs/tags/ocr-work-2026-08-13": "afd898aed78c49e7593dd7a0b6dbf60e87a53b9d",
+        "refs/tags/p1-p4-2026-08-07": "f20d66c43f511e180ba2dfc4464559dc9c8e4144"
+      },
+      "open_pulls": []
+    },
+    "wenzhen-classics-corpus": {
+      "url": "https://github.com/corwong1103-alt/wenzhen-classics-corpus",
+      "default_branch": "main",
+      "actions_enabled": false,
+      "branches": {
+        "fix/wenzhen-20261112-corpus-ci": {
+          "commit": "e48a88ea0285b4ff201a98fb5fddaf29fb8f1869",
+          "tree": "ac3f72a25540ab7adac37d8da3937ceac1f72a3b",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/fix/wenzhen-20261112-corpus-ci"
+        },
+        "main": {
+          "commit": "8aa712eefee69d635533bde233618cb8a938cad6",
+          "tree": "ac3f72a25540ab7adac37d8da3937ceac1f72a3b",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/main"
+        }
+      },
+      "tags": {},
+      "open_pulls": []
+    },
+    "corplay-bazi-test": {
+      "url": "https://github.com/corwong1103-alt/corplay-bazi-test",
+      "default_branch": "main",
+      "actions_enabled": false,
+      "branches": {
+        "docs/session-report-20261127": {
+          "commit": "ddc0a3e2993cae3e94f0280efe0b31fa4f9a6d0a",
+          "tree": "b6d35e8db81544b31ed72fb82d7063a2b48cccd0",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/docs/session-report-20261127"
+        },
+        "main": {
+          "commit": "911519418c513edefd5c5be38ce855baebf1b688",
+          "tree": "403c98afbe35c5b4e0d0cd402eeea66140f2cd1c",
+          "backup_ref": "refs/heads/backup/pre-corplay-local-v9-20261130-0124/main"
+        }
+      },
+      "tags": {},
+      "open_pulls": [
+        {
+          "number": 1,
+          "head": "ddc0a3e2993cae3e94f0280efe0b31fa4f9a6d0a",
+          "base": "911519418c513edefd5c5be38ce855baebf1b688"
+        }
+      ]
+    }
+  },
+  "candidates": {
+    "installed_corplay_2": {
+      "commit": "218996158ecd137409c9b01539b41ae14c7c9950",
+      "tree": "fc99f03341897f55ee8a7ce2c3f88e4ead9476e6",
+      "backup_ref": "refs/tags/backup/pre-corplay-local-v9-20261130-0124/218996158ecd137409c9b01539b41ae14c7c9950",
+      "package_sha256": "49d8e08238b553919e111859f2048c3c8c4ccf8d8f0d2a70166e9226b19304ec"
+    },
+    "frozen_v8": {
+      "commit": "5c51f65717259b68957454ebe913c72879058348",
+      "tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+      "backup_ref": "refs/tags/backup/pre-corplay-local-v9-20261130-0124/5c51f65717259b68957454ebe913c72879058348",
+      "package_sha256": "fa4b13803a9afc8b7a405c775345a55212707376f5fc210b352bcad156a144db"
+    }
+  },
+  "rollback": {
+    "node": "26.0.0",
+    "platform": "macOS arm64",
+    "fixture_ids": [
+      "synthetic-2020-male-001",
+      "synthetic-2020-male-002"
+    ],
+    "status": "PASS_SCOPED",
+    "comparison": "facts identical across the two restored sources and the installed CLI"
+  },
+  "latest_session_report": "ddc0a3e2993cae3e94f0280efe0b31fa4f9a6d0a"
+}

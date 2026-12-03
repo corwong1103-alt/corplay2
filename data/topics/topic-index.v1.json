@@ -1,0 +1,1473 @@
+{
+ "meta": {
+  "version": "topic-index-v1",
+  "date": "2026-12-02",
+  "source": "agents drafts (topics-bazi/topics-shushu), independently校验",
+  "note": "内容级主题段落索引；每条 quote 逐字来自底本"
+ },
+ "topics": [
+  {
+   "topic": "十神分类",
+   "keywords": [
+    "十神",
+    "正官",
+    "七杀",
+    "食神"
+   ],
+   "entries": [
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#49",
+     "quote": "一曰官，分之阴阳，曰官、曰杀，甲乙见庚辛也；二曰财，分之阴阳，曰正财、偏财，甲乙见戊己也",
+     "keywords": [
+      "正财",
+      "食神",
+      "伤官",
+      "阳刃"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#272",
+     "quote": "夫偏官者，盖甲木见庚金之类；阳见阳，阴见阴，乃谓之偏官",
+     "keywords": [
+      "偏官",
+      "甲木",
+      "庚金"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#235",
+     "quote": "何谓之偏财？盖阳见阳财，阴见阴财也。然而偏财者，乃众人之财也",
+     "keywords": [
+      "偏财",
+      "姊妹",
+      "官星"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#447",
+     "quote": "身弱而伤官旺者，见印而可见官：身旺而伤官旺者，见财而不见官",
+     "keywords": [
+      "伤官",
+      "印",
+      "财"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#280",
+     "quote": "大抵偏官七杀，最喜身旺、有制伏为妙。元有制伏，可行杀旺之方",
+     "keywords": [
+      "偏官",
+      "七杀",
+      "身旺"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六亲",
+   "keywords": [
+    "六亲",
+    "父母",
+    "兄弟",
+    "妻财"
+   ],
+   "entries": [
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#452",
+     "quote": "正印正母；偏印偏母及祖父也；偏财是父，乃母之夫星也，亦为偏妻",
+     "keywords": [
+      "正印",
+      "偏财",
+      "七杀"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#456",
+     "quote": "且如六亲受剋何如？印綬见财，剋母及祖母也；见比劫阳刃，剋妻妾及父也",
+     "keywords": [
+      "六亲",
+      "印綬",
+      "阳刃"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#599",
+     "quote": "任氏曰：父母者，生身之根本，是以岁月所关，知其与替之不一，可谓正理不易之法也",
+     "keywords": [
+      "父母",
+      "财印"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#2376",
+     "quote": "父以偏财论母以印绶论无伤则少年无妨害假庚日用甲为父",
+     "keywords": [
+      "偏财",
+      "印绶"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "婚姻",
+   "keywords": [
+    "婚姻",
+    "夫妻",
+    "女命",
+    "妻财"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#579",
+     "quote": "如喜神即是财神，其妻美而且富贵；喜神与财神不相妒忌亦好",
+     "keywords": [
+      "喜神",
+      "财神",
+      "妻"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#668",
+     "quote": "任氏曰：女命者，先观夫星之盛衰，则知其贵同也",
+     "keywords": [
+      "女命",
+      "夫星",
+      "格局"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#2200",
+     "quote": "或问妇人何利利在夫星夫利其妇必利夫困其妇必困",
+     "keywords": [
+      "夫星",
+      "妇人"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#2372",
+     "quote": "正财妻偏财妾也且如甲日生用己为正财即为正妻",
+     "keywords": [
+      "正财",
+      "偏财",
+      "正妻"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "子嗣",
+   "keywords": [
+    "子嗣",
+    "子女",
+    "子息",
+    "嗣"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#586",
+     "quote": "原注：大率依官看子。如喜神即是官星，其子贤俊",
+     "keywords": [
+      "官星",
+      "喜神"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#594",
+     "quote": "由此数造观之，食神伤官为子也明矣。凡子息之有无",
+     "keywords": [
+      "食神",
+      "伤官",
+      "子息"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#2374",
+     "quote": "子嗣者即官星也官星得令八字无伤官冲尅加之日主自坐旺乡便子孝送终",
+     "keywords": [
+      "子嗣",
+      "官星",
+      "伤官"
+     ]
+    },
+    {
+     "book": "qiongtong",
+     "id": "qiongtong#论乙生申月",
+     "quote": "其余以金为妻。妻必贤美。以水为子，子必克肖",
+     "keywords": [
+      "为子",
+      "为妻",
+      "刑冲"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "疾病",
+   "keywords": [
+    "疾病",
+    "五脏",
+    "脏腑",
+    "病"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#971",
+     "quote": "忌木而入土则脾病，忌火而入金则肺病，忌土而入水则肾病",
+     "keywords": [
+      "五脏",
+      "脾病",
+      "肺病"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#966",
+     "quote": "任氏曰：血气乱者，五行悖而不顺之谓也。五行论水为血",
+     "keywords": [
+      "血气",
+      "五行",
+      "疾病"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#2157",
+     "quote": "夫疾病皆因五行不和即人身五脏不和也葢五行通于五脏六腑通于九窍",
+     "keywords": [
+      "疾病",
+      "五脏",
+      "五行"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#993",
+     "quote": "原注：凡此皆五行不和之病，而知其病，知其人，则可以断其吉凶",
+     "keywords": [
+      "五行",
+      "吉凶",
+      "病"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "神煞",
+   "keywords": [
+    "神煞",
+    "贵人",
+    "羊刃",
+    "咸池"
+   ],
+   "entries": [
+    {
+     "book": "sanming",
+     "id": "sanming#730",
+     "quote": "神煞古有百二十名其说穿凿支离造化恐不如是",
+     "keywords": [
+      "神煞",
+      "造化"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#589",
+     "quote": "又曰天乙贵三命中最吉之神若人遇之则荣功名早达官禄亦易进",
+     "keywords": [
+      "天乙贵",
+      "功名"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#65",
+     "quote": "加以勾绞、空亡、咸池、宅墓、病符、死符、白虎、阳刃诸杀併临，祸患百出",
+     "keywords": [
+      "空亡",
+      "咸池",
+      "阳刃"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#716",
+     "quote": "有见不见之形，无时不有；神煞相绊，轻重较量",
+     "keywords": [
+      "神煞",
+      "轻重"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "纳音",
+   "keywords": [
+    "纳音",
+    "六十甲子",
+    "纳音取象"
+   ],
+   "entries": [
+    {
+     "book": "sanming",
+     "id": "sanming#32",
+     "quote": "尝观笔谈论六十甲子纳音本六十律旋相为宫法也",
+     "keywords": [
+      "纳音",
+      "六十甲子",
+      "五音"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#43",
+     "quote": "以干为禄定贵贱以支为命定脩短以纳音为身察盛衰",
+     "keywords": [
+      "纳音",
+      "贵贱",
+      "盛衰"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#98",
+     "quote": "右件六十甲子盛大者忌变为小弱小弱者欲变为盛大也",
+     "keywords": [
+      "六十甲子",
+      "纳音"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#99",
+     "quote": "甲子从革之金其气散得戊申土癸巳水相之则吉",
+     "keywords": [
+      "甲子",
+      "从革"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "大运",
+   "keywords": [
+    "大运",
+    "行运",
+    "运途"
+   ],
+   "entries": [
+    {
+     "book": "sanming",
+     "id": "sanming#368",
+     "quote": "又曰凡大运行有益处为吉泰之运亦不能常为福须太嵗行年更于生旺和合方可发福",
+     "keywords": [
+      "大运",
+      "太嵗",
+      "生旺"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#375",
+     "quote": "月之用神则知其格故谓交运如同换木命有根苗花实正此意也",
+     "keywords": [
+      "交运",
+      "用神",
+      "月令"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#1084",
+     "quote": "任氏曰：富贵虽定乎格局，穷通实系乎运途，所命好不好运也",
+     "keywords": [
+      "格局",
+      "运途"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#1086",
+     "quote": "何谓盖头？如喜木运而遇庚寅辛卯，喜火运而遇壬午癸巳",
+     "keywords": [
+      "盖头",
+      "木运"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "流年",
+   "keywords": [
+    "流年",
+    "太岁",
+    "岁运"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#1089",
+     "quote": "太岁管一年否泰，如所遇之人，故以天干为重",
+     "keywords": [
+      "太岁",
+      "天干",
+      "岁运"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#1095",
+     "quote": "原注：如丙运庚年，谓之运伐岁。若日主喜庚",
+     "keywords": [
+      "运伐岁",
+      "日主"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#384",
+     "quote": "又曰大运不宜与太嵗相尅相冲尢忌运尅嵗与日犯同",
+     "keywords": [
+      "大运",
+      "太嵗"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#382",
+     "quote": "夫太嵗者年中天子一嵗诸神煞之尊綂正方位廽送六气迁运四时以成嵗功",
+     "keywords": [
+      "太嵗",
+      "神煞",
+      "流年"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "格局",
+   "keywords": [
+    "格局",
+    "成格",
+    "月令",
+    "提纲"
+   ],
+   "entries": [
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#965",
+     "quote": "子平之法，以日为主；先看提纲为重，次用年日时支，合成格局",
+     "keywords": [
+      "提纲",
+      "格局",
+      "月令"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#309",
+     "quote": "原注：自形象气局之外，而格为最。格之真者，月支之神，透于天干也",
+     "keywords": [
+      "格",
+      "月支",
+      "天干"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#316",
+     "quote": "由此数造观之，格局不可执一论也，不拘财官印绶等格",
+     "keywords": [
+      "格局",
+      "财官印绶"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#5132",
+     "quote": "运有生有去为福有助有剥为祸亦有用年日时支合成格局者然皆以月令为用",
+     "keywords": [
+      "格局",
+      "月令",
+      "日干"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "用神",
+   "keywords": [
+    "用神",
+    "体用",
+    "喜用"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#333",
+     "quote": "命中只有喜用两字，用神者，日主所喜，始终依赖之神也",
+     "keywords": [
+      "用神",
+      "喜神",
+      "闲神"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#329",
+     "quote": "日主为体者，日主旺，印绶多，必要财星为用",
+     "keywords": [
+      "日主",
+      "财星",
+      "用神"
+     ]
+    },
+    {
+     "book": "qiongtong",
+     "id": "qiongtong#论壬生子月",
+     "quote": "盖用子中癸水为宫，号曰用神得地，亦主荣华",
+     "keywords": [
+      "用神",
+      "癸水"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#260",
+     "quote": "日时多寒偏爱丙丁之乡盖用神之喜忌最当分晓不可毫髪误也",
+     "keywords": [
+      "用神",
+      "寒",
+      "丙丁"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "调候",
+   "keywords": [
+    "调候",
+    "寒暖",
+    "燥湿"
+   ],
+   "entries": [
+    {
+     "book": "qiongtong",
+     "id": "qiongtong#论乙生寅月",
+     "quote": "必须用丙，因天气尤有余寒，非丙不暖，虽有癸水，恐凝寒气",
+     "keywords": [
+      "丙",
+      "余寒",
+      "癸水"
+     ]
+    },
+    {
+     "book": "qiongtong",
+     "id": "qiongtong#论庚生寅月",
+     "quote": "正月庚金，木旺之际，有土皆死，不能生金，且金之寒气未除，先用丙暖庚性",
+     "keywords": [
+      "庚金",
+      "寒气",
+      "丙"
+     ]
+    },
+    {
+     "book": "qiongtong",
+     "id": "qiongtong#论甲生酉月",
+     "quote": "木囚金旺。丁火为先，次用丙火，庚金再次。一丁一庚，科甲定显",
+     "keywords": [
+      "丁火",
+      "丙火",
+      "庚金"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#529",
+     "quote": "原注：阴支为寒，阳支为暖；西北为寒，东南为暖",
+     "keywords": [
+      "寒",
+      "暖",
+      "阴支"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#537",
+     "quote": "原注：过于湿者，滞而无成；过于燥者，烈而有祸",
+     "keywords": [
+      "湿",
+      "燥",
+      "偏枯"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "通根",
+   "keywords": [
+    "通根",
+    "得地",
+    "根"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#176",
+     "quote": "干通根于支，支逢生扶，则干之根坚，支逢冲克，则干之根拔矣",
+     "keywords": [
+      "通根",
+      "天覆地载",
+      "根"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#189",
+     "quote": "皆宜天覆地载，不论有根无根，皆要循其气序",
+     "keywords": [
+      "天覆地载",
+      "有根",
+      "气序"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#244",
+     "quote": "又曰戊土深厚其象如城墙要生季月更求支下通根方能振河海而不泄",
+     "keywords": [
+      "戊土",
+      "通根",
+      "生季月"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#247",
+     "quote": "若坐禄通根卽身旺之地纵加厚土亦不能汨没所以非阳金比也",
+     "keywords": [
+      "通根",
+      "身旺",
+      "辛金"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "旺衰",
+   "keywords": [
+    "旺衰",
+    "旺",
+    "衰",
+    "中和"
+   ],
+   "entries": [
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#356",
+     "quote": "原注：旺则宜泄宜伤，衰则喜帮喜助，子平之理也",
+     "keywords": [
+      "旺",
+      "衰",
+      "子平"
+     ]
+    },
+    {
+     "book": "ditiansui",
+     "id": "ditiansui#358",
+     "quote": "火旺极者而似土，喜木之克也。土太旺者而似木，喜金之克也",
+     "keywords": [
+      "旺极",
+      "五行"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#346",
+     "quote": "如生旺太过宜乎制伏死絶不及宜乎生扶妙在识其通变",
+     "keywords": [
+      "生旺",
+      "制伏",
+      "通变"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#51",
+     "quote": "以日为主，大要看日加临于甚度，或身旺？或身弱？",
+     "keywords": [
+      "身旺",
+      "身弱"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "空亡",
+   "keywords": [
+    "空亡",
+    "旬空"
+   ],
+   "entries": [
+    {
+     "book": "sanming",
+     "id": "sanming#693",
+     "quote": "是以大人之命要有虚中之徳空亡自旺有用乃大声大应之器",
+     "keywords": [
+      "空亡",
+      "虚中"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#700",
+     "quote": "又曰人命空亡本不好若运冲刑反为虚煞士人遇之飞声走誉",
+     "keywords": [
+      "空亡",
+      "冲刑"
+     ]
+    },
+    {
+     "book": "sanming",
+     "id": "sanming#701",
+     "quote": "有截路空亡正如人在途遇水不能前进不可以济",
+     "keywords": [
+      "空亡",
+      "截路"
+     ]
+    },
+    {
+     "book": "yuanhai",
+     "id": "yuanhai#219",
+     "quote": "若或四柱相生，别带贵格，不值空亡；又行旺运",
+     "keywords": [
+      "四柱",
+      "空亡",
+      "贵格"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "梅花体用",
+   "keywords": [
+    "体用",
+    "体卦",
+    "用卦",
+    "动静"
+   ],
+   "entries": [
+    {
+     "book": "meihua",
+     "id": "meihua#539",
+     "quote": "体用即动静之说。体为主，用为事。应用生及比和，则吉；体生用及克体，则不吉。",
+     "keywords": [
+      "体用",
+      "体为主",
+      "用为事"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#551",
+     "quote": "大抵体用之说，体卦为主，用卦为事，互卦为事之中间，刻应变卦为事之终。",
+     "keywords": [
+      "体卦",
+      "用卦",
+      "互卦",
+      "变卦"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#552",
+     "quote": "体为己身之兆，用为应事之端。体宜受用卦之生，用宜见卦体之克。体盛则吉，体衰则凶。",
+     "keywords": [
+      "体用",
+      "生克",
+      "主宾"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#553",
+     "quote": "体用之间，比和则吉，互乃中间之应，变乃末后之期。",
+     "keywords": [
+      "体用",
+      "比和",
+      "用克体"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "梅花互变",
+   "keywords": [
+    "互卦",
+    "变卦",
+    "体用互变"
+   ],
+   "entries": [
+    {
+     "book": "meihua",
+     "id": "meihua#175",
+     "quote": "互卦以重卦去了初爻及第六爻，以中间四爻分作两卦，看得何卦。",
+     "keywords": [
+      "互卦",
+      "重卦",
+      "爻"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#794",
+     "quote": "大凡占卜，以体为其主，互用变皆为应。卦用最紧，互次之，变卦又次之。",
+     "keywords": [
+      "互用变",
+      "互卦",
+      "变卦"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#796",
+     "quote": "大凡占卦，变卦克体，事于末后，必有不吉。变生体及比和，则事事临终有吉利。",
+     "keywords": [
+      "变卦",
+      "克体",
+      "比和"
+     ]
+    },
+    {
+     "book": "meihua",
+     "id": "meihua#791",
+     "quote": "如生体是用卦，则事即成。生体是互卦，则渐成。生体是变卦，则稍迟耳。",
+     "keywords": [
+      "用卦",
+      "互卦",
+      "变卦"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六爻用神",
+   "keywords": [
+    "用神",
+    "元神",
+    "忌神"
+   ],
+   "entries": [
+    {
+     "book": "zengshan",
+     "id": "zengshan#416",
+     "quote": "要知何以谓之用神者，自占吉凶用此世爻为主，不说世爻而曰用神，占父母以父母爻为用神。",
+     "keywords": [
+      "用神",
+      "世爻",
+      "月建"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#423",
+     "quote": "生用神之神旺相者则以吉断，克用神之神旺相者可以凶推。",
+     "keywords": [
+      "用神",
+      "旺相",
+      "休囚"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#519",
+     "quote": "元神虽生用神，须要旺相，方可生得用神。元神能生用神者有五",
+     "keywords": [
+      "元神",
+      "用神",
+      "旺相"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#924",
+     "quote": "用神宜旺，不可指定旺于四时，但得用神临日月、或遇日月动爻变爻生扶、或用爻遇长生逢帝旺，皆谓之旺。",
+     "keywords": [
+      "用神",
+      "日月",
+      "长生"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六爻世应",
+   "keywords": [
+    "世爻",
+    "应爻",
+    "世应"
+   ],
+   "entries": [
+    {
+     "book": "zengshan",
+     "id": "zengshan#414",
+     "quote": "自占吉凶者以世爻为用神，此卦世临戌土，即以此戌土自己之身。宜于旺相，最怕休囚。",
+     "keywords": [
+      "世爻",
+      "用神",
+      "旺相"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#430",
+     "quote": "占他人者以应爻为用神，此卦用临辰土，欲其吉者宜四处相生，欲其衰者宜四处冲克。",
+     "keywords": [
+      "应爻",
+      "用神",
+      "父母"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#754",
+     "quote": "彼此之形，必以世应为主，如何不言世应？余曰：若无内外合局者，须看世应",
+     "keywords": [
+      "世应",
+      "内外",
+      "六冲"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#444",
+     "quote": "从全图内找出泽天夬卦，照样装出世应、五行、六亲然后再看动爻。",
+     "keywords": [
+      "世应",
+      "六亲",
+      "动爻"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六爻应期",
+   "keywords": [
+    "应期",
+    "出空",
+    "实破"
+   ],
+   "entries": [
+    {
+     "book": "zengshan",
+     "id": "zengshan#1320",
+     "quote": "事之成败，由乎用神；应期迟速，亦由乎用神；独发独静，古有验之，余试亦有验也",
+     "keywords": [
+      "应期",
+      "用神",
+      "独发"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#1594",
+     "quote": "用神静者逢冲之日遭害；用神动者，逢合之日遭伤；用神破者，实破之日而遇；用神空者，出空之日相逢。",
+     "keywords": [
+      "用神",
+      "出空",
+      "实破"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#621",
+     "quote": "待至出空之日则不空也。作忌神者出而为祸，作元神者出而不为福",
+     "keywords": [
+      "出空",
+      "忌神",
+      "元神"
+     ]
+    },
+    {
+     "book": "zengshan",
+     "id": "zengshan#2798",
+     "quote": "墓绝空破，应期章内详之。前应期章宜熟记，各门各类，无不问其应期",
+     "keywords": [
+      "应期",
+      "墓绝空破",
+      "用神"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "奇门八门",
+   "keywords": [
+    "八门",
+    "开休生",
+    "门迫"
+   ],
+   "entries": [
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#45",
+     "quote": "故正北为休门。休于北而对于南，有向明而治之象，景者大也，故正南为景门。",
+     "keywords": [
+      "休门",
+      "景门",
+      "开门"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#259",
+     "quote": "吉门若遇开休生，诸事逢之总情。伤宜捕猎终须获。杜好邀遮及隐形。",
+     "keywords": [
+      "吉门",
+      "开休生",
+      "捕猎"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#34",
+     "quote": "然如捕猎用伤门，逃亡用杜门，吊唁用死门之类，皆当择其得时得地，即为上吉。",
+     "keywords": [
+      "伤门",
+      "杜门",
+      "死门"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#274",
+     "quote": "宫制其门曰：门迫。门制其宫曰：宫迫。门生宫为和，宫生门为义。",
+     "keywords": [
+      "门迫",
+      "宫迫",
+      "吉门"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "奇门九星",
+   "keywords": [
+    "九星",
+    "直符",
+    "旺相休囚"
+   ],
+   "entries": [
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#132",
+     "quote": "九星蓬水、英火、冲辅木、任芮禽土、柱心金，皆以我生之月为旺，我同之月为相",
+     "keywords": [
+      "九星",
+      "旺相",
+      "休囚"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#267",
+     "quote": "要识九星配五行，各随八卦考羲经，坎蓬星水离英火，中宫坤艮土为营，干兑为金震巽木，旺相休囚看重轻",
+     "keywords": [
+      "九星",
+      "五行",
+      "八卦"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#288",
+     "quote": "直符者；乃是本旬甲得的九星，随时干转。直使者；乃是八门所得之门为直使。",
+     "keywords": [
+      "直符",
+      "九星",
+      "直使"
+     ]
+    },
+    {
+     "book": "qimen-baojian",
+     "id": "qimen-baojian#75",
+     "quote": "使九星可入中宫，禽芮亦不并混，不知直使仅有八门，又将何法以分九宫乎",
+     "keywords": [
+      "九星",
+      "中宫",
+      "九宫"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六壬四课",
+   "keywords": [
+    "四课",
+    "日辰",
+    "发用"
+   ],
+   "entries": [
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1791",
+     "quote": "日主外兮辰主内，四课各就日辰推日上两课发用主外事",
+     "keywords": [
+      "四课",
+      "日辰",
+      "发用"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#3303",
+     "quote": "四课之中一克下，卦名元首是其格。臣忠子孝皆从类",
+     "keywords": [
+      "四课",
+      "元首",
+      "上克下"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#3452",
+     "quote": "四课之中有二上克下，分见机察微也。假令正月己丑日卯时占事，系二上克下",
+     "keywords": [
+      "四课",
+      "上克下",
+      "初传"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#3462",
+     "quote": "凡课无克，取日干与四课上神相克者为用，曰遥克课。",
+     "keywords": [
+      "四课",
+      "日干",
+      "遥克"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六壬三传",
+   "keywords": [
+    "三传",
+    "初传",
+    "中传",
+    "末传"
+   ],
+   "entries": [
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#15",
+     "quote": "取课先从下贼呼，如无下贼上克初。初传之上名中次，中上加临是末居。",
+     "keywords": [
+      "初传",
+      "末居",
+      "三传"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#5932",
+     "quote": "论三传初中末，即事有创始，在成终，方为始终有全。",
+     "keywords": [
+      "三传",
+      "初中末",
+      "行年"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#5929",
+     "quote": "中末克初无不利，始往克末忧害身。三传相生万事成，若或相克为鬼贼。",
+     "keywords": [
+      "三传",
+      "相生",
+      "鬼贼"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1691",
+     "quote": "占行人以虎为准，初传立至，中传在途，末传失约未来。",
+     "keywords": [
+      "初传",
+      "中传",
+      "末传"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "六壬天乙",
+   "keywords": [
+    "天乙",
+    "贵人",
+    "顺治"
+   ],
+   "entries": [
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1500",
+     "quote": "十二天将天乙贵人为主居中，前有五位：一蛇、二雀、三合、四勾、五龙",
+     "keywords": [
+      "天乙",
+      "贵人",
+      "天将"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1527",
+     "quote": "天乙居中，后六前五。在子也解息，必嘱事于仆童。在丑也升堂，宜投书于公府。",
+     "keywords": [
+      "天乙",
+      "后六前五",
+      "升堂"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1512",
+     "quote": "顺治谓在天门之前，地戸之后；逆治谓在地户之前，天门之后。贵人顺逆，为吉凶之分。",
+     "keywords": [
+      "顺治",
+      "逆治",
+      "贵人"
+     ]
+    },
+    {
+     "book": "liuren-daquan",
+     "id": "liuren-daquan#1310",
+     "quote": "此贵神昼顺行，夜逆行。不坐辰戌牢狱之地。",
+     "keywords": [
+      "贵神",
+      "昼贵",
+      "夜贵"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "紫微命宫",
+   "keywords": [
+    "命宫",
+    "安命",
+    "星曜"
+   ],
+   "entries": [
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#641",
+     "quote": "大抵人命俱从寅上起正月，顺数至本生月止，又自人生月起子时逆至本生时安命",
+     "keywords": [
+      "安命",
+      "安身",
+      "正月"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1708",
+     "quote": "先看命宫星曜落陷加羊陀火铃空劫化忌守照如何，又看疾厄宫星曜善恶庙旺落陷如何断之。",
+     "keywords": [
+      "命宫",
+      "星曜",
+      "庙旺"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1961",
+     "quote": "凡男女生在寅午戌申子辰六阳时，安命在此六宫者吉。",
+     "keywords": [
+      "安命",
+      "六阳时",
+      "六宫"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1923",
+     "quote": "若安命星躔陷地，又加凶杀化忌，三方又会羊陀火铃空劫，为下格贫贱",
+     "keywords": [
+      "安命",
+      "化忌",
+      "三方"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "紫微星曜",
+   "keywords": [
+    "星曜",
+    "庙旺",
+    "星辰"
+   ],
+   "entries": [
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#272",
+     "quote": "答曰：七殺南斗第六星也，屬火、金。乃斗中之上將，實成敗之孤辰。",
+     "keywords": [
+      "七殺",
+      "南斗",
+      "上將"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#309",
+     "quote": "禄存北斗第三星，真人之宿，主人贵爵，掌人寿基。",
+     "keywords": [
+      "禄存",
+      "北斗",
+      "人寿"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1646",
+     "quote": "如本宫无星曜专看对宫有何星宿主有几子。若善星贵星守子女宫必主其人生子昌盛贵显。",
+     "keywords": [
+      "星曜",
+      "对宫",
+      "子女宫"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1950",
+     "quote": "男命先看身命，次看财帛宫禄迁移，俱要庙旺为吉，落陷聚凶为凶。",
+     "keywords": [
+      "身命",
+      "庙旺",
+      "落陷"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "紫微四化",
+   "keywords": [
+    "化禄",
+    "化权",
+    "化科",
+    "化忌"
+   ],
+   "entries": [
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#319",
+     "quote": "禄为福德之神。守身命官禄之位，科权相逢必作大臣之职。",
+     "keywords": [
+      "科权",
+      "身命",
+      "小限"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#321",
+     "quote": "权星掌判生杀之神。守身命科禄相逢出将入相。",
+     "keywords": [
+      "权星",
+      "科禄",
+      "身命"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#323",
+     "quote": "科星上界应试，主掌文墨之星。守身命权禄相逢宰臣之贵。",
+     "keywords": [
+      "科星",
+      "权禄",
+      "文墨"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#325",
+     "quote": "忌为多管之神。守身命一生不顺，小限逢之一年不足，大限十年悔吝。",
+     "keywords": [
+      "小限",
+      "大限",
+      "身命"
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "紫微运限",
+   "keywords": [
+    "大限",
+    "小限",
+    "太岁",
+    "流年"
+   ],
+   "entries": [
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1972",
+     "quote": "须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。",
+     "keywords": [
+      "大限",
+      "小限",
+      "太岁"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1575",
+     "quote": "小限逢之一年不足，大限相遇十年悔吝，二限并太岁交临，断然蹭蹬",
+     "keywords": [
+      "小限",
+      "大限",
+      "太岁"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#289",
+     "quote": "命逢流年昌曲，为科名科甲。大小二限逢之，三合拱照太阳，又照流年禄",
+     "keywords": [
+      "流年",
+      "二限",
+      "三合"
+     ]
+    },
+    {
+     "book": "ziwei-quanshu",
+     "id": "ziwei-quanshu#1978",
+     "quote": "凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。",
+     "keywords": [
+      "太岁",
+      "命宫",
+      "三方"
+     ]
+    }
+   ]
+  }
+ ]
+}

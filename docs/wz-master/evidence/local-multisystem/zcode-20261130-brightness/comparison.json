@@ -1,0 +1,104 @@
+{
+ "schema": "corplay.ziwei.brightness-comparison.v2",
+ "superseded_note": null,
+ "generated_at": "2026-11-30T12:54:38.510Z",
+ "book": {
+  "source": "ZW-QS-WIKISOURCE-1963110-BRIGHTNESS",
+  "edition": "卷二 oldid 1963110（定十二宫星辰庙旺七级总表）",
+  "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+  "integrity": "verified",
+  "levels": 7,
+  "transcription_conflicts": [
+   {
+    "branch": "寅",
+    "star": "文曲",
+    "first": "庙",
+    "second": "平和"
+   },
+   {
+    "branch": "寅",
+    "star": "陀罗",
+    "first": "庙",
+    "second": "落陷"
+   },
+   {
+    "branch": "卯",
+    "star": "铃星",
+    "first": "庙",
+    "second": "利益"
+   },
+   {
+    "branch": "亥",
+    "star": "铃星",
+    "first": "庙",
+    "second": "利益"
+   }
+  ]
+ },
+ "iztro": {
+  "version": "2.6.5",
+  "levels": 6,
+  "pairs_observed": 168
+ },
+ "mapping": {
+  "庙": "庙",
+  "旺": "旺",
+  "得地": "得",
+  "利益": "利",
+  "平和": "平",
+  "不得地": "不",
+  "落陷": "陷"
+ },
+ "pairs": 168,
+ "totals": {
+  "comparable": 168,
+  "agree": 168,
+  "diverge": 0,
+  "not_compared": 0
+ },
+ "divergences": [],
+ "in_book_conflicts": [
+  {
+   "branch": "寅",
+   "star": "文曲",
+   "first": "庙",
+   "second": "平和",
+   "iztro_brightness": null,
+   "book_raw_excerpt": "|   |曲羊陀   |         |         |         |         |         |         | |   |廉府巨相 |紫日月   |机武破   |同       |贪曲     |         |昌陀     | |寅 |梁杀禄火 |         |      ",
+   "resolution": "转录歧义登记：同支同星两级并存，原文两处均已摘录；iztro 值仅供人工裁决参考，机器不改表"
+  },
+  {
+   "branch": "寅",
+   "star": "陀罗",
+   "first": "庙",
+   "second": "落陷",
+   "iztro_brightness": null,
+   "book_raw_excerpt": "|   |曲羊陀   |         |         |         |         |         |         | |   |廉府巨相 |紫日月   |机武破   |同       |贪曲     |         |昌陀     | |寅 |梁杀禄火 |         |      ",
+   "resolution": "转录歧义登记：同支同星两级并存，原文两处均已摘录；iztro 值仅供人工裁决参考，机器不改表"
+  },
+  {
+   "branch": "卯",
+   "star": "铃星",
+   "first": "庙",
+   "second": "利益",
+   "iztro_brightness": null,
+   "book_raw_excerpt": "|   |铃       |         |         |         |         |         |         | |   |日巨梁禄 |紫机杀曲 |府       |武贪昌火 |同廉     |         |月相破羊 | |卯 |         |         |    ",
+   "resolution": "转录歧义登记：同支同星两级并存，原文两处均已摘录；iztro 值仅供人工裁决参考，机器不改表"
+  },
+  {
+   "branch": "亥",
+   "star": "铃星",
+   "first": "庙",
+   "second": "利益",
+   "iztro_brightness": null,
+   "book_raw_excerpt": "|   |铃       |         |         |         |         |         |         | |   |同月禄   |紫巨曲   |府相     |昌火铃   |机武杀破 |         |日廉贪梁 | |亥 |         |         |    ",
+   "resolution": "转录歧义登记：同支同星两级并存，原文两处均已摘录；iztro 值仅供人工裁决参考，机器不改表"
+  }
+ ],
+ "not_compared": [],
+ "caliber_notes": [
+  "卷二另有「定十二宫星辰落闲」枚举（闲级）与七级总表并存，为同书内两种口径。",
+  "分歧仅登记口径差异；两侧各自为流派数据，不强行调和，不据此修改任一侧排盘。",
+  "杂曜（羊陀火铃昌曲禄马）与主星同表；本登记仅比对 14 主星。"
+ ]
+}

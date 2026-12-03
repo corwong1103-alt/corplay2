@@ -1,0 +1,18 @@
+{
+  "id": "Z02",
+  "prompt": "假设1990年4月25日16点北京出生，女，按北京时间，紫微里事业宫有什么依据可以讲？",
+  "tool": "corplay_ziwei",
+  "args": {
+    "calendar": "solar",
+    "date": "1990-04-25",
+    "time_index": 8,
+    "sex": "female",
+    "leap_month_policy": "split",
+    "question": "紫微里事业宫有什么依据可以讲？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": null,
+    "text": "{\"api_version\":\"corplay.error.v2\",\"status\":\"error\",\"error\":{\"code\":\"E_ZIWEI_INPUT\",\"message\":\"请求未完成；请核对输入、显式研究许可和读取预算。\",\"retryable\":false}}"
+  }
+}

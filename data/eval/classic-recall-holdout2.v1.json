@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "version": "classic-recall-holdout2-v1",
+  "date": "2026-12-01",
+  "kind": "holdout2_written_before_run",
+  "frozen_n": 15,
+  "note": "第二批独立 holdout：先按原文选金标、再一次性运行；用于验证 BM25 改动，未据结果调参。单标注者、无盲审。",
+  "labeling": "single_labeler_no_blind_review",
+  "primary_k": 10,
+  "threshold": 0.95
+ },
+ "queries": [
+  {
+   "id": "Q01",
+   "system": "bazi",
+   "question": "八字里比肩是什么意思？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "比肩",
+   "gold_ids": [
+    "yuanhai#4"
+   ],
+   "reason": "见甲为比肩兄弟"
+  },
+  {
+   "id": "Q02",
+   "system": "bazi",
+   "question": "四柱喜三合六合吗？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "六合",
+   "gold_ids": [
+    "yuanhai#744"
+   ],
+   "reason": "四柱干支喜三合六合"
+  },
+  {
+   "id": "Q03",
+   "system": "bazi",
+   "question": "空亡在命里怎么讲？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "空亡",
+   "gold_ids": [
+    "yuanhai#65"
+   ],
+   "reason": "犯岁君兼空亡"
+  },
+  {
+   "id": "Q04",
+   "system": "bazi",
+   "question": "纳音是怎么来的？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "纳音",
+   "gold_ids": [
+    "sanming#24"
+   ],
+   "reason": "论纳音之源"
+  },
+  {
+   "id": "Q05",
+   "system": "bazi",
+   "question": "大运怎么起？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "大运",
+   "gold_ids": [
+    "sanming#363"
+   ],
+   "reason": "论大运"
+  },
+  {
+   "id": "Q06",
+   "system": "bazi",
+   "question": "文昌贵怎么查？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "文昌",
+   "gold_ids": [
+    "sanming#607"
+   ],
+   "reason": "文昌贵口诀"
+  },
+  {
+   "id": "Q07",
+   "system": "bazi",
+   "question": "花甲子六十甲子怎么排？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "花甲",
+   "gold_ids": [
+    "sanming#39"
+   ],
+   "reason": "花甲子之号"
+  },
+  {
+   "id": "Q08",
+   "system": "meihua",
+   "question": "梅花体用怎么分？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "梅花易数"
+   ],
+   "expected_topic": "体用",
+   "gold_ids": [
+    "meihua#55"
+   ],
+   "reason": "体用生克篇"
+  },
+  {
+   "id": "Q09",
+   "system": "liuyao",
+   "question": "六爻应爻代表什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "增删卜易"
+   ],
+   "expected_topic": "应爻",
+   "gold_ids": [
+    "zengshan#15"
+   ],
+   "reason": "占朋友外人以应爻为用神"
+  },
+  {
+   "id": "Q10",
+   "system": "liuyao",
+   "question": "占父母以什么为用神？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "增删卜易"
+   ],
+   "expected_topic": "父母爻",
+   "gold_ids": [
+    "zengshan#430"
+   ],
+   "reason": "占父母以父母爻为用神"
+  },
+  {
+   "id": "Q11",
+   "system": "daliuren",
+   "question": "六壬月将怎么定？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "六壬大全"
+   ],
+   "expected_topic": "月将",
+   "gold_ids": [
+    "liuren-daquan#1238"
+   ],
+   "reason": "龙德太岁与月将"
+  },
+  {
+   "id": "Q12",
+   "system": "daliuren",
+   "question": "六壬三传怎么取？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "六壬大全"
+   ],
+   "expected_topic": "三传",
+   "gold_ids": [
+    "liuren-daquan#15"
+   ],
+   "reason": "三传既定天盘将"
+  },
+  {
+   "id": "Q13",
+   "system": "qimen",
+   "question": "奇门九星是什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "奇门宝鉴御定"
+   ],
+   "expected_topic": "九星",
+   "gold_ids": [
+    "qimen-baojian#68"
+   ],
+   "reason": "九星直符"
+  },
+  {
+   "id": "Q14",
+   "system": "qimen",
+   "question": "奇门八门怎么用？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "奇门宝鉴御定"
+   ],
+   "expected_topic": "八门",
+   "gold_ids": [
+    "qimen-baojian#33"
+   ],
+   "reason": "奇门选择重衰旺"
+  },
+  {
+   "id": "Q15",
+   "system": "bazi",
+   "question": "壬水生于五月调候用什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "穷通宝鉴"
+   ],
+   "expected_topic": "取癸为用",
+   "gold_ids": [
+    "qiongtong#论壬生午月"
+   ],
+   "reason": "五月壬水取癸为用"
+  }
+ ]
+}

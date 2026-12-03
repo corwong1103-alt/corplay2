@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "name": "黄金集 20 例",
+  "origin": "corwong1103-alt/wenzhen tests/observations.json（实机 App 观测）",
+  "note": "T0006 失败样本不计；T0022 为四柱反查后回填的等价公历"
+ },
+ "cases": [
+  {
+   "id": "T0002",
+   "mode": "solar",
+   "solar": "1990-01-01 23:00",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "己巳/丙子/丁卯/庚子"
+   }
+  },
+  {
+   "id": "T0003",
+   "mode": "solar",
+   "solar": "1990-01-01 22:59",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "己巳/丙子/丙寅/己亥"
+   }
+  },
+  {
+   "id": "T0004",
+   "mode": "solar",
+   "solar": "1990-01-02 00:00",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "己巳/丙子/丁卯/庚子"
+   }
+  },
+  {
+   "id": "T0005",
+   "mode": "solar",
+   "solar": "2024-02-04 16:26",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "甲辰/丙寅/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0007",
+   "mode": "solar",
+   "solar": "1990-01-01 00:00",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "己巳/丙子/丙寅/戊子"
+   }
+  },
+  {
+   "id": "T0008",
+   "mode": "solar",
+   "solar": "2024-02-04 16:25",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙丑/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0009",
+   "mode": "solar",
+   "solar": "2024-02-05 16:25",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "甲辰/丙寅/己亥/壬申"
+   }
+  },
+  {
+   "id": "T0010",
+   "mode": "solar",
+   "solar": "2024-02-04 16:26",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "甲辰/丙寅/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0011",
+   "mode": "solar",
+   "solar": "2024-02-04 16:27",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "甲辰/丙寅/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0012",
+   "mode": "solar",
+   "solar": "2024-02-04 16:28",
+   "lunar": null,
+   "sex": "male",
+   "lng": 120.0,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "甲辰/丙寅/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0013",
+   "mode": "solar",
+   "solar": "2024-02-04 16:28",
+   "lunar": null,
+   "sex": "male",
+   "lng": 116.41,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙丑/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0014",
+   "mode": "solar",
+   "solar": "2024-02-04 16:28",
+   "lunar": null,
+   "sex": "male",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙丑/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0015",
+   "mode": "solar",
+   "solar": "2024-02-04 16:28",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙丑/戊戌/庚申"
+   }
+  },
+  {
+   "id": "T0016",
+   "mode": "lunar",
+   "solar": null,
+   "lunar": {
+    "y": 2023,
+    "m": 2,
+    "d": 25,
+    "isLeap": true,
+    "h": 16,
+    "mi": 28,
+    "s": 0
+   },
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/丙辰/癸卯/庚申"
+   }
+  },
+  {
+   "id": "T0017",
+   "mode": "lunar",
+   "solar": null,
+   "lunar": {
+    "y": 2023,
+    "m": 2,
+    "d": 25,
+    "isLeap": false,
+    "h": 16,
+    "mi": 28,
+    "s": 0
+   },
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙卯/癸酉/庚申"
+   }
+  },
+  {
+   "id": "T0018",
+   "mode": "solar",
+   "solar": "2023-03-16 17:28",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙卯/癸酉/庚申"
+   }
+  },
+  {
+   "id": "T0019",
+   "mode": "solar",
+   "solar": "2023-03-16 17:28",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": false,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙卯/癸酉/辛酉"
+   }
+  },
+  {
+   "id": "T0020",
+   "mode": "solar",
+   "solar": "2023-03-16 23:28",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": false,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙卯/甲戌/甲子"
+   }
+  },
+  {
+   "id": "T0021",
+   "mode": "solar",
+   "solar": "2023-03-16 23:28",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": false,
+   "lateZi": true,
+   "expect": {
+    "pillars": "癸卯/乙卯/癸酉/甲子"
+   }
+  },
+  {
+   "id": "T0022",
+   "mode": "solar",
+   "solar": "2023-03-16 22:00",
+   "lunar": null,
+   "sex": "female",
+   "lng": 103.85,
+   "tzOffsetMin": 480,
+   "truesolar": true,
+   "lateZi": false,
+   "expect": {
+    "pillars": "癸卯/乙卯/癸酉/壬戌"
+   }
+  }
+ ]
+}

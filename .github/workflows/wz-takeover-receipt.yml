@@ -1,0 +1,44 @@
+name: WZ Takeover Receipt
+
+# 用途：把 docs/wz-master/TAKEOVER-ZCODE.md 作为接管回执发到 Issue #6。
+# 为什么用工作流：执行者本机的 gh token 已失效，GitHub API 不可用；代码推送走 SSH 正常。
+# 该工作流只做一件事：在 Issue #6 创建或更新一条带固定标记的评论，幂等，不重复刷屏。
+# 权限最小化：contents 只读，issues 只写。
+
+on:
+  push:
+    branches: [codex/wz-master-001]
+    paths:
+      - 'docs/wz-master/TAKEOVER-ZCODE.md'
+      - '.github/workflows/wz-takeover-receipt.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const marker = '<!-- wz-master-001-takeover-zcode -->';
+            const issue_number = 6;
+            const max = 60000;
+            let doc = fs.readFileSync('docs/wz-master/TAKEOVER-ZCODE.md', 'utf8');
+            let body = marker + '\n' + doc;
+            if (body.length > max) body = body.slice(0, max) + '\n\n…（正文超长已截断，完整内容见仓库 docs/wz-master/TAKEOVER-ZCODE.md）';
+            const { owner, repo } = context.repo;
+            const { data: comments } = await github.rest.issues.listComments({ owner, repo, issue_number, per_page: 100 });
+            const existing = comments.find((c) => typeof c.body === 'string' && c.body.includes(marker));
+            if (existing) {
+              const { data } = await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body });
+              core.info('updated comment ' + data.id);
+            } else {
+              const { data } = await github.rest.issues.createComment({ owner, repo, issue_number, body });
+              core.info('created comment ' + data.id);
+            }

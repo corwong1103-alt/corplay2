@@ -1,0 +1,544 @@
+{
+  "task": "WZ-MASTER-001",
+  "status": "IN_PROGRESS",
+  "delivery": "PARTIAL",
+  "review_requested": false,
+  "product": {
+    "name": "corplay",
+    "version": "3.0.0"
+  },
+  "engine": {
+    "name": "bazi-offline",
+    "version": "1.3.6",
+    "fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283"
+  },
+  "expected_client_fixture": {
+    "case_id": "synthetic-2020-male-001",
+    "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+    "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+    "package_version": "3.0.0",
+    "package_sha256": "3a23030362d624701c2dbbf3c66454dc46fbb7e7fd57fd82e293b8d99ea00b3d",
+    "commit_sha": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+    "source_tree": "62a9ffb1705ca0a1ad5ea3c8ed6f7176d23b17ce",
+    "audit_commit_sha": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+    "ci_merge_sha": "08db4c220309398b1b1c59bfce65ddffc6abd043"
+  },
+  "release_acceptance": "FAIL",
+  "checks": [
+    {
+      "id": "contract-regression",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/contract-regression.test.mjs",
+      "output_sha256": "99d6f62fccfdc9c27dacbf3946588bdabbae108df3772d0343239a46cddbb0c1",
+      "summary": [
+        "contract regression PASS"
+      ]
+    },
+    {
+      "id": "service-contract",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/service-contract.test.mjs",
+      "output_sha256": "ab46fb521c23b5499e34f13ceb21e9ff90c714a2e5a01704089c88ea606339c1",
+      "summary": [
+        "four shared tools: PASS"
+      ]
+    },
+    {
+      "id": "completeness",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/completeness.test.mjs",
+      "output_sha256": "a9719444f01cffddab8530c7245bc0e2a745d18b128e735f80e1f829f786af05",
+      "summary": [
+        "critical facts mutation rejection PASS"
+      ]
+    },
+    {
+      "id": "unknown-time",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/unknown-time.test.mjs",
+      "output_sha256": "2172023dbcdd349b0091034f2727ade22bbacf91dc5bff6b2cacb2168997bfcf",
+      "summary": [
+        "unknown time engine regression PASS"
+      ]
+    },
+    {
+      "id": "unknown-string",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/unknown-string.test.mjs",
+      "output_sha256": "9f20c88e363110d26db4db193a1c3ab66a9ee54a83217d694cf1e1550747a83e",
+      "summary": [
+        "date-only string unknown-hour rejection PASS"
+      ]
+    },
+    {
+      "id": "unknown-cli",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/unknown-cli.test.mjs",
+      "output_sha256": "c6101e994a775852aa32e8359280c8c0f0f576d20bce25736a232a13b54740e3",
+      "summary": [
+        "CLI requires an explicitly known hour PASS"
+      ]
+    },
+    {
+      "id": "expanded-engine",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/expanded-engine.test.mjs",
+      "output_sha256": "134f937c634752541680b0bc87f18137c02c4b4f50608b5b97af5be705255d20",
+      "summary": [
+        "frozen observed golden 20/20; 14 cross-year/sex property cases PASS; upstream shares calendar dependency, not independent empirical oracle"
+      ]
+    },
+    {
+      "id": "traceability",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/traceability.test.mjs",
+      "output_sha256": "6a2a930f2099b2a57cad836c2ac8cdc0c0ea0c16ca732ba246607c14f2fa23e5",
+      "summary": [
+        "L5 provenance fields and approved registry isolation PASS; historical capture-date completeness audited separately"
+      ]
+    },
+    {
+      "id": "derived-provenance",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/derived-provenance.test.mjs",
+      "output_sha256": "a39d2aa944184ab2cb36ac55fcbcc6838ef1f393f1d6ff4ccc06632b060c1410",
+      "summary": [
+        "L5 every displayed derived algorithm exposes its existing provenance PASS"
+      ]
+    },
+    {
+      "id": "palace-provenance",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/palace-provenance.test.mjs",
+      "output_sha256": "59692378b8b56be4fb0b74ddc6fb721d2914eed98e1a464578788b152f17064d",
+      "summary": [
+        "ENG11 observed palace formula provenance agrees with implemented calculation PASS"
+      ]
+    },
+    {
+      "id": "acceptance-audit",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/acceptance-audit.test.mjs",
+      "output_sha256": "1fff7443a48762a8b11926789be8a87a3daf03e91551155b72e3656710376196",
+      "summary": [
+        "L4/L5 gate adversarial tests PASS; dated original observation evidence restored without weakening missing-date rejection"
+      ]
+    },
+    {
+      "id": "corpus",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/corpus.test.mjs",
+      "output_sha256": "c58754328b9172a93c83191f49a7146ddef2277ea194ab79bb99f68d5253df20",
+      "summary": [
+        "corpus navigation isolated from approved printed-edition evidence PASS"
+      ]
+    },
+    {
+      "id": "schools",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/schools.test.mjs",
+      "output_sha256": "e052167dd3834e28029dd52d2d47250d70bdee19f73fe2d2365157787fa65fad",
+      "summary": [
+        "school selection and unsupported-school isolation PASS"
+      ]
+    },
+    {
+      "id": "rule-decisions",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/rule-decisions.test.mjs",
+      "output_sha256": "623b2dbec0d90c9111dc1945a2a800f05ef1aa53c8dfe9e88899c2a29d8befe0",
+      "summary": [
+        "26-card explicit decisions, quarantine, school isolation and complete report PASS"
+      ]
+    },
+    {
+      "id": "conflicts",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/conflicts.test.mjs",
+      "output_sha256": "9c95bb2b4292cbc5fce4f38e2cd04d6d6b1a424d3d84853fca74eb058dda3ca1",
+      "summary": [
+        "frozen in-progress conflict navigation is isolated from approved applied rules PASS"
+      ]
+    },
+    {
+      "id": "legacy-definition",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/legacy-definition.test.mjs",
+      "output_sha256": "b3d3315b90df7befe74e79e2ea67a7fa40203080dca9beed07534e02108e7118",
+      "summary": [
+        "legacy definition contradiction corrected with original quote/anchor preserved PASS"
+      ]
+    },
+    {
+      "id": "report-audit",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/report-audit.test.mjs",
+      "output_sha256": "80fa7a161e75c10fc852c991a89a463131e4a5fc7c54cbcb1b4e671cd7d8e323",
+      "summary": [
+        "complete Chinese base report and untrusted report integrity negative tests PASS"
+      ]
+    },
+    {
+      "id": "client-verifier",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/client-verifier.test.mjs",
+      "output_sha256": "7e00a8d9c2b1209521f60bd37b0c9e282b6ff936e4bec2cf903973794f1f9a9b",
+      "summary": [
+        "client verifier (local stdio): positive + 19 negative fixtures PASS; no actual client claimed"
+      ]
+    },
+    {
+      "id": "protocol-negative",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/protocol-negative.test.mjs",
+      "output_sha256": "8a79a921e3170cb41436935f68732bdbb1990b42017cce9f4dbf3ca24606763d",
+      "summary": [
+        "MCP lifecycle/header/params and runtime configuration negative tests PASS; no real Agent invoked"
+      ]
+    },
+    {
+      "id": "server",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/server.test.mjs",
+      "output_sha256": "1b72d9e7f5e400df8d218e52e9ffe69250368a7070a7affbabac2ce174c0c8a1",
+      "summary": [
+        "HTTP/MCP synthetic E2E, authentication, isolation, limits and timeout PASS; clients SIMULATED"
+      ]
+    },
+    {
+      "id": "metrics",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/metrics.test.mjs",
+      "output_sha256": "4a4abcbbb5b35ba6753a5808f8dee00071bd06abb7d21a66136291ace6f29ed0",
+      "summary": [
+        "authenticated aggregate metrics without payload/token retention PASS"
+      ]
+    },
+    {
+      "id": "public-reference",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/public-reference.test.mjs",
+      "output_sha256": "e208892f80f2d1b5263398f4eac06ab8e8ab8ee9db8d6f994c01f9d13268b298",
+      "summary": [
+        "{\"public_reference_pass\":16,\"total\":16,\"failed\":[]}"
+      ]
+    },
+    {
+      "id": "boundary-reference",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/boundary-reference.test.mjs",
+      "output_sha256": "a2e186e173cc4a0f85134e9a0651b1db79b594be96dd86a0d18f23e9ac14404a",
+      "summary": [
+        "{\"public_reference_pass\":36,\"total\":36,\"failed\":[]}"
+      ]
+    },
+    {
+      "id": "artifact-negative",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/artifact-negative.test.mjs",
+      "output_sha256": "a8fb7dc62cc15c38583f6ed2ee4ea2ae9ba99170b8f2515ffff91ebde8dc191c",
+      "summary": [
+        "artifact integrity/run correlation negative tests PASS"
+      ]
+    },
+    {
+      "id": "openapi-consistency",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/openapi-consistency.test.mjs",
+      "output_sha256": "14a536a140034cbfc269b00ac1344721c2f3a4d4d4a72bce8c7c7a940777cb31",
+      "summary": [
+        "openapi/evidence: documentation and runtime schema are identical and mutually exclusive: PASS"
+      ]
+    },
+    {
+      "id": "oauth",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/oauth.test.mjs",
+      "output_sha256": "337107b365ba3fddbdfd958c247f2c8403b66c8d79d5157c03efc119683c6941",
+      "summary": [
+        "OAuth 2.1 authorization-code + PKCE + DCR + refresh, with negative cases: PASS"
+      ]
+    },
+    {
+      "id": "frozen-theoretical-edge-33",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tests/run.js --source wz --file tests/edge.json",
+      "output_sha256": "d879074f714b224a5dc53ac58c4ba8c985ff2b9397b2a57e958db77e87e5b2d1",
+      "summary": []
+    },
+    {
+      "id": "L4-full-contract",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/acceptance-l4.mjs",
+      "output_sha256": "d90b7046d4a31b9df6fbdecb7276bf1694f996afbb0d9b966e801a1a3bc13855",
+      "summary": []
+    },
+    {
+      "id": "L5-no-provenance-waiver",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/acceptance-l5.mjs",
+      "output_sha256": "ed2dbe6cb73561abbf5aa09359d9f7ae03f77a14566717e240a493b1b7e0b677",
+      "summary": []
+    },
+    {
+      "id": "schema",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "python gateway/schema-test.py",
+      "output_sha256": "05a0cad655b33735ecd07c528881750d431d20b14cfde1f6fc729377bb1763f0",
+      "summary": [
+        "Draft202012 schema: positive and mutation tests PASS",
+        "analyze/report/evidence real response schemas and approved-rule mutation tests PASS",
+        "evidence request schema: exactly-one-selector and negative cases PASS"
+      ]
+    },
+    {
+      "id": "resource-benchmark",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/resource-benchmark.mjs",
+      "output_sha256": "58843a53d72164be4f069425124556b50b9cb6763735fea312a205a314791eff",
+      "summary": [
+        "PASS resource-benchmark startup_ms=90 peak_rss_mb=181.3 seq_p95_ms=169.6 c4_p95_ms=430.2 c8_statuses={\"200\":8} restart_ms=90"
+      ]
+    },
+    {
+      "id": "mcp-stdio",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/mcp-stdio.test.mjs",
+      "output_sha256": "7d891210413ba16eaf55b282fa431148500bbd22426a5653672060334ae1b59d",
+      "summary": [
+        "MCP stdio: initialize/list/4 tools/errors/sequential/order/oversize/SIGTERM/clean-exit PASS"
+      ]
+    },
+    {
+      "id": "local-release",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/package.test.mjs",
+      "output_sha256": "4ee4a337ef9c4a7cc44c2cec87e8637e0a0bc05bc283e3c03a6566e21e28d8c8",
+      "summary": [
+        "package e2e: build 745KB → install 2938KB → CLI+MCP consistent → uninstall clean PASS"
+      ]
+    },
+    {
+      "id": "corplay-rename",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/corplay-rename.test.mjs",
+      "output_sha256": "a2ad2d7b35cdd4da07ef56ecf08fd0bed3ff640fe6718386dd421b49a54fc707",
+      "summary": [
+        "corplay public IDs, explicit legacy aliases, unchanged engine/facts, negative inputs PASS"
+      ]
+    },
+    {
+      "id": "corplay-coexist",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/corplay-coexist.test.mjs",
+      "output_sha256": "894d71c8ba074af4641629aed8dac7aa22f7ff88ec737ee8f1d9823f590844c4",
+      "summary": [
+        "{\"status\":\"PASS\",\"old_archive_sha256\":\"26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282\",\"corplay_archive_sha256\":\"3a23030362d624701c2dbbf3c66454dc46fbb7e7fd57fd82e293b8d99ea00b3d\",\"coexist\":true,\"legacy_runtime_launcher_skill_config_unchanged\":true,\"old_version_still_runs\":true,\"actual_agents\":0}"
+      ]
+    },
+    {
+      "id": "candidate-identity",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node gateway/candidate-identity.test.mjs",
+      "output_sha256": "e9ad00921e55a044a08df7324e1b6f6cef70027822330507c28704944b11733f",
+      "summary": [
+        "candidate identity: audit-only positive, changed source/tree/hash/fixtures/artifact/ancestry negatives PASS"
+      ]
+    },
+    {
+      "id": "source-identity",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/build-source.test.mjs",
+      "output_sha256": "86582028e45ba4b96b88def45bb464eaededa79242ecd3c6c3d86689409137c2",
+      "summary": [
+        "source identity: PR merge differs / actual checkout / wrong declaration / dirty checkout PASS"
+      ]
+    },
+    {
+      "id": "package-reproducibility",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/package-reproducibility.test.mjs",
+      "output_sha256": "5f7b0864582b509daf6f93012cb670eea17ee4f8bad10a6ac82d6b53ac36d92a",
+      "summary": [
+        "actual archive reproducibility + wrong-source negative PASS 3a23030362d624701c2dbbf3c66454dc46fbb7e7fd57fd82e293b8d99ea00b3d"
+      ]
+    },
+    {
+      "id": "package-safety",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/package-safety.test.mjs",
+      "output_sha256": "9ec139547c9dc253076a4372560a0b85271145ed20be207c0bbc3e7be176c5fe",
+      "summary": [
+        "package safety: spaces/reinstall/foreign-launcher/checksum-fail/user-file-conflict/upgrade/injected-failure-rollback/explicit-rollback PASS"
+      ]
+    },
+    {
+      "id": "v8-content-quality",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/v8-report.test.mjs",
+      "output_sha256": "59fab20561e1698323e6e0a623c8c364c3f9e77ef0f956475e09cb2d80a226f1",
+      "summary": [
+        "{\"cases\":9,\"negative_classes\":17,\"maxBytes\":11639,\"calls\":831,\"status\":\"PASS_SCOPED\"}"
+      ]
+    },
+    {
+      "id": "legacy-product-acceptance",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "node tools/accept.js",
+      "output_sha256": "07c1321cb66d5d7ef8018ecaafcc0128112eebfccfdb9954f484951628835d69",
+      "summary": [
+        "✓ L2-05    tools/ci.sh 总判定 PASS(7/7)              阈值 PASS(7/7)",
+        "总分：12/12 PASS → 可交付"
+      ]
+    },
+    {
+      "id": "legacy-release-no-skip",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "bash tools/ci.sh --release",
+      "output_sha256": "16ac3b2cd323582dac90b05ed1309a7fca1ad5e1f608a4ae1bebbf8faa6dbba9",
+      "summary": [
+        "    [⑦ 行级]   PASS  引用 30 处：成立 29 / 不成立 1（3%，须 ≤10%）",
+        "    [② 溯源]   PASS  引用 13 条判据，均可在「戊辰乙卯丙寅癸巳_男_brief.md」包内找到",
+        "    [③ 雷同]   PASS  乙亥甲申甲申壬申_女.md ↔ 戊辰乙卯丙寅癸巳_男.md：7.8%",
+        "  结论：PASS（全部检查通过）",
+        "\u001b[32m结论：PASS（7/7 组全过）\u001b[0m"
+      ]
+    },
+    {
+      "id": "two-real-agent-local-install",
+      "status": "BLOCKED",
+      "reason": "V5 本地可安装工具：需两种真实 Agent 各自启动独立 stdio 进程并调用（可共享已验证安装）；当前 Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+      "validation": {
+        "pass": false,
+        "actual_clients": 0,
+        "mcp_clients": 0,
+        "cli_only_records": 0,
+        "rows": [
+          {
+            "agent": "Codex",
+            "status": "NOT_RUN",
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          },
+          {
+            "agent": "Claude Code",
+            "status": "NOT_RUN",
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          }
+        ],
+        "reason": "Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+        "human_review_required": true
+      }
+    },
+    {
+      "id": "production-authorization",
+      "status": "N/A",
+      "reason": "V5 产品形态变更为本地可安装 Agent 工具，公网部署不再是交付前提；历史远程要求保留在报告里，不改成 PASS"
+    },
+    {
+      "id": "normalized-start-second-independent-oracle",
+      "status": "BLOCKED",
+      "reason": "52 observed public cases verify start age years/months/days and displayed jiaoyun. Full qiyunarr tail semantics and normalized start seconds remain independently unverified; matching age triples cannot establish them."
+    },
+    {
+      "id": "v8-professional-reading-review",
+      "status": "BLOCKED",
+      "reason": "传统专业/用户内容复核NOT_RUN；确定性事实与引用测试不是专家完整验收。"
+    },
+    {
+      "id": "v8-real-client-complete-page-read",
+      "status": "BLOCKED",
+      "reason": "新版分页只完成CLI/stdio模拟；需用户已启动客户端实际取全报告并核对身份，不擅自启动Agent。"
+    }
+  ],
+  "legacy_summary": [
+    "✓ L2-05    tools/ci.sh 总判定 PASS(7/7)              阈值 PASS(7/7)",
+    "总分：12/12 PASS → 可交付"
+  ],
+  "strict_summary": [
+    "  结论：PASS（3/3）—— src/bin 无网络依赖、data 清单一致、无时间/随机源",
+    "  结论：PASS（全部检查通过）",
+    "\u001b[32m结论：PASS（7/7 组全过）\u001b[0m"
+  ],
+  "actual_cloud_endpoint": null,
+  "limitations": [
+    "Machine report-integrity checks do not waive the old seven human-reading checks or any reference provenance requirements; historical App dates now have explicit session evidence, not a waiver.",
+    "Actual Agent identity requires human review of linked user acknowledgements.",
+    "Container/TLS/SDK have separate WZ Master jobs; verify the exact run/head."
+  ]
+}

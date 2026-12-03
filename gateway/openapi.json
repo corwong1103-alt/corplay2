@@ -1,0 +1,243 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Wenzhen deterministic tools",
+    "version": "1.0.0-candidate",
+    "description": "No authorized production URL. Fixed UTC+08; unknown time rejected. Inspect partial/unsupported states."
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "paths": {
+    "/v1/paipan": {
+      "post": {
+        "operationId": "wenzhen_paipan",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "../contracts/v1/paipan.request.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Complete chart or explicit partial warning",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/paipan.response.schema.json"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid token"
+          },
+          "403": {
+            "description": "Scope or origin denied"
+          },
+          "409": {
+            "description": "Fingerprint mismatch"
+          },
+          "413": {
+            "description": "Body too large"
+          },
+          "422": {
+            "description": "Versioned input/engine error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/error.schema.json"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited"
+          },
+          "503": {
+            "description": "Worker capacity exceeded"
+          }
+        }
+      }
+    },
+    "/v1/analyze": {
+      "post": {
+        "operationId": "wenzhen_analyze",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "../contracts/v1/paipan.request.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful transport; inspect status and limitations",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/analyze.response.schema.json"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid token"
+          },
+          "403": {
+            "description": "Scope or origin denied"
+          },
+          "409": {
+            "description": "Fingerprint mismatch"
+          },
+          "413": {
+            "description": "Body too large"
+          },
+          "422": {
+            "description": "Versioned input/engine error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/error.schema.json"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited"
+          },
+          "503": {
+            "description": "Worker capacity exceeded"
+          }
+        }
+      }
+    },
+    "/v1/report": {
+      "post": {
+        "operationId": "wenzhen_report",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "../contracts/v1/paipan.request.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful transport; inspect status and limitations",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/report.response.schema.json"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid token"
+          },
+          "403": {
+            "description": "Scope or origin denied"
+          },
+          "409": {
+            "description": "Fingerprint mismatch"
+          },
+          "413": {
+            "description": "Body too large"
+          },
+          "422": {
+            "description": "Versioned input/engine error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/error.schema.json"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited"
+          },
+          "503": {
+            "description": "Worker capacity exceeded"
+          }
+        }
+      }
+    },
+    "/v1/evidence": {
+      "post": {
+        "operationId": "wenzhen_evidence",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "../contracts/v1/evidence.request.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful transport; inspect status and limitations",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/evidence.response.schema.json"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid token"
+          },
+          "403": {
+            "description": "Scope or origin denied"
+          },
+          "409": {
+            "description": "Fingerprint mismatch"
+          },
+          "413": {
+            "description": "Body too large"
+          },
+          "422": {
+            "description": "Versioned input/engine error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../contracts/v1/error.schema.json"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limited"
+          },
+          "503": {
+            "description": "Worker capacity exceeded"
+          }
+        }
+      }
+    }
+  }
+}

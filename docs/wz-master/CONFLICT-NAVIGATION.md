@@ -1,0 +1,7 @@
+# 冲突导航隔离
+
+知识库冻结7f380123ae9ab92e002347bfdaca406c07c9d0b9的08_索引/体系冲突矩阵.md，blob5535d7aba000da342cf4da41f2cc264642e223c1。源矩阵自身为in-progress；保留C-001..C-006原ID、待核验/工程决策状态及并列口径。
+
+conflict-lock.json仅短摘要导航，所有group强制applied=false、supports_formal_claim=false。上游引用的候选BZ-RULE-000002/000043/000044只标unapproved_references，绝不进入analysis或升级批准状态。正式26卡逐项决定附conflict_groups，未编码条件继续insufficient_evidence；不能因登记了冲突就说两方算法都已实现。
+
+analyze/report/evidence统一返回knowledge_conflicts并在报告展示非正式导航；Schema固定整个冻结导航对象，拒绝篡改状态、未知顶层“人生预测”或未声明规则字段。只过滤批准来源，新增精确流派名李顺祥/沈氏子平真诠，仍不替代未知旺衰/喜忌算法。

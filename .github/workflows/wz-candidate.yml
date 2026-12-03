@@ -1,0 +1,103 @@
+name: corplay Installable Candidate
+on:
+  pull_request:
+    branches: [main]
+    types: [labeled]
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+jobs:
+  clean-build:
+    if: >-
+      github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.label.name == 'run-installable-candidate')
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, label: linux}
+          - {os: macos-latest, label: macos}
+          - {os: windows-latest, label: windows}
+    env:
+      GIT_CONFIG_COUNT: '1'
+      GIT_CONFIG_KEY_0: core.autocrlf
+      GIT_CONFIG_VALUE_0: 'false'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - run: git config core.autocrlf false
+      - name: Source and current archive regressions
+        shell: bash
+        run: |
+          node tools/extract-package.test.mjs
+          node tools/build-source.test.mjs
+          node gateway/client-verifier.test.mjs
+          node tools/package-reproducibility.test.mjs
+      - name: Build actual candidate
+        shell: bash
+        env:
+          WZH_SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          mkdir -p candidate
+          node tools/build-package.mjs --out candidate/corplay-3.0.0.tar.gz > candidate/package-manifest.json
+          node tools/package-portable.test.mjs candidate/corplay-3.0.0.tar.gz
+          cp portable-result.json candidate/portable-result.json
+          cp tools/extract-package.mjs candidate/extract-package.mjs
+      - name: Frozen old package coexistence on every OS
+        run: node tools/corplay-coexist.test.mjs
+      - name: Installation safety on every OS
+        run: node tools/package-safety.test.mjs
+      - name: POSIX native tar and protocol negatives
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          node tools/package.test.mjs
+          node gateway/mcp-stdio.test.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: candidate-replica-${{ matrix.label }}
+          path: candidate/*
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: matrix.label == 'linux'
+        with:
+          name: corplay-3.0.0-linux-validated-candidate
+          path: candidate/*
+          if-no-files-found: error
+          retention-days: 90
+  verify-and-publish:
+    if: >-
+      github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.label.name == 'run-installable-candidate')
+    needs: clean-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.23.5'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: candidate-replica-*
+          path: replicas
+      - run: node tools/compare-candidates.mjs replicas
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: corplay-3.0.0-installable-candidate
+          path: verified-candidate/*
+          if-no-files-found: error
+          retention-days: 90

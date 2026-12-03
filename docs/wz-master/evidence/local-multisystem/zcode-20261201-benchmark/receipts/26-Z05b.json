@@ -1,0 +1,633 @@
+{
+  "id": "Z05b",
+  "prompt": "假设1994年10月29日8点北京出生，男，按北京时间。紫微谈2032年应该看哪些限运位置。",
+  "tool": "corplay_ziwei",
+  "args": {
+    "calendar": "solar",
+    "date": "1994-10-29",
+    "time_index": 4,
+    "sex": "male",
+    "leap_month_policy": "split",
+    "reference_date": "2032-06-15",
+    "question": "2032年应该看哪些限运位置。"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.ziwei.research.v1",
+      "engine": {
+        "name": "iztro",
+        "version": "2.6.5"
+      },
+      "scope": "research_chart",
+      "traditional_review": "NOT_RUN",
+      "conventions": {
+        "algorithm": "default",
+        "yearDivide": "normal",
+        "horoscopeDivide": "normal",
+        "ageDivide": "normal",
+        "dayDivide": "forward",
+        "chart": "heaven",
+        "time_input": "traditional_time_index",
+        "reference_time_index": 6
+      },
+      "rule_checks": [
+        {
+          "rule_id": "ZW-QS-P0001",
+          "system": "ziwei",
+          "school": "紫微斗數全書所载格例",
+          "review_status": "candidate",
+          "applicability": "fail",
+          "checks": [
+            {
+              "id": "ziwei_tianfu_in_soul",
+              "group": "required_conditions",
+              "fact": "two_stars_in_soul",
+              "observed": false,
+              "result": "fail",
+              "paths": [
+                "/chart/palaces/4/majorStars"
+              ]
+            },
+            {
+              "id": "soul_in_yin_or_shen",
+              "group": "required_conditions",
+              "fact": "soul_branch",
+              "observed": "午",
+              "result": "fail",
+              "paths": [
+                "/chart/earthlyBranchOfSoulPalace"
+              ]
+            },
+            {
+              "id": "jia_birth_year",
+              "group": "required_conditions",
+              "fact": "year_stem",
+              "observed": "甲",
+              "result": "pass",
+              "paths": [
+                "/chart/rawDates/chineseDate/yearly/0"
+              ]
+            },
+            {
+              "id": "affliction_exclusion",
+              "group": "required_conditions",
+              "fact": "affliction_excluded",
+              "result": "unknown",
+              "paths": []
+            }
+          ],
+          "source": {
+            "source_id": "ZW-QS-WIKISOURCE-2268626",
+            "version": "Wikisource oldid 2268626",
+            "title": "紫微斗數全書",
+            "locator": "卷三・論諸星同垣各司所宜分別富貴貧賤夭壽",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+            "license_status": "bibliographic_reference_only"
+          },
+          "limitations": [
+            "当前底本和煞曜排除范围仍待校勘。",
+            "未做独立紫微专业判断。"
+          ]
+        }
+      ],
+      "timing": {
+        "decadal": {
+          "index": 7,
+          "name": "大限",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "酉",
+          "palaceNames": [
+            "仆役",
+            "迁移",
+            "疾厄",
+            "财帛",
+            "子女",
+            "夫妻",
+            "兄弟",
+            "命宫",
+            "父母",
+            "福德",
+            "田宅",
+            "官禄"
+          ],
+          "mutagen": [
+            "破军",
+            "巨门",
+            "太阴",
+            "贪狼"
+          ],
+          "stars": [
+            [],
+            [
+              {
+                "name": "运魁",
+                "type": "soft",
+                "scope": "decadal"
+              },
+              {
+                "name": "运昌",
+                "type": "soft",
+                "scope": "decadal"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "运钺",
+                "type": "soft",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运鸾",
+                "type": "flower",
+                "scope": "decadal"
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "name": "运曲",
+                "type": "soft",
+                "scope": "decadal"
+              },
+              {
+                "name": "运陀",
+                "type": "tough",
+                "scope": "decadal"
+              },
+              {
+                "name": "运马",
+                "type": "tianma",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运禄",
+                "type": "lucun",
+                "scope": "decadal"
+              },
+              {
+                "name": "运喜",
+                "type": "flower",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运羊",
+                "type": "tough",
+                "scope": "decadal"
+              }
+            ]
+          ]
+        },
+        "yearly": {
+          "index": 10,
+          "name": "流年",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "子",
+          "palaceNames": [
+            "福德",
+            "田宅",
+            "官禄",
+            "仆役",
+            "迁移",
+            "疾厄",
+            "财帛",
+            "子女",
+            "夫妻",
+            "兄弟",
+            "命宫",
+            "父母"
+          ],
+          "mutagen": [
+            "天梁",
+            "紫微",
+            "左辅",
+            "武曲"
+          ],
+          "stars": [
+            [
+              {
+                "name": "流昌",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流马",
+                "type": "tianma",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流魁",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流鸾",
+                "type": "flower",
+                "scope": "yearly"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "流钺",
+                "type": "soft",
+                "scope": "yearly"
+              }
+            ],
+            [],
+            [],
+            [],
+            [
+              {
+                "name": "流喜",
+                "type": "flower",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "年解",
+                "type": "helper",
+                "scope": "yearly"
+              },
+              {
+                "name": "流陀",
+                "type": "tough",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流禄",
+                "type": "lucun",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流曲",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流羊",
+                "type": "tough",
+                "scope": "yearly"
+              }
+            ],
+            []
+          ],
+          "yearlyDecStar": {
+            "suiqian12": [
+              "丧门",
+              "贯索",
+              "官符",
+              "小耗",
+              "大耗",
+              "龙德",
+              "白虎",
+              "天德",
+              "吊客",
+              "病符",
+              "岁建",
+              "晦气"
+            ],
+            "jiangqian12": [
+              "岁驿",
+              "息神",
+              "华盖",
+              "劫煞",
+              "灾煞",
+              "天煞",
+              "指背",
+              "咸池",
+              "月煞",
+              "亡神",
+              "将星",
+              "攀鞍"
+            ]
+          }
+        }
+      },
+      "soul_trine_and_opposition": [
+        "午",
+        "戌",
+        "子",
+        "寅"
+      ],
+      "facts": {
+        "gender": "男",
+        "solarDate": "1994-10-29",
+        "lunarDate": "一九九四年九月廿五",
+        "chineseDate": "甲戌 甲戌 戊子 丙辰",
+        "rawDates": {
+          "lunarDate": {
+            "lunarYear": 1994,
+            "lunarMonth": 9,
+            "lunarDay": 25,
+            "isLeap": false
+          },
+          "chineseDate": {
+            "yearly": [
+              "甲",
+              "戌"
+            ],
+            "monthly": [
+              "甲",
+              "戌"
+            ],
+            "daily": [
+              "戊",
+              "子"
+            ],
+            "hourly": [
+              "丙",
+              "辰"
+            ]
+          }
+        },
+        "time": "辰时",
+        "timeRange": "07:00~09:00",
+        "sign": "天蝎座",
+        "zodiac": "狗",
+        "earthlyBranchOfBodyPalace": "寅",
+        "earthlyBranchOfSoulPalace": "午",
+        "soul": "破军",
+        "body": "文昌",
+        "fiveElementsClass": "土五局",
+        "copyright": "copyright © 2023-2026 iztro (https://github.com/SylarLong/iztro)"
+      },
+      "palaces": [
+        {
+          "index": 0,
+          "name": "财帛",
+          "earthlyBranch": "寅",
+          "heavenlyStem": "丙"
+        },
+        {
+          "index": 1,
+          "name": "子女",
+          "earthlyBranch": "卯",
+          "heavenlyStem": "丁"
+        },
+        {
+          "index": 2,
+          "name": "夫妻",
+          "earthlyBranch": "辰",
+          "heavenlyStem": "戊"
+        },
+        {
+          "index": 3,
+          "name": "兄弟",
+          "earthlyBranch": "巳",
+          "heavenlyStem": "己"
+        },
+        {
+          "index": 4,
+          "name": "命宫",
+          "earthlyBranch": "午",
+          "heavenlyStem": "庚"
+        },
+        {
+          "index": 5,
+          "name": "父母",
+          "earthlyBranch": "未",
+          "heavenlyStem": "辛"
+        },
+        {
+          "index": 6,
+          "name": "福德",
+          "earthlyBranch": "申",
+          "heavenlyStem": "壬"
+        },
+        {
+          "index": 7,
+          "name": "田宅",
+          "earthlyBranch": "酉",
+          "heavenlyStem": "癸"
+        },
+        {
+          "index": 8,
+          "name": "官禄",
+          "earthlyBranch": "戌",
+          "heavenlyStem": "甲"
+        },
+        {
+          "index": 9,
+          "name": "仆役",
+          "earthlyBranch": "亥",
+          "heavenlyStem": "乙"
+        },
+        {
+          "index": 10,
+          "name": "迁移",
+          "earthlyBranch": "子",
+          "heavenlyStem": "丙"
+        },
+        {
+          "index": 11,
+          "name": "疾厄",
+          "earthlyBranch": "丑",
+          "heavenlyStem": "丁"
+        }
+      ],
+      "palace": null,
+      "classical": {
+        "system": "ziwei",
+        "status": "quoted",
+        "integrity": "verified",
+        "document": {
+          "source_id": "ZW-QS-WIKISOURCE-DUAL",
+          "system": "ziwei",
+          "edition": "卷二 oldid 1963110 + 卷三 oldid 2268626",
+          "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110",
+          "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+          "document_url_3": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+          "document_sha256_3": "ed327a68253a89a6e8b2962932a16f75546826ffcdd2e9e4ac419ad0f389b03b",
+          "license": "public_domain_classical_text",
+          "note": "安星口诀与格例句；五局表另经 tools/parse-ziwei-tables.mjs 结构化入库"
+        },
+        "quotes": [
+          {
+            "quote_id": "ZW-ANSHEN-01",
+            "title": "卷二·安身命例",
+            "paras": [
+              "假如正月生子時就在寅宮安身命，丑時逆轉丑安命，順去卯安身。",
+              "又若閏月正月生者要在二月內起安身命，凡有閏月具要依此為例。"
+            ],
+            "locator": {
+              "section": "安身命例",
+              "anchor": "L8-10"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          },
+          {
+            "quote_id": "ZW-ZIWEI-SEQ-01",
+            "title": "卷二·紫微系诀",
+            "paras": [
+              "紫微天機逆行旁，隔一陽武天同當，又隔二位廉貞地，空三復見紫微郎，"
+            ],
+            "locator": {
+              "section": "安南北斗諸星訣",
+              "anchor": "L33"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          },
+          {
+            "quote_id": "ZW-TIANFU-SEQ-01",
+            "title": "卷二·天府系诀",
+            "paras": [
+              "天府太陰與貪狼，巨門天相及天梁，七殺空三破軍位，八星順數細推詳。"
+            ],
+            "locator": {
+              "section": "安南北斗諸星訣",
+              "anchor": "L34"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          },
+          {
+            "quote_id": "ZW-SIHUA-01",
+            "title": "卷二·生年四化诀",
+            "paras": [
+              "甲廉破武陽為伴，乙機梁紫月交侵，丙同機昌廉貞位，丁月同機巨門尋，",
+              "戊貪月弼機為主，己武貪梁曲最平，庚日武陰同為首，辛巨陽曲昌至臨，",
+              "壬梁紫府武宿是，癸破巨陰貪狼停。"
+            ],
+            "locator": {
+              "section": "安祿權科忌四星變化訣",
+              "anchor": "L77-81"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          },
+          {
+            "quote_id": "ZW-LUCUN-01",
+            "title": "卷二·禄存与羊陀",
+            "paras": [
+              "甲生祿存在寅宮，乙生在卯丙戊巳，丁己祿存停午方，庚祿居申辛祿酉，壬祿在亥癸祿子。",
+              "祿前擎羊後陀羅，夾限逢凶禍患多。"
+            ],
+            "locator": {
+              "section": "安祿存訣/安擎羊陀羅二星訣",
+              "anchor": "L64-70"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          },
+          {
+            "quote_id": "ZW-HUOLING-01",
+            "title": "卷二·火铃与空劫",
+            "paras": [
+              "寅午戌人丑卯方，申子辰人寅戌揚，巳酉丑人卯戌位，亥卯未人酉戌房。",
+              "亥上起子順安劫，逆向便是天空鄉。"
+            ],
+            "locator": {
+              "section": "安火鈴二星訣/天空地劫訣",
+              "anchor": "L72-90"
+            },
+            "license": "public_domain_classical_text",
+            "document_sha256": "1e255c6ae99e6f89ae124ab342554ef1347fc8e68fb8908cba7290d1a38cbb72",
+            "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+          }
+        ]
+      },
+      "timing_scope": {
+        "reference_date": "2032-06-15",
+        "decadal": {
+          "branch": "酉",
+          "heavenly_stem": "癸",
+          "index": 7
+        },
+        "yearly": {
+          "branch": "子",
+          "heavenly_stem": "壬",
+          "index": 10
+        },
+        "decadal_palace_name": "福德",
+        "yearly_palace_name": "福德",
+        "classical": {
+          "status": "quoted",
+          "source_id": "ZW-QS-WIKISOURCE-2268626",
+          "quotes": [
+            {
+              "quote_id": "ZW-YS-01",
+              "title": "卷三·论安命行限吉凶原则",
+              "paras": [
+                "如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。若限内有擎羊陀罗火铃空劫忌星为伴，成败不一。"
+              ],
+              "locator": {
+                "section": "论安命行限吉凶原则",
+                "anchor": "L107"
+              },
+              "license": "public_domain_classical_text",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-YS-02",
+              "title": "卷三·论二限太岁吉凶",
+              "paras": [
+                "须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。如岁限俱凶则凶。又看大限与小限相逢吉凶何如，大限逢太岁吉凶何如，小限逢太岁吉凶何如，祸福所定。"
+              ],
+              "locator": {
+                "section": "论二限太岁吉凶",
+                "anchor": "L110"
+              },
+              "license": "public_domain_classical_text",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            },
+            {
+              "quote_id": "ZW-YS-03",
+              "title": "卷三·论流年太岁吉凶星杀",
+              "paras": [
+                "凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。"
+              ],
+              "locator": {
+                "section": "论流年太岁吉凶星杀",
+                "anchor": "L118"
+              },
+              "license": "public_domain_classical_text",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1963110"
+            }
+          ],
+          "note": "限运口诀逐字摘录；吉凶断语不进入输出"
+        },
+        "brief": {
+          "allowed_claims": [
+            "当前大限/流年所在宫支与宫名（结构事实）",
+            "逐字摘引限运原文并带 locator"
+          ],
+          "forbidden_claims": [
+            "限运吉凶、寿夭、破败断语",
+            "把口诀示例当本盘结论"
+          ],
+          "status": "ready_for_agent_interpretation"
+        }
+      },
+      "question_scope": {
+        "status": "no_matching_topic",
+        "domains": []
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

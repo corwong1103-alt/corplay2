@@ -1,0 +1,202 @@
+{
+ "verified_on": "final candidate b895726 install (source_commit b89572630327cc28cadb610b8c1495449b49a096)",
+ "knowledge_lock_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+ "checked_rule_ids": 12,
+ "mismatches": 0,
+ "rows": [
+  {
+   "rule_id": "BZ-RULE-000052",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:10",
+    "pdf:11"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000053",
+   "cases": [
+    "B02"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:15"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000036",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:259",
+    "pdf:264"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000001",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:36"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000012",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:158",
+    "pdf:159"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000013",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:161",
+    "pdf:162"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000019",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:177"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000022",
+   "cases": [
+    "B02"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:212",
+    "pdf:213"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000048",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:26"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000020",
+   "cases": [
+    "B02",
+    "B04",
+    "B05",
+    "B06",
+    "B09",
+    "B10"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:179",
+    "pdf:180"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000026",
+   "cases": [
+    "B04",
+    "B05",
+    "B09"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:220",
+    "pdf:222"
+   ]
+  },
+  {
+   "rule_id": "BZ-RULE-000023",
+   "cases": [
+    "B06"
+   ],
+   "lock_present": true,
+   "matches_lock": true,
+   "distinct_variants": 1,
+   "locked_pages": [
+    "pdf:214",
+    "pdf:215"
+   ]
+  }
+ ]
+}

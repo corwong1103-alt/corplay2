@@ -1,0 +1,180 @@
+{
+  "baseline": [
+    {
+      "id": "synthetic-2020-male",
+      "request": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "2020-06-15T12:30:00",
+        "time_precision": "second",
+        "sex": "male",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "off",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "bytes": {
+        "paipan": {
+          "compact": 15933,
+          "pretty": 23515,
+          "mcp_result": 33596
+        },
+        "analyze": {
+          "compact": 82368,
+          "pretty": 112802,
+          "mcp_result": 172134
+        },
+        "report": {
+          "compact": 107997,
+          "pretty": 138439,
+          "mcp_result": 223551
+        }
+      }
+    },
+    {
+      "id": "synthetic-1990-female",
+      "request": {
+        "api_version": "wenzhen.paipan.v1",
+        "calendar": "solar",
+        "birth_datetime": "1990-02-04T23:30:00",
+        "time_precision": "second",
+        "sex": "female",
+        "timezone_offset_minutes": 480,
+        "longitude": 120,
+        "true_solar_time": "off",
+        "late_zi": "on",
+        "jieqi_source": "lunar-js",
+        "ref_year": 2026
+      },
+      "bytes": {
+        "paipan": {
+          "compact": 16504,
+          "pretty": 23726,
+          "mcp_result": 34688
+        },
+        "analyze": {
+          "compact": 80933,
+          "pretty": 110325,
+          "mcp_result": 169048
+        },
+        "report": {
+          "compact": 106761,
+          "pretty": 136161,
+          "mcp_result": 220865
+        }
+      }
+    }
+  ],
+  "inventory": {
+    "kind": "object",
+    "keys": [
+      "meta",
+      "records"
+    ],
+    "sample": {
+      "meta": {
+        "note": "朱鹊桥+渊海子平 解释层判据（含行锚点）",
+        "total": 969
+      },
+      "records": {
+        "count": 969,
+        "sample": [
+          {
+            "key": "ZQ-CJ-PAN-01",
+            "title": "四柱排法主則",
+            "kind": "procedure",
+            "topic": "排盘",
+            "systems": [
+              "朱鹊桥"
+            ],
+            "book": "子平命理初阶",
+            "book_page": "3-4",
+            "pdf_page": 2,
+            "source_id": "SRC-00014",
+            "confidence": "page_verified",
+            "logic": [
+              "年柱 = 出生年之干支（以立春為歲首）",
+              "月柱 = 月支由立節定，月干以年干查『年上起月表』",
+              "日柱 = 查萬年曆",
+              "時柱 = 以日干查『日上起時表』取時干"
+            ],
+            "outputs": {
+              "四柱": [
+                "年柱",
+                "月柱",
+                "日柱",
+                "時柱"
+              ]
+            },
+            "exceptions": [],
+            "conflicts": [],
+            "corroborates": [],
+            "derivation": null,
+            "quote": "1. 起年柱：看日曆便知 2. 起月柱 3. 起年、月、日柱，查萬年曆便知。",
+            "match": {
+              "tags": [
+                "reference:procedure"
+              ],
+              "groups": {},
+              "note": "自动打标（关键词），用于解释检索；未命中标签的不参与条件过滤"
+            },
+            "splitFrom": null,
+            "anchor": {
+              "source_id": "SRC-00014",
+              "pdf_page": 2,
+              "book_page": "3-4",
+              "seq_on_pdf_page": 1,
+              "quote_sha1": "1eb3842a7583f862",
+              "quote_len": 38
+            }
+          },
+          {
+            "key": "ZQ-CJ-PAN-02",
+            "title": "年上起月表（五虎遁）",
+            "kind": "table",
+            "topic": "排盘",
+            "systems": [
+              "朱鹊桥"
+            ],
+            "book": "子平命理初阶",
+            "book_page": "3-4",
+            "pdf_page": 2,
+            "source_id": "SRC-00014",
+            "confidence": "page_verified",
+            "logic": [
+              "月干 = TABLE_五虎遁[年干][月支]",
+              "甲己年寅月起丙；乙庚年寅月起戊；丙辛年寅月起庚；丁壬年寅月起壬；戊癸年寅月起甲",
+              "月干順序依月支次第遞推"
+            ],
+            "outputs": {
+              "月柱": "天干+地支"
+            },
+            "exceptions": [],
+            "conflicts": [],
+            "corroborates": [],
+            "derivation": null,
+            "quote": "甲己之年丙作首，乙庚之歲戊為頭，丙辛歲首尋庚起，丁壬壬位順行流，若言戊癸何方發，甲寅之上好追求",
+            "match": {
+              "tags": [
+                "reference:table"
+              ],
+              "groups": {},
+              "note": "自动打标（关键词），用于解释检索；未命中标签的不参与条件过滤"
+            },
+            "splitFrom": null,
+            "anchor": {
+              "source_id": "SRC-00014",
+              "pdf_page": 2,
+              "book_page": "3-4",
+              "seq_on_pdf_page": 2,
+              "quote_sha1": "2a4d5ec3549b4df0",
+              "quote_len": 47
+            }
+          }
+        ]
+      }
+    }
+  }
+}

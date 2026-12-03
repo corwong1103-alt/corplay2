@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# .githooks/pre-push —— 推送前跑全量门禁（tools/ci.sh，7 组）
+#
+# 「门禁不过不许交付」：本地把问题挡住，别等远端 CI。
+# 显式跳过：BAZI_SKIP_CI=1 git push（会打印跳过原因；跳过不是通过）
+set -uo pipefail
+
+HOOK_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
+[ -n "$REPO_ROOT" ] || REPO_ROOT="$(cd "$HOOK_DIR/.." && pwd)"
+
+if [ "${BAZI_SKIP_CI:-0}" = "1" ]; then
+  echo "⚠ pre-push：BAZI_SKIP_CI=1，显式跳过全量门禁（本次跳过会在输出里留下记录）" >&2
+  exit 0
+fi
+
+TOOLS="$REPO_ROOT/tools"
+[ -f "$TOOLS/ci.sh" ] || TOOLS="$(cd "$HOOK_DIR/.." && pwd)/tools"
+if [ ! -f "$TOOLS/ci.sh" ]; then
+  echo "⚠ pre-push：找不到 tools/ci.sh，跳过（当前目录不是 bazi-offline 仓库？）" >&2
+  exit 0
+fi
+
+echo "pre-push：跑全量门禁 bash tools/ci.sh（跳过用 BAZI_SKIP_CI=1）"
+exec bash "$TOOLS/ci.sh"

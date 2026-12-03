@@ -1,0 +1,2532 @@
+{
+  "schema": "corplay.corpus.integrity-audit.v1",
+  "corpus_commit": "8aa712eefee69d635533bde233618cb8a938cad6",
+  "totals": {
+    "books": 154,
+    "volumes": 445,
+    "chapters": 3589,
+    "chars": 9616141,
+    "categories": {
+      "医": 35,
+      "卜": 34,
+      "命": 36,
+      "山": 18,
+      "相": 31
+    },
+    "distributed_chunks": 0
+  },
+  "matching_body_sha256_groups": [
+    [
+      "WZ-CLS-000311",
+      "WZ-CLS-000321"
+    ],
+    [
+      "WZ-CLS-001840",
+      "WZ-CLS-001850"
+    ],
+    [
+      "WZ-CLS-002780",
+      "WZ-CLS-002781"
+    ]
+  ],
+  "shared_source_url_group_sizes": {
+    "9": 6,
+    "10": 2
+  },
+  "short_chapters": [
+    {
+      "id": "WZ-CLS-000386",
+      "chars": 29
+    },
+    {
+      "id": "WZ-CLS-000387",
+      "chars": 28
+    },
+    {
+      "id": "WZ-CLS-000533",
+      "chars": 27
+    },
+    {
+      "id": "WZ-CLS-000775",
+      "chars": 29
+    },
+    {
+      "id": "WZ-CLS-001688",
+      "chars": 27
+    },
+    {
+      "id": "WZ-CLS-001921",
+      "chars": 19
+    },
+    {
+      "id": "WZ-CLS-001923",
+      "chars": 23
+    }
+  ],
+  "books": [
+    {
+      "book_id": "2_1_1",
+      "book_title": "本草纲目",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "0713870eae52019f7d783a840896a573d8b78afb0962ad139e2af05e70baf03e",
+      "volumes": 1,
+      "chapters": 20,
+      "chars": 271113,
+      "registry_ids": [
+        "SRC-CLS-0001"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_10",
+      "book_title": "药性赋",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "b1d8d0c184252ab67a3ba26fdd25db21c792b18db47c188cd7eaf6adba25d2c3",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 3385,
+      "registry_ids": [
+        "SRC-CLS-0002"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_11",
+      "book_title": "针灸甲乙经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "78e501de72276419a0545a82acc0e8e6ace6f0d2cfe0efbab751ee36c74b92e3",
+      "volumes": 13,
+      "chapters": 14,
+      "chars": 139972,
+      "registry_ids": [
+        "SRC-CLS-0003"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_12",
+      "book_title": "灵枢",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "02eadf3ec6b871cc337245a65f038f3ac10e220355fb4080f12949305a57b852",
+      "volumes": 1,
+      "chapters": 81,
+      "chars": 82099,
+      "registry_ids": [
+        "SRC-CLS-0004"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_13",
+      "book_title": "素问",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "0af8569632810ed90862eb329f9775d9e6dae49153003dff4fe7d70a10cbf5fd",
+      "volumes": 1,
+      "chapters": 79,
+      "chars": 101514,
+      "registry_ids": [
+        "SRC-CLS-0005"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_14",
+      "book_title": "颅囟经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "52ff150831a6709f0018ca4a4eb6bb55835aeea912f128637667757be431a914",
+      "volumes": 1,
+      "chapters": 7,
+      "chars": 8806,
+      "registry_ids": [
+        "SRC-CLS-0006"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_15",
+      "book_title": "温热论",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "710548491b6ca44cebbc63b2218bb0ee36f83cfb673ad5c0b7a3cc6c01a0c1e8",
+      "volumes": 1,
+      "chapters": 12,
+      "chars": 4710,
+      "registry_ids": [
+        "SRC-CLS-0007"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_16",
+      "book_title": "血证论",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "b151bbccfe51beffde866714c9d38b1b74efd8457708b61ba83e0f775287a79d",
+      "volumes": 8,
+      "chapters": 8,
+      "chars": 129366,
+      "registry_ids": [
+        "SRC-CLS-0008"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_17",
+      "book_title": "濒湖脉学",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "79a3cdaa827de8ef965a39385457a823545ae15e59cc5e1f7bded432f10b89d3",
+      "volumes": 1,
+      "chapters": 28,
+      "chars": 16136,
+      "registry_ids": [
+        "SRC-CLS-0009"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_18",
+      "book_title": "褚氏遗书",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "72dfcb163ec229f3db1d048a0c4905011dfc828d995576bb7fd74aeecd4d36b4",
+      "volumes": 1,
+      "chapters": 11,
+      "chars": 4111,
+      "registry_ids": [
+        "SRC-CLS-0010"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_19",
+      "book_title": "古方八阵",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "381e3b88dc9dd25e972a0576b60ab7ff81a3745bac097364aadb0542069275f7",
+      "volumes": 1,
+      "chapters": 141,
+      "chars": 18875,
+      "registry_ids": [
+        "SRC-CLS-0011"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_2",
+      "book_title": "黄帝内经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "b4bf43b48d13640baf59fd0c89a4ba0b96b75c74328c0cdeab2c951c7671aa3a",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 187050,
+      "registry_ids": [
+        "SRC-CLS-0012"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_20",
+      "book_title": "景岳全书",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "9e6b30c5da8981ec2a8d2794b1badc832755c1ab0b010af27e192f3a35fb15ff",
+      "volumes": 4,
+      "chapters": 62,
+      "chars": 1041580,
+      "registry_ids": [
+        "SRC-CLS-0013"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_21",
+      "book_title": "类证治裁",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "441c989c774fe94566f6bba7cea8e4c5fdc8e26e0e2338755347405ad573b5d0",
+      "volumes": 1,
+      "chapters": 28,
+      "chars": 38240,
+      "registry_ids": [
+        "SRC-CLS-0014"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_22",
+      "book_title": "洗冤集录",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "678b58e37dc426b1ee78ac57f8af2eaa269a5f15563dafd4e9946bcda8ef067c",
+      "volumes": 1,
+      "chapters": 53,
+      "chars": 28344,
+      "registry_ids": [
+        "SRC-CLS-0015"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_23",
+      "book_title": "千金翼方",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "8ecc6abc81625a0b98f2e522ae7637e8ab8a2ba1bef61aa1d961a11e136f688c",
+      "volumes": 1,
+      "chapters": 30,
+      "chars": 376292,
+      "registry_ids": [
+        "SRC-CLS-0016"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_24",
+      "book_title": "针邪密要",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "ea69972b1c36cbdd9aa013da2e7aa9881d9edc091f28a7529a4ff3dae6b03ccb",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 608,
+      "registry_ids": [
+        "SRC-CLS-0017"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_25",
+      "book_title": "医方集解",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "1b7ba0d27ef9e2ff8de19b4a3cc443b876c9c6006763ac43ca97f63058208bf9",
+      "volumes": 1,
+      "chapters": 22,
+      "chars": 225635,
+      "registry_ids": [
+        "SRC-CLS-0018"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_26",
+      "book_title": "痧胀玉衡",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "f253fe901f0eb9b1753b6778d66499356e91011a5effceed2fa72da4bfa87101",
+      "volumes": 1,
+      "chapters": 6,
+      "chars": 13202,
+      "registry_ids": [
+        "SRC-CLS-0019"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_27",
+      "book_title": "滴天髓阐微",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "eea8e30cc14763e15d0b9ea35566e516a722a780ff10baff0927b672f87a33f3",
+      "volumes": 1,
+      "chapters": 63,
+      "chars": 137725,
+      "registry_ids": [
+        "SRC-CLS-0020"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_28",
+      "book_title": "傅青主女科",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "234a2ecf0ae7a22a9e3a83697fc651afe5fa7265c0663ce36f542f3a9684435f",
+      "volumes": 1,
+      "chapters": 129,
+      "chars": 52369,
+      "registry_ids": [
+        "SRC-CLS-0021"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_29",
+      "book_title": "鬼门十三针",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "fc8550a978691b7a959920d0431f959fac3c8df5bc6fc4c274c83f6b7844dffd",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 757,
+      "registry_ids": [
+        "SRC-CLS-0022"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_3",
+      "book_title": "金匮要略",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "2b3966b9607383e7d8a0d61d5b3c88c29fe57421cc57bc125979276ce442dd13",
+      "volumes": 1,
+      "chapters": 27,
+      "chars": 41161,
+      "registry_ids": [
+        "SRC-CLS-0023"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_30",
+      "book_title": "脉象口诀歌",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "316bf21693f6e36c2a0f763704ca494ecaea844660035daa29a12a5be318487a",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 1329,
+      "registry_ids": [
+        "SRC-CLS-0024"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_31",
+      "book_title": "奇经八脉考",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "4b484c5efacd83f967d9e0df7c645b05ffd2a7b797b22e4a862b862c6f513db4",
+      "volumes": 1,
+      "chapters": 16,
+      "chars": 15019,
+      "registry_ids": [
+        "SRC-CLS-0025"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_32",
+      "book_title": "铜人针灸经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "4d4c3eb5259792e5b050d6e6f016bf7909aab66e9a8eeb489b112a9fe09f428f",
+      "volumes": 7,
+      "chapters": 7,
+      "chars": 19724,
+      "registry_ids": [
+        "SRC-CLS-0026"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_33",
+      "book_title": "医学三字经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "0e42b4208ecd30a10a492cc87665bd68d4d5348e18f2f2ecf9ce4a6a52524b5f",
+      "volumes": 1,
+      "chapters": 50,
+      "chars": 49266,
+      "registry_ids": [
+        "SRC-CLS-0027"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_34",
+      "book_title": "医学源流论",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "1c4fdc79a07a64b3518af9017e0cf0af959e5abd8eb9fd9bc2055ea5a5f11adb",
+      "volumes": 1,
+      "chapters": 60,
+      "chars": 47498,
+      "registry_ids": [
+        "SRC-CLS-0028"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_35",
+      "book_title": "中医内科方剂索引",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "0f379be72316f4c48865a5e1a29fa93eee28098706bfa87f736fe2baa8db51d0",
+      "volumes": 1,
+      "chapters": 15,
+      "chars": 36173,
+      "registry_ids": [
+        "SRC-CLS-0029"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_4",
+      "book_title": "难经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "a9cd905b9c1665cd404d05f078b6d38afc8d54c32d7bdbaf0cab5970785b8563",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 15132,
+      "registry_ids": [
+        "SRC-CLS-0030"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_5",
+      "book_title": "脉经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "0cf38d5172c1c7f3a7bcb89a28bc51deaa693492bf9f88f781c6ba4efb793ba6",
+      "volumes": 11,
+      "chapters": 13,
+      "chars": 96472,
+      "registry_ids": [
+        "SRC-CLS-0031"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_6",
+      "book_title": "伤寒杂病论",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "a14e3222d78a8804f4a3bdecd00cc649cdf4bc0f67e866c32696245b88806e34",
+      "volumes": 1,
+      "chapters": 29,
+      "chars": 82685,
+      "registry_ids": [
+        "SRC-CLS-0032"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_7",
+      "book_title": "神农本草经",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "95f1c2bf606fb672ff928cdf78ec690cd0f60dea5e6901e40ba05215c3a4b627",
+      "volumes": 1,
+      "chapters": 34,
+      "chars": 82336,
+      "registry_ids": [
+        "SRC-CLS-0033"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_8",
+      "book_title": "汤头歌诀",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "24e31252fd829c7276d9d7fd842a9b40aa746b340a29243ac7979574ab56b8f4",
+      "volumes": 1,
+      "chapters": 23,
+      "chars": 54403,
+      "registry_ids": [
+        "SRC-CLS-0034"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "2_1_9",
+      "book_title": "温病条辨",
+      "category": "医",
+      "subcategory": "中医",
+      "sha256": "1d7278251b637461cd6f81c9b0cec52d48020b1695e9e9bb1c5e1c3a246dccf6",
+      "volumes": 7,
+      "chapters": 9,
+      "chars": 118235,
+      "registry_ids": [
+        "SRC-CLS-0035"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_1",
+      "book_title": "卜筮正宗",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "151a2d4fc259995af78905deb1f7676b369219f200cf9b1b07fa8b0e21e354da",
+      "volumes": 1,
+      "chapters": 11,
+      "chars": 142402,
+      "registry_ids": [
+        "SRC-CLS-0036"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_10",
+      "book_title": "易冒",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "51733ef8db6b54053a415156944dc04988a1d5ecc8d03017d30b8c36767b59c1",
+      "volumes": 1,
+      "chapters": 12,
+      "chars": 119000,
+      "registry_ids": [
+        "SRC-CLS-0037"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_11",
+      "book_title": "筮学指要",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "0e00df406cf3967af17c92c1bd7e858535e7bedaabba0111f5153e1ced997aae",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 2050,
+      "registry_ids": [
+        "SRC-CLS-0038"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_2",
+      "book_title": "增删卜易",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "46287d8280658de34a327781969b5cfb340db102ae8481304b9eb3cc824eafd0",
+      "volumes": 1,
+      "chapters": 8,
+      "chars": 184246,
+      "registry_ids": [
+        "SRC-CLS-0039"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_3",
+      "book_title": "京氏易传",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "7f924f093897ccf444a04448061052d5429fb0d8a3af4b1f815f1b0dc28cd52e",
+      "volumes": 2,
+      "chapters": 34,
+      "chars": 31798,
+      "registry_ids": [
+        "SRC-CLS-0040"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_4",
+      "book_title": "洞林秘诀",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "f21ca3224b5ecaa43ae5a6f7afb367f5963500582f61ce19f6911c0c760c9f20",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 3662,
+      "registry_ids": [
+        "SRC-CLS-0041"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_5",
+      "book_title": "黄金策",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "cc0b345c6dfc5447073f49bb2bd90283f2e4204dcd560c161dd7444c86c3341e",
+      "volumes": 1,
+      "chapters": 9,
+      "chars": 95901,
+      "registry_ids": [
+        "SRC-CLS-0042"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_6",
+      "book_title": "断易天机",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "aa0b69664154912561c1769303c15ad9d08a6e2fab9d33daeacffc52c33f914e",
+      "volumes": 5,
+      "chapters": 5,
+      "chars": 119952,
+      "registry_ids": [
+        "SRC-CLS-0043"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_7",
+      "book_title": "卜筮全书",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "01132698b7e1133532aca013dcab2513551e5c0599d56bcb8916522c650dc3bb",
+      "volumes": 1,
+      "chapters": 20,
+      "chars": 277599,
+      "registry_ids": [
+        "SRC-CLS-0044"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_8",
+      "book_title": "易林补遗",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "89a38c8047abd198c5fc0970336252ad9db97f865a12281dd69c65c0ffb8e3fa",
+      "volumes": 9,
+      "chapters": 12,
+      "chars": 124514,
+      "registry_ids": [
+        "SRC-CLS-0045"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_2_9",
+      "book_title": "易隐",
+      "category": "卜",
+      "subcategory": "六爻",
+      "sha256": "4963101ec905387dfb61d7f0c8c34c06032a4c9bbeb115e5519150ef34c9ba64",
+      "volumes": 9,
+      "chapters": 10,
+      "chars": 132443,
+      "registry_ids": [
+        "SRC-CLS-0046"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_1",
+      "book_title": "六壬学基本认识",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "0a5b3695314781a51d2479a9a457ec02d9abedd5ec322e511b7e14fc97a2fdd5",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 10195,
+      "registry_ids": [
+        "SRC-CLS-0047"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_10",
+      "book_title": "壬归",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "b4a34282f390fcc9f6b98ac821857329397e735369aa5ea5b945d37758129b89",
+      "volumes": 1,
+      "chapters": 7,
+      "chars": 31633,
+      "registry_ids": [
+        "SRC-CLS-0048"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_2",
+      "book_title": "大六壬断案",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "fd989e6100569c449068f1957ad45476bf2088b829577a9a2453c64285d3ee75",
+      "volumes": 5,
+      "chapters": 5,
+      "chars": 88478,
+      "registry_ids": [
+        "SRC-CLS-0049"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_3",
+      "book_title": "大六壬探原",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "29a5014c8dd460b18f1f9327d899ff5ed6665ae5ea62e05850bfcc7a5e810d23",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 68771,
+      "registry_ids": [
+        "SRC-CLS-0050"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_4",
+      "book_title": "大六壬心镜",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "e880968147b056ba94004b55543e6f57024663a382a83c34d8811ca83f9401ff",
+      "volumes": 9,
+      "chapters": 10,
+      "chars": 59177,
+      "registry_ids": [
+        "SRC-CLS-0051"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_5",
+      "book_title": "注解大六壬指南",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "f32b352d0e69a6b228d2901d73f5b212d539de0eaed5e511ce769cd9eb1521e8",
+      "volumes": 5,
+      "chapters": 6,
+      "chars": 106188,
+      "registry_ids": [
+        "SRC-CLS-0052"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_6",
+      "book_title": "六壬粹言",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "5c6a59de2b298e6ab30e53d11e2d92f38419b2d0190d0ad51baaa1bb081d28ec",
+      "volumes": 14,
+      "chapters": 14,
+      "chars": 77156,
+      "registry_ids": [
+        "SRC-CLS-0053"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_7",
+      "book_title": "六壬大全",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "ab1e624490d19cae5701bb68b66452687f7d3dcd9ed4eaa326eebacaae1af66e",
+      "volumes": 2,
+      "chapters": 13,
+      "chars": 283581,
+      "registry_ids": [
+        "SRC-CLS-0054"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_8",
+      "book_title": "壬学琐记",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "14453709858dc59d4d6cf7a6c55a3c00313e27be7e96ad9540d6183cbd0c0346",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 18392,
+      "registry_ids": [
+        "SRC-CLS-0055"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_5_9",
+      "book_title": "毕法赋",
+      "category": "卜",
+      "subcategory": "大六壬",
+      "sha256": "e769cf8ea258f4dc4eb95333f35f76f0e90a34984812ca783670200374276341",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 43134,
+      "registry_ids": [
+        "SRC-CLS-0056"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_1",
+      "book_title": "奇门遁甲入门基础",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "4f17ea9653199c2236c81386d0634d8a5039a87404f376045138a40da598a822",
+      "volumes": 1,
+      "chapters": 2,
+      "chars": 21777,
+      "registry_ids": [
+        "SRC-CLS-0057"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_2",
+      "book_title": "奇门遁甲专业知识",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "326613a48a6ea4ee6f206c53ca24573ca77837c3cbb1a4d81dffcf611070123a",
+      "volumes": 1,
+      "chapters": 11,
+      "chars": 11641,
+      "registry_ids": [
+        "SRC-CLS-0058"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_3",
+      "book_title": "奇门遁甲秘笈大全",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "6262d6a7c185460cb35f87a240bfa87472431a85538e1624d9c98bb885e7ca50",
+      "volumes": 30,
+      "chapters": 30,
+      "chars": 125569,
+      "registry_ids": [
+        "SRC-CLS-0059"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_4",
+      "book_title": "奇门遁甲统宗大全",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "31694faf24f60da0ee32abbb8a72026c4ce292833948e456c9d713e7db51d31f",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 54764,
+      "registry_ids": [
+        "SRC-CLS-0060"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_5",
+      "book_title": "奇门遁甲元灵经",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "723b6950e73e728f474d0582edd18188265ba017818e5be967b0c2e292942062",
+      "volumes": 13,
+      "chapters": 15,
+      "chars": 20059,
+      "registry_ids": [
+        "SRC-CLS-0061"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_6",
+      "book_title": "奇门法窍",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "45e7e8c3ae5ebac141dbd0afc55da8cc83e60c1522ddc4f1cb31e96a943dbf3d",
+      "volumes": 8,
+      "chapters": 8,
+      "chars": 98433,
+      "registry_ids": [
+        "SRC-CLS-0062"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_4_7",
+      "book_title": "御定奇门宝鉴",
+      "category": "卜",
+      "subcategory": "奇门遁甲",
+      "sha256": "71506b639a40b561042c48ea3b57493e5ca86a6f970a18f835b22d844980b58a",
+      "volumes": 1,
+      "chapters": 11,
+      "chars": 37028,
+      "registry_ids": [
+        "SRC-CLS-0063"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_1_1",
+      "book_title": "易经",
+      "category": "卜",
+      "subcategory": "易经",
+      "sha256": "5e1e67bdca87303636cbf8d47fea40a6e5d03f7aad698e08034616820a757bca",
+      "volumes": 1,
+      "chapters": 68,
+      "chars": 29287,
+      "registry_ids": [
+        "SRC-CLS-0064"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_1_2",
+      "book_title": "易传",
+      "category": "卜",
+      "subcategory": "易经",
+      "sha256": "2ca31b8d1d44c0ae5c688fb7548b4fb317db89d394ca77069c625012bfd9794e",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 8694,
+      "registry_ids": [
+        "SRC-CLS-0065"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_1_3",
+      "book_title": "东坡易传",
+      "category": "卜",
+      "subcategory": "易经",
+      "sha256": "79dc7a8851fbf8ce719ed84d11ea9bf50ed2b68bf5545909b7b6a7ac120cc9a9",
+      "volumes": 1,
+      "chapters": 64,
+      "chars": 87480,
+      "registry_ids": [
+        "SRC-CLS-0066"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_3_1",
+      "book_title": "皇极经世",
+      "category": "卜",
+      "subcategory": "梅花易数",
+      "sha256": "32b0716ce3249adcec8eede641aa211dd04d8ff5733b5430e69e720d899c3376",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 73535,
+      "registry_ids": [
+        "SRC-CLS-0067"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_3_2",
+      "book_title": "梅花易数",
+      "category": "卜",
+      "subcategory": "梅花易数",
+      "sha256": "b3a9484d59e42089b57151d1b37954116fbfa82a0bef932bd184a5d2a5bf382a",
+      "volumes": 4,
+      "chapters": 6,
+      "chars": 44933,
+      "registry_ids": [
+        "SRC-CLS-0068"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "5_3_3",
+      "book_title": "皇极经世书",
+      "category": "卜",
+      "subcategory": "梅花易数",
+      "sha256": "510987f40277e450ba8b9c47a773c25310f6a8f259ca246269424b0cf8d7a5cd",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 130309,
+      "registry_ids": [
+        "SRC-CLS-0069"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_3_1",
+      "book_title": "星学大成",
+      "category": "命",
+      "subcategory": "七政四余",
+      "sha256": "f0194b6c0d216cd400f981203d84716a19dccd1c477259a11f66f99d60ef182a",
+      "volumes": 3,
+      "chapters": 15,
+      "chars": 22538,
+      "registry_ids": [
+        "SRC-CLS-0070"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_3_2",
+      "book_title": "星学大成-杂诗",
+      "category": "命",
+      "subcategory": "七政四余",
+      "sha256": "0f6bbb0e1af52a311848a37161103fffe2ccdb3a019ab584c66dd70fdad60128",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 4045,
+      "registry_ids": [
+        "SRC-CLS-0071"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_1",
+      "book_title": "渊海子平",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "63107481eaedf4200dd082f410c2dfe4a4b68c0a2f16227004959c50659a2dfd",
+      "volumes": 7,
+      "chapters": 304,
+      "chars": 281813,
+      "registry_ids": [
+        "SRC-CLS-0072"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_10",
+      "book_title": "李虚中命书",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "f8a49eda6c12824b0d24844a19c060bf21f54bb5ce02a79c0e99f551fd0c6b44",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 26504,
+      "registry_ids": [
+        "SRC-CLS-0073"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_11",
+      "book_title": "五行大义",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "03a106e1b3df9518766ec5457a4c68c78fefb6b4a78bd28714eb35a6b7b1ae57",
+      "volumes": 1,
+      "chapters": 8,
+      "chars": 112427,
+      "registry_ids": [
+        "SRC-CLS-0074"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_12",
+      "book_title": "玉照定真经",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "8c96a2da0169b3d852914660210b0e7339357f451f25e73f589bdd6716f1f8e1",
+      "volumes": 1,
+      "chapters": 19,
+      "chars": 3745,
+      "registry_ids": [
+        "SRC-CLS-0075"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_13",
+      "book_title": "五行精纪",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "5aca629a4af64283bc5cc7d0825013a77ec5a497b959d75e5a4bb72a20642dbf",
+      "volumes": 20,
+      "chapters": 32,
+      "chars": 108601,
+      "registry_ids": [
+        "SRC-CLS-0076"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_14",
+      "book_title": "星平会海",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "4d3ba03e199bcff208b0f03fa7a244c2944aa6369146f91846d5553c4d7fad20",
+      "volumes": 9,
+      "chapters": 9,
+      "chars": 1924,
+      "registry_ids": [
+        "SRC-CLS-0077"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_15",
+      "book_title": "八字提要",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "3bcf796cd3204ba33e06b9c0e93122725c4523fb2aea92d34314092902da960b",
+      "volumes": 12,
+      "chapters": 120,
+      "chars": 131624,
+      "registry_ids": [
+        "SRC-CLS-0078"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_16",
+      "book_title": "鬼谷遗文",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "17a22acd42e3696bbdb25b49b370ae6cb0f4a5459728ca7e6c11666d7480818b",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 12938,
+      "registry_ids": [
+        "SRC-CLS-0079"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_17",
+      "book_title": "呱呱集",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "cd730c1074f5e3bba71ccc6b4bc7d27344c229a0b2dc380101f5aebb3d3812d5",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 80690,
+      "registry_ids": [
+        "SRC-CLS-0080"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_18",
+      "book_title": "命理约言",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "20bce5f9176cd370291f457f587d48921fa3f81362c850d2de0b774f944aa3f9",
+      "volumes": 4,
+      "chapters": 123,
+      "chars": 55799,
+      "registry_ids": [
+        "SRC-CLS-0081"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_19",
+      "book_title": "造化元钥评注",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "591fba52e670ca14d0a34d95199614c43cc531e75a7165994f85e90500e64ecc",
+      "volumes": 1,
+      "chapters": 19,
+      "chars": 17625,
+      "registry_ids": [
+        "SRC-CLS-0082"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_2",
+      "book_title": "子平真诠",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "6ca85de224466c1a161738a1f6e87da21a716b16441e46838b3fb16c843eb7da",
+      "volumes": 1,
+      "chapters": 51,
+      "chars": 110363,
+      "registry_ids": [
+        "SRC-CLS-0083"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_20",
+      "book_title": "子平管见",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "f82a2813a81738a88c1cf355da2fa40fc5806b7f5a21d2c2be620c1eaa71cf8e",
+      "volumes": 1,
+      "chapters": 54,
+      "chars": 25568,
+      "registry_ids": [
+        "SRC-CLS-0084"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_21",
+      "book_title": "御定子平",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "33516cf0fb1bd2f1ac75d00c37a6367705fa3ef3a0bb3f7348e3e00a38727bc1",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 5282,
+      "registry_ids": [
+        "SRC-CLS-0085"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_22",
+      "book_title": "星命总括",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "ac522ad1460799421cd9b898c607ac5f70c5e8682c62840a7fe58a94c282797e",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 43995,
+      "registry_ids": [
+        "SRC-CLS-0086"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_23",
+      "book_title": "月谈赋",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "ecf801811709d8ddf8a0cc6e3d480ace982765a6b1d39bd121c266791af5437f",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 4386,
+      "registry_ids": [
+        "SRC-CLS-0087"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_24",
+      "book_title": "珞琭子消息赋",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "436d2c45ae4a3aa748e9860e2d2322c31d1a78b5e4b7de7558e679e41d6ce691",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 25144,
+      "registry_ids": [
+        "SRC-CLS-0088"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_25",
+      "book_title": "星命抉古录",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "a18af4505588be85707b65c78112cb38ac80d3474111e96b57f97679f1fe60c2",
+      "volumes": 2,
+      "chapters": 9,
+      "chars": 26456,
+      "registry_ids": [
+        "SRC-CLS-0089"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_26",
+      "book_title": "兰台妙选原文",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "ba34dfd14c051c09859ade49a45bbc3d10885588106a402ca8459fdbac770b98",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 19610,
+      "registry_ids": [
+        "SRC-CLS-0090"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_3",
+      "book_title": "千里命稿",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "a964a55de8e737ec898f4d9fcd465163fc415b32f2862a506ef7b85474702acd",
+      "volumes": 1,
+      "chapters": 23,
+      "chars": 110207,
+      "registry_ids": [
+        "SRC-CLS-0091"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_4",
+      "book_title": "穷通宝鉴",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "7b9dc34050109baf45b217a2b559281d6fcac767dbb49fb6ea866cb3461e7c17",
+      "volumes": 11,
+      "chapters": 114,
+      "chars": 186406,
+      "registry_ids": [
+        "SRC-CLS-0092"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_5",
+      "book_title": "三命通会",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "2e3b06715d7cff0d3beec403d880ff043065f86e39cfb9a7d718aeb184c37720",
+      "volumes": 12,
+      "chapters": 381,
+      "chars": 320371,
+      "registry_ids": [
+        "SRC-CLS-0093"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_6",
+      "book_title": "滴天髓-原文",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "45fb8a6b30493b192418c674525bea3a76dcd62cc74a48faef9703a9c9cc4467",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 3154,
+      "registry_ids": [
+        "SRC-CLS-0094"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_7",
+      "book_title": "滴天髓阐微",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "ffb91dc1fcf9076142ca287392756848517142d2f6d390eaf96fd10ed8f0b2b1",
+      "volumes": 1,
+      "chapters": 65,
+      "chars": 141191,
+      "registry_ids": [
+        "SRC-CLS-0095"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_8",
+      "book_title": "神峰通考",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "113f6648403a7a3b8e9987f390f3e25e4244247c1b7790fc830f05d6f4cb590e",
+      "volumes": 6,
+      "chapters": 113,
+      "chars": 153485,
+      "registry_ids": [
+        "SRC-CLS-0096"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_1_9",
+      "book_title": "命理探原",
+      "category": "命",
+      "subcategory": "八字",
+      "sha256": "be5d1f0991370a9feee4abc64d0bb2ebbdc76170015876d9ff283cb1eed56f5a",
+      "volumes": 9,
+      "chapters": 10,
+      "chars": 56264,
+      "registry_ids": [
+        "SRC-CLS-0097"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_1",
+      "book_title": "斗数发微论",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "83f2a9ba70b9a7de5256aae4136b60b6e5102cbc497bc0908447e81bb9e6dc27",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 462,
+      "registry_ids": [
+        "SRC-CLS-0098"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_2",
+      "book_title": "斗数骨髓赋",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "8f2e04c0aa3c2c5a163d36c85591dddf0054fb64c9cbaa19bfdfd8f912a15acc",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 14845,
+      "registry_ids": [
+        "SRC-CLS-0099"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_3",
+      "book_title": "观音经验谈",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "af8c2bd5b4a67988efb58e9359e84a4e41ef522e56237ad9a41654349af2fb89",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 2567,
+      "registry_ids": [
+        "SRC-CLS-0100"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_4",
+      "book_title": "女命骨髓赋",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "4aa686aa0e2a9c09a6cd8b067effaba995c9a294149186ebfd727bae3231e2a4",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 326,
+      "registry_ids": [
+        "SRC-CLS-0101"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_5",
+      "book_title": "十喻歌",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "0b70bc3c821a3c8b25a48dfc55be2be9b0db0a10d2669c4fa18130bfc0b9d8cd",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 233,
+      "registry_ids": [
+        "SRC-CLS-0102"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_6",
+      "book_title": "玄微论",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "182b8b10d09ee26094ec7ebcb393a4f76c46ff7cc74438ccccd7260ec5e6c8a0",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 828,
+      "registry_ids": [
+        "SRC-CLS-0103"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_7",
+      "book_title": "增补太微赋",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "5965e5c1ac2f64d7040bce142419c93e5e020ab3722f11d23017ef965a7abadf",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 692,
+      "registry_ids": [
+        "SRC-CLS-0104"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "3_2_8",
+      "book_title": "重补斗数彀率",
+      "category": "命",
+      "subcategory": "紫微斗数",
+      "sha256": "78f66a3741f6583cf4201eddb04bee283091751c56a90f4cbfd6b6d4069a7c71",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 453,
+      "registry_ids": [
+        "SRC-CLS-0105"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_2_1",
+      "book_title": "八段锦",
+      "category": "山",
+      "subcategory": "功法",
+      "sha256": "3891c44c520021899fc5dad03c0189318d025dee4fd7186710915a1df063bbf7",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 2192,
+      "registry_ids": [
+        "SRC-CLS-0106"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_2_2",
+      "book_title": "太极拳",
+      "category": "山",
+      "subcategory": "功法",
+      "sha256": "0ab18175455bd578023eb5b0e56c68aac5df7b2c35bdd7d07fd383f3154059d8",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 8718,
+      "registry_ids": [
+        "SRC-CLS-0107"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_2_3",
+      "book_title": "五禽戏",
+      "category": "山",
+      "subcategory": "功法",
+      "sha256": "a758c35011e847e004c2f3bf652617cf14312648af223bfc82bdd4c7420f99e9",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 7100,
+      "registry_ids": [
+        "SRC-CLS-0108"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_2_4",
+      "book_title": "易筋经",
+      "category": "山",
+      "subcategory": "功法",
+      "sha256": "9866cb80e40e4c87f23cea27bc87bd686e3d362bd1ad758a615fb3727703ada8",
+      "volumes": 1,
+      "chapters": 13,
+      "chars": 5051,
+      "registry_ids": [
+        "SRC-CLS-0109"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_1",
+      "book_title": "道德经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "8b94f4025e1a72698f6383a6af3a6800b49eacf123951292412b67893f44597f",
+      "volumes": 1,
+      "chapters": 74,
+      "chars": 7421,
+      "registry_ids": [
+        "SRC-CLS-0110"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_10",
+      "book_title": "黄帝阴符经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "cb17f0ec087d86b7df070c999fedd9086a1f4bbb5ed89f7d4dd99ce8da129d93",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 565,
+      "registry_ids": [
+        "SRC-CLS-0111"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_11",
+      "book_title": "黄庭内景经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "5de870bf47d118794df2cb487993fa88da75bcc07f8347c95e183073b20d531c",
+      "volumes": 1,
+      "chapters": 36,
+      "chars": 3684,
+      "registry_ids": [
+        "SRC-CLS-0112"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_12",
+      "book_title": "黄庭外景经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "42c78a608ed64ab5040c4e898a138e91366dd6e0f2f635a8385cb83ebf8d9052",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 1670,
+      "registry_ids": [
+        "SRC-CLS-0113"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_13",
+      "book_title": "周易参同契",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "21056a65431598d98bf2f594112307327643ce8a4c7a066d3e602519a05a92ea",
+      "volumes": 1,
+      "chapters": 35,
+      "chars": 7665,
+      "registry_ids": [
+        "SRC-CLS-0114"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_14",
+      "book_title": "太上黄庭中景经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "11617fb8f50f32b91db5104e171d87529191bf0f71168b0f27c8062a73271dcb",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 9003,
+      "registry_ids": [
+        "SRC-CLS-0115"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_2",
+      "book_title": "下清宫",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "0e25762746ff11df674c401b456f641f35b3d24dc995ecb4ad09a18ffe1f8119",
+      "volumes": 1,
+      "chapters": 8,
+      "chars": 106479,
+      "registry_ids": [
+        "SRC-CLS-0116"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_3",
+      "book_title": "六字诀",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "be213cd7ef68b7c13781db83c5df0d0d181a06548c54b14dd767bc2ba6ab4f3b",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 2023,
+      "registry_ids": [
+        "SRC-CLS-0117"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_4",
+      "book_title": "清静经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "87e1713a0559727437c16c473a7ecf8dccf82915199bd6c81c48a0ec4d102709",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 672,
+      "registry_ids": [
+        "SRC-CLS-0118"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_5",
+      "book_title": "心经",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "89628d64342459c47bd8108931640632d2bf1f2074b3c16b8b7a29bfd29443ba",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 326,
+      "registry_ids": [
+        "SRC-CLS-0119"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_6",
+      "book_title": "庄子",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "bae538609bda973da0dbe484acca7b42f59ba0aa3ac4a3019f7d7c4981c5c04b",
+      "volumes": 1,
+      "chapters": 33,
+      "chars": 82102,
+      "registry_ids": [
+        "SRC-CLS-0120"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_7",
+      "book_title": "列子",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "3718684fc41631538b61a2d41be5277214da3ec5f2a1df4ec9afb52683b3a2ff",
+      "volumes": 1,
+      "chapters": 8,
+      "chars": 38160,
+      "registry_ids": [
+        "SRC-CLS-0121"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_8",
+      "book_title": "淮南子",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "bc18da6df09d138fcfe4013b557c385b232af6bf17a972f090c3ce487b0d721f",
+      "volumes": 23,
+      "chapters": 23,
+      "chars": 155675,
+      "registry_ids": [
+        "SRC-CLS-0122"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "1_1_9",
+      "book_title": "皇极经世",
+      "category": "山",
+      "subcategory": "拳法",
+      "sha256": "3271a89c40dec4030b118420cb6bfa33a2cfe8dedf864c8f8c021eaff97457d9",
+      "volumes": 10,
+      "chapters": 22,
+      "chars": 48825,
+      "registry_ids": [
+        "SRC-CLS-0123"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_1",
+      "book_title": "冰鉴",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "6294ec672b3a8170fb5d85fb842d86269525327b1fe2e87fe9cae9b1a43c559a",
+      "volumes": 1,
+      "chapters": 7,
+      "chars": 3308,
+      "registry_ids": [
+        "SRC-CLS-0124"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_2",
+      "book_title": "公笃相法",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "c119fe6da3cde89fe3f33ff5a5714c149cf95646b67191ab0d80ec14ba38759f",
+      "volumes": 14,
+      "chapters": 14,
+      "chars": 311303,
+      "registry_ids": [
+        "SRC-CLS-0125"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_3",
+      "book_title": "观人于微",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "75dee1b0159f62378026ddf0363785cd8557dea4c33f645d31090d38fbc03ea4",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 15511,
+      "registry_ids": [
+        "SRC-CLS-0126"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_4",
+      "book_title": "金较剪",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "8156dc9871697ab5709577bf4d6d005b64d4991d8bcc64c5fea778e063af4d6b",
+      "volumes": 1,
+      "chapters": 6,
+      "chars": 2859,
+      "registry_ids": [
+        "SRC-CLS-0127"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_5",
+      "book_title": "柳庄神相",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "8ea1ee57a4b92d28d81a9477261208816fa8a794228d08e81bcd23db7c1a3bc7",
+      "volumes": 1,
+      "chapters": 110,
+      "chars": 52034,
+      "registry_ids": [
+        "SRC-CLS-0128"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_6",
+      "book_title": "麻衣神相",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "2b94c76f5498fb14962d68a12414c4d2ff63ea603230a7f4bf0f84a875ad00a7",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 8974,
+      "registry_ids": [
+        "SRC-CLS-0129"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_7",
+      "book_title": "神相全编",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "d723eabb9e54f03f56172e42e070922f49a851429ee4ea0ee28bc19e9b8ba8c5",
+      "volumes": 3,
+      "chapters": 4,
+      "chars": 41168,
+      "registry_ids": [
+        "SRC-CLS-0130"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_8",
+      "book_title": "神相铁关刀",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "9d6f8c0504cf5a0fe3909a46ce29a2d20d369537ae057ff1a70d81fb82cc39cd",
+      "volumes": 5,
+      "chapters": 5,
+      "chars": 29758,
+      "registry_ids": [
+        "SRC-CLS-0131"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_2_9",
+      "book_title": "太清神鉴",
+      "category": "相",
+      "subcategory": "人相",
+      "sha256": "67b7971464b1b347bd31476d9d5b0b5d1d89013927dedd7df5efc8785b1106b9",
+      "volumes": 7,
+      "chapters": 8,
+      "chars": 50639,
+      "registry_ids": [
+        "SRC-CLS-0132"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_1",
+      "book_title": "博山篇",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "44e853af9c3092fe7a522342b745261c3e240e94603c1db72bcd6b412bd97958",
+      "volumes": 1,
+      "chapters": 8,
+      "chars": 8524,
+      "registry_ids": [
+        "SRC-CLS-0133"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_10",
+      "book_title": "雪心赋",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "b6004814a2041d1f0d10925599b75be124f9a70072aef8c1e88db52c27ed1aad",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 7239,
+      "registry_ids": [
+        "SRC-CLS-0134"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_11",
+      "book_title": "阳宅十书",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "3619de4a1c078978ee4d17f8741423cfc2dc4c20da2c6679cb60177cc1cbcde7",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 40818,
+      "registry_ids": [
+        "SRC-CLS-0135"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_12",
+      "book_title": "玉尺经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "6adb9de06b8f53c6f9d943eb83e207176d847a07a82c3c8d78647571bc79268e",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 2301,
+      "registry_ids": [
+        "SRC-CLS-0136"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_13",
+      "book_title": "葬法倒杖",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "27365af8b72a5b36176bb8127a3fc8ef705376f8b755dc58b6c1a9153e7ba87f",
+      "volumes": 1,
+      "chapters": 2,
+      "chars": 7628,
+      "registry_ids": [
+        "SRC-CLS-0137"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_14",
+      "book_title": "葬经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "d93701e537b51c76aa55199dbe818a8368832b3417bc215c9dfbf3f845f035ce",
+      "volumes": 1,
+      "chapters": 2,
+      "chars": 3179,
+      "registry_ids": [
+        "SRC-CLS-0138"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_15",
+      "book_title": "葬经翼",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "c86b947853518d394404ff2e4f12e79e23478cca0c2904a6572e750a7b329ce8",
+      "volumes": 1,
+      "chapters": 12,
+      "chars": 7599,
+      "registry_ids": [
+        "SRC-CLS-0139"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_16",
+      "book_title": "宅经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "48e30838c1365ced3cc938d40325a95b9ef149dc635176f3a2432fc521c9e572",
+      "volumes": 1,
+      "chapters": 3,
+      "chars": 7276,
+      "registry_ids": [
+        "SRC-CLS-0140"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_2",
+      "book_title": "催官篇",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "11fb52f22d3d331e4f274e4dbe81c2f3a43f9b48a9a1840bcc7a3ac34ef2e0e7",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 5918,
+      "registry_ids": [
+        "SRC-CLS-0141"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_3",
+      "book_title": "地理正宗",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "6bba419e70d6e09ee0b5d4f808a80b8ab3470580a6340af93312b9af8aad5dff",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 798,
+      "registry_ids": [
+        "SRC-CLS-0142"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_4",
+      "book_title": "发微论",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "ec34cdf36539358dcf03fd8d1414125f37a8bd1f7fbbe9a624ae85308ab8f4fe",
+      "volumes": 1,
+      "chapters": 15,
+      "chars": 5600,
+      "registry_ids": [
+        "SRC-CLS-0143"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_5",
+      "book_title": "撼龙经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "6265c7f64da80a256c3d1434cc8750f4c42c4e28fce19963bf8060f57cda83dc",
+      "volumes": 1,
+      "chapters": 14,
+      "chars": 32889,
+      "registry_ids": [
+        "SRC-CLS-0144"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_6",
+      "book_title": "金锁玉关经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "35455d27a47540aed3b6c4b705caa217147298056e4334aaf861dc2a99995a8d",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 3580,
+      "registry_ids": [
+        "SRC-CLS-0145"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_7",
+      "book_title": "青囊经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "5a09570ea05f66bbee11989708c6130b7e1fd76e0e51dc2e1c5a45bba35bd150",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 3066,
+      "registry_ids": [
+        "SRC-CLS-0146"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_8",
+      "book_title": "入地眼全书",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "77d1f046b08c4fa4873efe3a6245d3ee22b6742fd8ee88cc45b2b575e500bc7e",
+      "volumes": 6,
+      "chapters": 6,
+      "chars": 18133,
+      "registry_ids": [
+        "SRC-CLS-0147"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_1_9",
+      "book_title": "水龙经",
+      "category": "相",
+      "subcategory": "地相",
+      "sha256": "9e2368d6c1ca2285fa991491317a507cfabb7177f2d4ad00e572ef55b4390fba",
+      "volumes": 1,
+      "chapters": 5,
+      "chars": 3990,
+      "registry_ids": [
+        "SRC-CLS-0148"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_1",
+      "book_title": "汉书天文志",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "a614d89f47b5f434ed635155700f70307d2bd693f6e601bce57feba2d9bdf884",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 847,
+      "registry_ids": [
+        "SRC-CLS-0149"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_2",
+      "book_title": "灵宪",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "64e60ef321e31d81cad0c2092f478eff3a00e594e37e207c204949f457134a81",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 1836,
+      "registry_ids": [
+        "SRC-CLS-0150"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_3",
+      "book_title": "烧饼歌",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "718bc5d979a2b4d170ea3b638c3d35826a4abd9fcd45fa924e46ebbafe118239",
+      "volumes": 1,
+      "chapters": 1,
+      "chars": 5933,
+      "registry_ids": [
+        "SRC-CLS-0151"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_4",
+      "book_title": "史记天官书",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "a5a0108f3b60a2d88ecb665d9f2d8fb3fb814964cb31a22bcc5b176ada1efeea",
+      "volumes": 1,
+      "chapters": 10,
+      "chars": 11583,
+      "registry_ids": [
+        "SRC-CLS-0152"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_5",
+      "book_title": "天工开物",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "c4323714b635f8055f9119e577ed810bc77e2881d3d68515f8fb2fd5b2ad9852",
+      "volumes": 1,
+      "chapters": 4,
+      "chars": 13217,
+      "registry_ids": [
+        "SRC-CLS-0153"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    },
+    {
+      "book_id": "4_3_6",
+      "book_title": "推背图",
+      "category": "相",
+      "subcategory": "星相",
+      "sha256": "719f192b6f8caf39d32ae0a9672f6c45754d9407e76097751ded514ddaf18d35",
+      "volumes": 1,
+      "chapters": 6,
+      "chars": 3638,
+      "registry_ids": [
+        "SRC-CLS-0154"
+      ],
+      "cleaned_chapter_integrity": "PASS",
+      "base_edition_and_transcription": "SOURCE_PENDING",
+      "distribution_rights": "NOT_VERIFIED"
+    }
+  ]
+}

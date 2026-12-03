@@ -1,0 +1,22 @@
+{
+  "batch": "h-wangshuai-zhengguan-20261130",
+  "agent": "ZCode",
+  "source_id": "SRC-00004",
+  "quotes": [
+    {"key": "JP-WUXING-STRENGTH-01", "pdf": 36, "chars_head": "五行体休王者，春则木王，火相，水休，金囚，土死。夏则火王，土相，木休，水囚，金死。六月则土王，金相，火休，木囚，水死。", "card": "BZ-RULE-000001", "verdict": "corroborated_three_rows_only"},
+    {"key": "JP-WUXING-TAB-03", "pdf": 34, "chars_head": "木，受气于申，胎于酉，养于戌，生于亥，沐浴于子，冠带于丑，临官于寅，王于卯", "card": "BZ-RULE-000012", "verdict": "corroborated"},
+    {"key": "ZQ-JP2-GEJU-03", "pdf": 213, "chars_head": "如甲用辛为官，生于八月中气之后，金旺在酉，故谓之正官。如天干不透出辛字，却地支有巳酉丑，虽不生于八月中气之后，亦可言官。大要身旺", "card": "BZ-RULE-000022", "verdict": "corroborated_paths_A_and_C"},
+    {"key": "ZQ-JP2-GEJU-04", "pdf": 213, "chars_head": "大凡官星多，则杂务要除而清之，乃可发福。若官星多反行官运，亦不济事。", "card": "BZ-RULE-000022", "verdict": "corroborated_officer_many_observation"},
+    {"key": "ZQ-JP2-YUNCHENG-10", "pdf": 263, "chars_head": "正官见杀及伤官，刑冲破害，岁运相并必死。", "card": null, "verdict": "no_approved_card_page_recorded_as_locator_only"},
+    {"key": "ZQ-JP2-WANGSHUAI-02", "pdf": 211, "chars_head": "看命要审节气浅深，旺相休囚，去留舒配，顺逆向背之理。只以中和为贵命", "card": null, "verdict": "context_only"},
+    {"key": "ZQ-JP2-WANGSHUAI-03", "pdf": 212, "chars_head": "年时露出财官，须要身旺。如身衰财旺，但多反破财伤妻。", "card": null, "verdict": "context_only"}
+  ],
+  "rules_added": ["wang-seasonal", "changsheng-month", "roots-peers", "zhenguan-pattern"],
+  "tests": "gateway/reading-pattern.test.mjs",
+  "test_node": "22.23.5",
+  "unknowns_preserved": ["verified_strength", "rescue", "year_luck", "off-window seasonal rows", "pre-zhongqi transparent-officer path"],
+  "schools": {"included": ["all", "渊海子平", "五行大义"], "excluded": ["朱鹊桥", "沈氏子平真诠", "梁湘润"]},
+  "card_decisions_unchanged": 26,
+  "human_review": "NOT_RUN",
+  "registered_agent_e2e": "NOT_RUN"
+}

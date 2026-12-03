@@ -1,0 +1,202 @@
+[
+  {
+    "id": "before-lichun-reverse",
+    "birth": "2024-02-04T16:26:00+08:00",
+    "sex": "male",
+    "independent_direction": "backward",
+    "repository_direction": "backward",
+    "independent_anchor": [
+      "小寒",
+      "2024-01-06T04:49:22.527000+08:00"
+    ],
+    "repository_anchor": [
+      "小寒",
+      "2024-01-06T04:49:22+08:00"
+    ],
+    "independent_civil_start": "2033-12-02T17:40:56.760000+08:00",
+    "independent_using_repository_anchor": "2033-12-02T17:42:00+08:00",
+    "repository_start": "2033-12-02T17:42:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": 63.24
+  },
+  {
+    "id": "before-lichun-forward",
+    "birth": "2024-02-04T16:26:00+08:00",
+    "sex": "female",
+    "independent_direction": "forward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "立春",
+      "2024-02-04T16:27:07.599000+08:00"
+    ],
+    "repository_anchor": [
+      "立春",
+      "2024-02-04T16:27:07+08:00"
+    ],
+    "independent_civil_start": "2024-02-04T18:41:11.880000+08:00",
+    "independent_using_repository_anchor": "2024-02-04T18:40:00+08:00",
+    "repository_start": "2024-02-04T18:40:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -71.88
+  },
+  {
+    "id": "same-minute-before-crossing",
+    "birth": "2024-02-04T16:27:00+08:00",
+    "sex": "male",
+    "independent_direction": "backward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "小寒",
+      "2024-01-06T04:49:22.527000+08:00"
+    ],
+    "repository_anchor": [
+      "立春",
+      "2024-02-04T16:27:07+08:00"
+    ],
+    "independent_civil_start": "2033-12-02T19:41:56.760000+08:00",
+    "independent_using_repository_anchor": "2024-02-04T16:41:00+08:00",
+    "repository_start": "2024-02-04T16:41:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -310100456.76
+  },
+  {
+    "id": "same-minute-after-crossing",
+    "birth": "2024-02-04T16:27:30+08:00",
+    "sex": "male",
+    "independent_direction": "forward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "惊蛰",
+      "2024-03-05T10:22:46.170000+08:00"
+    ],
+    "repository_anchor": [
+      "立春",
+      "2024-02-04T16:27:07+08:00"
+    ],
+    "independent_civil_start": "2034-01-03T06:59:50.400000+08:00",
+    "independent_using_repository_anchor": "2024-02-04T17:13:30+08:00",
+    "repository_start": "2024-02-04T17:13:30+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -312817580.4
+  },
+  {
+    "id": "after-lichun-forward",
+    "birth": "2024-02-04T16:28:00+08:00",
+    "sex": "male",
+    "independent_direction": "forward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "惊蛰",
+      "2024-03-05T10:22:46.170000+08:00"
+    ],
+    "repository_anchor": [
+      "惊蛰",
+      "2024-03-05T10:22:45+08:00"
+    ],
+    "independent_civil_start": "2034-01-03T06:00:20.400000+08:00",
+    "independent_using_repository_anchor": "2034-01-03T05:58:00+08:00",
+    "repository_start": "2034-01-03T05:58:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -140.4
+  },
+  {
+    "id": "after-lichun-reverse",
+    "birth": "2024-02-04T16:28:00+08:00",
+    "sex": "female",
+    "independent_direction": "backward",
+    "repository_direction": "backward",
+    "independent_anchor": [
+      "立春",
+      "2024-02-04T16:27:07.599000+08:00"
+    ],
+    "repository_anchor": [
+      "立春",
+      "2024-02-04T16:27:07+08:00"
+    ],
+    "independent_civil_start": "2024-02-04T18:12:48.120000+08:00",
+    "independent_using_repository_anchor": "2024-02-04T18:14:00+08:00",
+    "repository_start": "2024-02-04T18:14:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": 71.88
+  },
+  {
+    "id": "year-crossing-forward",
+    "birth": "2023-12-31T23:55:00+08:00",
+    "sex": "female",
+    "independent_direction": "forward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "小寒",
+      "2024-01-06T04:49:22.527000+08:00"
+    ],
+    "repository_anchor": [
+      "小寒",
+      "2024-01-06T04:49:22+08:00"
+    ],
+    "independent_civil_start": "2025-09-25T12:40:03.240000+08:00",
+    "independent_using_repository_anchor": "2025-09-25T12:39:00+08:00",
+    "repository_start": "2025-09-25T12:39:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -63.24
+  },
+  {
+    "id": "year-crossing-reverse",
+    "birth": "2024-01-01T00:05:00+08:00",
+    "sex": "male",
+    "independent_direction": "backward",
+    "repository_direction": "backward",
+    "independent_anchor": [
+      "大雪",
+      "2023-12-07T17:32:57.091000+08:00"
+    ],
+    "repository_anchor": [
+      "大雪",
+      "2023-12-07T17:32:55+08:00"
+    ],
+    "independent_civil_start": "2032-02-03T16:10:49.080000+08:00",
+    "independent_using_repository_anchor": "2032-02-03T16:15:00+08:00",
+    "repository_start": "2032-02-03T16:15:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": 250.92
+  },
+  {
+    "id": "before-march-jie",
+    "birth": "1995-03-06T09:15:00+08:00",
+    "sex": "female",
+    "independent_direction": "forward",
+    "repository_direction": "forward",
+    "independent_anchor": [
+      "惊蛰",
+      "1995-03-06T09:16:03.267000+08:00"
+    ],
+    "repository_anchor": [
+      "惊蛰",
+      "1995-03-06T09:16:04+08:00"
+    ],
+    "independent_civil_start": "1995-03-06T11:21:32.040000+08:00",
+    "independent_using_repository_anchor": "1995-03-06T11:23:00+08:00",
+    "repository_start": "1995-03-06T11:23:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": 87.96
+  },
+  {
+    "id": "after-march-jie",
+    "birth": "1995-03-06T09:17:00+08:00",
+    "sex": "male",
+    "independent_direction": "backward",
+    "repository_direction": "backward",
+    "independent_anchor": [
+      "惊蛰",
+      "1995-03-06T09:16:03.267000+08:00"
+    ],
+    "repository_anchor": [
+      "惊蛰",
+      "1995-03-06T09:16:04+08:00"
+    ],
+    "independent_civil_start": "1995-03-06T11:10:27.960000+08:00",
+    "independent_using_repository_anchor": "1995-03-06T11:09:00+08:00",
+    "repository_start": "1995-03-06T11:09:00+08:00",
+    "fold_only_delta_seconds": 0.0,
+    "end_to_end_delta_seconds": -87.96
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "api_version",
+    "status",
+    "knowledge_commit",
+    "evidence",
+    "navigation",
+    "limitations",
+    "knowledge_conflicts"
+  ],
+  "properties": {
+    "api_version": {
+      "const": "wenzhen.evidence.v1"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "partial"
+      ]
+    },
+    "knowledge_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/knowledge.defs.schema.json#/$defs/approved_rule"
+          },
+          {
+            "required": [
+              "application_status"
+            ],
+            "properties": {
+              "application_status": {
+                "enum": [
+                  "quarantined",
+                  "scope_evaluation_required"
+                ]
+              }
+            }
+          }
+        ],
+        "unevaluatedProperties": false
+      }
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "corpus_id",
+          "sha256",
+          "authorized_use"
+        ],
+        "properties": {
+          "authorized_use": {
+            "const": "metadata_navigation_only"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "knowledge_conflicts": {
+      "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/knowledge.defs.schema.json#/$defs/conflict_navigation"
+    },
+    "corpus_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    }
+  },
+  "additionalProperties": false
+}

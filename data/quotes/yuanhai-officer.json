@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "source_id": "YH-WIKISOURCE-2593607",
+    "system": "bazi",
+    "edition": "维基文库 oldid 2593607",
+    "document_url": "https://zh.wikisource.org/w/index.php?oldid=2593607#正官论",
+    "document_sha256": "a4447be5d95eb073857cb8cba8f0e58a500de1c283016c76cfdedb0d1b2bb133",
+    "license": "public_domain_classical_text",
+    "note": "电子对照本，未与批准卡所锚影印本校勘。仅用于研究。",
+    "stored_sha256": "e0b482812e536333a8800b100eaac348e7f27bc9c2598a733beacfbc9039ca76"
+  },
+  "sections": [
+    {
+      "key": "YH-OFFICER-A",
+      "title": "正官论",
+      "locator": {
+        "section": "正官论",
+        "oldid": 2593607
+      },
+      "paras": [
+        "且如甲用辛为官，生于八月中气之后，金旺在酉，故谓之正官"
+      ]
+    },
+    {
+      "key": "YH-OFFICER-C",
+      "title": "正官论",
+      "locator": {
+        "section": "正官论",
+        "oldid": 2593607
+      },
+      "paras": [
+        "如天干不透出辛字，却地支有巳酉丑"
+      ]
+    },
+    {
+      "key": "YH-OFFICER-MIX",
+      "title": "正官论",
+      "locator": {
+        "section": "正官论",
+        "oldid": 2593607
+      },
+      "paras": [
+        "年时支干位，或有一偏官便杂矣"
+      ]
+    }
+  ]
+}

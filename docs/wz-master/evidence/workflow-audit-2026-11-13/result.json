@@ -1,0 +1,275 @@
+{
+  "source_commit": "82a03f1683b17f962022d35d307c6236a88b16b2",
+  "runtime": "v24.22.1",
+  "synthetic_request": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2020-06-15T12:30:00",
+    "time_precision": "second",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 120,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026
+  },
+  "tool_inputs": [
+    {
+      "name": "corplay_paipan",
+      "properties": [
+        "api_version",
+        "calendar",
+        "birth_datetime",
+        "time_precision",
+        "sex",
+        "timezone_offset_minutes",
+        "longitude",
+        "true_solar_time",
+        "late_zi",
+        "jieqi_source",
+        "ref_year",
+        "lunar_is_leap",
+        "rysl",
+        "analysis_school"
+      ]
+    },
+    {
+      "name": "corplay_analyze",
+      "properties": [
+        "api_version",
+        "calendar",
+        "birth_datetime",
+        "time_precision",
+        "sex",
+        "timezone_offset_minutes",
+        "longitude",
+        "true_solar_time",
+        "late_zi",
+        "jieqi_source",
+        "ref_year",
+        "lunar_is_leap",
+        "rysl",
+        "analysis_school",
+        "analysis_mode",
+        "delivery"
+      ]
+    },
+    {
+      "name": "corplay_report",
+      "properties": [
+        "api_version",
+        "calendar",
+        "birth_datetime",
+        "time_precision",
+        "sex",
+        "timezone_offset_minutes",
+        "longitude",
+        "true_solar_time",
+        "late_zi",
+        "jieqi_source",
+        "ref_year",
+        "lunar_is_leap",
+        "rysl",
+        "analysis_school",
+        "analysis_mode",
+        "delivery"
+      ]
+    },
+    {
+      "name": "corplay_evidence",
+      "properties": [
+        "rule_ids",
+        "corpus_ids"
+      ]
+    }
+  ],
+  "strict": {
+    "status": "RULE_COVERAGE_PARTIAL",
+    "retrieval_function_coverage": [],
+    "available_views": [
+      "sections",
+      "claims",
+      "timeline",
+      "audit"
+    ]
+  },
+  "research": {
+    "status": "RULE_COVERAGE_PARTIAL",
+    "retrieval_function_coverage": [
+      {
+        "name": "db",
+        "calls": 23
+      },
+      {
+        "name": "retrieveFor",
+        "calls": 23
+      },
+      {
+        "name": "retrieveAll",
+        "calls": 1
+      }
+    ],
+    "record_ids": [
+      "legacy-geju",
+      "legacy-tiaohou",
+      "legacy-relations",
+      "legacy-sixKin",
+      "legacy-guji",
+      "legacy-zqExplain",
+      "legacy-zqRelations",
+      "legacy-notes",
+      "legacy-order",
+      "legacy-warnings",
+      "legacy-strength",
+      "legacy-fortune",
+      "legacy-liuyue",
+      "legacy-analysis",
+      "legacy-life",
+      "legacy-brief",
+      "legacy-book"
+    ],
+    "brief_ok": true,
+    "natal_matched": 692,
+    "natal_selected": 80,
+    "dayun_steps": 12,
+    "liunian_years": 10
+  },
+  "direct_natal_retrieval_without_strength": {
+    "ok": true,
+    "matched": 620,
+    "selected": 80,
+    "function_coverage": [
+      {
+        "name": "db",
+        "calls": 1
+      },
+      {
+        "name": "retrieveFor",
+        "calls": 1
+      },
+      {
+        "name": "retrieveAll",
+        "calls": 1
+      }
+    ]
+  },
+  "original_wenzhen_cast": {
+    "caliber": "wenzhen",
+    "strength": null,
+    "brief": null
+  },
+  "sections": {
+    "count": 16,
+    "strict_equals_research": true,
+    "career": {
+      "id": "career",
+      "title": "事业",
+      "text": "本盘可核对的相关十神落位：年柱天干庚为伤官；月柱地支午藏丁为偏印；日柱地支丑藏辛为食神；时柱天干庚为伤官；时柱地支午藏丁为偏印。\n官杀、印星、食伤只是传统分析入口，尚不足以认定职业、职位、成功或失业。\n【渊海子平·正官】所列四柱及藏干未见该类十神。须核日主承受力、官星纯杂、伤官与刑冲；只见正官不能推断事业地位。 当前条件链仍有未知项，不形成正式领域结论。\n【渊海子平·七杀】所列四柱及藏干未见该类十神。须核承受力、食神制杀或印绶化杀，以及制化是否过度；只见杀不能断凶。 当前条件链仍有未知项，不形成正式领域结论。",
+      "claim_ids": [
+        "conditions-BZ-RULE-000022",
+        "conditions-BZ-RULE-000023"
+      ],
+      "status": "insufficient_evidence"
+    },
+    "strength": {
+      "id": "strength",
+      "title": "旺衰与格局",
+      "text": "月令午的主气十神为偏印。已批准卡片没有提供完整、无冲突的旺衰与格局可执行条件，不能据此定身旺身弱或成格。旧朱鹊桥三判准及取格顺序可在研究视图核对，仍属未审核候选，不能与沈氏月令取格混算。",
+      "claim_ids": [],
+      "status": "insufficient_evidence"
+    }
+  },
+  "evidence": {
+    "rule_fields": [
+      "rule_id",
+      "path",
+      "uses",
+      "max_claim_strength",
+      "status",
+      "title",
+      "systems",
+      "conditions",
+      "exclusions",
+      "source_id",
+      "source_sha256",
+      "pages",
+      "card_blob_sha",
+      "evidence_level",
+      "reviewed_by",
+      "conflicts",
+      "application_status"
+    ],
+    "contains_body": false,
+    "contains_quote": false,
+    "corpus_fields": [
+      "corpus_id",
+      "book_id",
+      "book_title",
+      "category",
+      "subcategory",
+      "volume",
+      "chapter_title",
+      "chars",
+      "path",
+      "sha256",
+      "source_url",
+      "evidence_level",
+      "authorized_use",
+      "not_equivalent_to"
+    ],
+    "corpus_contains_body": false,
+    "query_attempt": {
+      "error": "E_SCHEMA",
+      "message": "E_SCHEMA"
+    }
+  },
+  "candidate_first": {
+    "key": "ZQ-V1-GEJU-18",
+    "title": "建祿透劫比者個性強，透食則內剛外柔",
+    "topic": "格局",
+    "book": "鹊桥命理【一】",
+    "book_page": "224-225",
+    "pdf_page": 113,
+    "anchor": {
+      "source_id": "SRC-00018",
+      "pdf_page": 113,
+      "book_page": "224-225",
+      "seq_on_pdf_page": 1,
+      "quote_sha1": "6b1bbc36a27ba6f3",
+      "quote_len": 68
+    },
+    "quote": "建祿乘令而透劫比，個性一定有自我、固執、偏激的傾向，但若透食，此人便會見風轉舵，變成一個內剛外柔，外表面面俱圓而內裡仍然相當固執的人物。",
+    "says": [
+      "if 建祿 and 天干透劫比 → 個性自我、固執、偏激",
+      "if 又透食 → 食可洩比劫之氣，減輕過分自尊，變成內剛外柔、面面俱圓"
+    ],
+    "saysIdx": [
+      1,
+      2
+    ],
+    "hiddenLines": 1,
+    "confidence": "page_verified"
+  },
+  "limitations": [
+    "Cloud source-level diagnostic, not an actual Codex/ZCode MCP client test.",
+    "No runtime source modifications; profiler only.",
+    "No live KB server request; server capabilities established from source."
+  ],
+  "source_verification": {
+    "files": 98,
+    "git_blob_mismatches": 0
+  },
+  "kb_card_checks": [
+    {
+      "rule_id": "BZ-RULE-000022",
+      "expected_blob": "f1c3a5badbb296aaf26dab71489f32b061ab76e3",
+      "actual_blob": "f1c3a5badbb296aaf26dab71489f32b061ab76e3"
+    },
+    {
+      "rule_id": "BZ-RULE-000052",
+      "expected_blob": "6df1a1d8b4e3b2ee123412edf76b5f464d0b3d64",
+      "actual_blob": "6df1a1d8b4e3b2ee123412edf76b5f464d0b3d64"
+    }
+  ]
+}

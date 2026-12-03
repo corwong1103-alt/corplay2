@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "version": "classic-recall-holdout-v1",
+    "date": "2026-12-01",
+    "kind": "holdout_written_before_run",
+    "frozen_n": 15,
+    "note": "独立 holdout：先按原文选定金标、再一次性运行，未根据结果调整检索。单标注者、无盲审，仍只能作基线。",
+    "labeling": "single_labeler_no_blind_review",
+    "primary_k": 10,
+    "threshold": 0.95
+  },
+  "queries": [
+    {
+      "id": "Q01",
+      "system": "bazi",
+      "question": "女命伤官多会剋夫吗？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "剋夫",
+      "gold_ids": [
+        "yuanhai#372"
+      ],
+      "reason": "女命见伤官多剋夫"
+    },
+    {
+      "id": "Q02",
+      "system": "bazi",
+      "question": "女命怎么看子息？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "食神",
+      "gold_ids": [
+        "yuanhai#510"
+      ],
+      "reason": "女命取伤官是子、食神是女（原拟「子息」不在原文，改为原文词）"
+    },
+    {
+      "id": "Q03",
+      "system": "bazi",
+      "question": "男命的子嗣怎么取？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "嗣",
+      "gold_ids": [
+        "yuanhai#454"
+      ],
+      "reason": "男取剋干为嗣"
+    },
+    {
+      "id": "Q04",
+      "system": "bazi",
+      "question": "八字看疾病从哪里入手？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "疾病",
+      "gold_ids": [
+        "yuanhai#88"
+      ],
+      "reason": "疾病者精神气血之所主"
+    },
+    {
+      "id": "Q05",
+      "system": "bazi",
+      "question": "年柱伤官对父母有什么影响？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "伤官",
+      "gold_ids": [
+        "yuanhai#151"
+      ],
+      "reason": "年带伤官父母不全"
+    },
+    {
+      "id": "Q06",
+      "system": "bazi",
+      "question": "正财是什么意思？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "正财",
+      "gold_ids": [
+        "yuanhai#211"
+      ],
+      "reason": "正财如正官之意"
+    },
+    {
+      "id": "Q07",
+      "system": "bazi",
+      "question": "官和杀、正财和偏财怎么分？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "渊海子平"
+      ],
+      "expected_topic": "分之阴阳",
+      "gold_ids": [
+        "yuanhai#49"
+      ],
+      "reason": "官分阴阳为官杀"
+    },
+    {
+      "id": "Q08",
+      "system": "meihua",
+      "question": "梅花易数互卦怎么起？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "梅花易数"
+      ],
+      "expected_topic": "互卦",
+      "gold_ids": [
+        "meihua#175"
+      ],
+      "reason": "互卦起例"
+    },
+    {
+      "id": "Q09",
+      "system": "liuyao",
+      "question": "六爻占父母病以什么为用神？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "用神",
+      "gold_ids": [
+        "zengshan#10"
+      ],
+      "reason": "占父母病以父母爻为用神"
+    },
+    {
+      "id": "Q10",
+      "system": "liuyao",
+      "question": "六爻占妻子病看哪个爻？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "增删卜易"
+      ],
+      "expected_topic": "财爻",
+      "gold_ids": [
+        "zengshan#13"
+      ],
+      "reason": "占妻妾病以财爻为用神"
+    },
+    {
+      "id": "Q11",
+      "system": "qimen",
+      "question": "奇门出行择时要注意什么？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "奇门宝鉴御定"
+      ],
+      "expected_topic": "三吉",
+      "gold_ids": [
+        "qimen-baojian#391"
+      ],
+      "reason": "择此四科而动"
+    },
+    {
+      "id": "Q12",
+      "system": "bazi",
+      "question": "旺衰到底怎么判断才不是死法？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "衰旺",
+      "gold_ids": [
+        "ditiansui#90"
+      ],
+      "reason": "衰旺之真机"
+    },
+    {
+      "id": "Q13",
+      "system": "bazi",
+      "question": "配合干支是什么意思？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "滴天髓阐微"
+      ],
+      "expected_topic": "配合",
+      "gold_ids": [
+        "ditiansui#95"
+      ],
+      "reason": "配合干支仔细详"
+    },
+    {
+      "id": "Q14",
+      "system": "bazi",
+      "question": "丙火生十月调候用什么？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "穷通宝鉴"
+      ],
+      "expected_topic": "太阳失令",
+      "gold_ids": [
+        "qiongtong#论丙生亥月"
+      ],
+      "reason": "十月丙火太阳失令"
+    },
+    {
+      "id": "Q15",
+      "system": "bazi",
+      "question": "太岁在命理里怎么论？",
+      "pillars": [
+        "甲辰",
+        "癸酉",
+        "甲午",
+        "辛未"
+      ],
+      "expected_books": [
+        "三命通会"
+      ],
+      "expected_topic": "年中天子",
+      "gold_ids": [
+        "sanming#382"
+      ],
+      "reason": "太岁者年中天子"
+    }
+  ]
+}

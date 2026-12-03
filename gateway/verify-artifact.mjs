@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { SYNTHETIC_CASES } from './synthetic-cases.mjs';
+import { paipan } from './paipan.mjs';
+const [file,run,attempt,sha,caseId]=process.argv.slice(2);
+assert.ok(file&&run&&attempt&&sha&&caseId,'explicit expected run/attempt/SHA/case required');
+const bytes=readFileSync(file);
+const data=JSON.parse(bytes),manifest=JSON.parse(readFileSync(file+'.manifest.json','utf8'));
+assert.deepEqual(data.execution,{commit_sha:sha,mode:'github-actions-synthetic',run_id:run,run_attempt:attempt,case_id:caseId});
+for(const [k,v] of Object.entries(data.execution))assert.equal(manifest[k],v);
+assert.equal(manifest.sha256,createHash('sha256').update(bytes).digest('hex'));
+assert.equal(manifest.fingerprint,data.engine.fingerprint);
+const expected=paipan(SYNTHETIC_CASES[caseId]);delete data.execution;
+assert.deepEqual(data,expected,'all computed fields must match the pinned engine, not merely cardinality');
+console.log('WZH_ARTIFACT_VALIDATED');

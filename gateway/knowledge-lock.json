@@ -1,0 +1,739 @@
+{
+  "version": "wenzhen.knowledge.v1",
+  "repository": "corwong1103-alt/bazi-knowledge-base",
+  "commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+  "registry_path": "registry/report-rule-set.json",
+  "rules": [
+    {
+      "rule_id": "BZ-RULE-000001",
+      "path": "02_基础知识/BZ-RULE-000001-五行四时旺相休囚死.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "五行四时旺相休囚死",
+      "systems": [
+        "五行大义"
+      ],
+      "conditions": [
+        "需要判断某五行在具体季节/月份的力量状态"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:36"
+      ],
+      "card_blob_sha": "11a2da5a9c8daf7070690dbbca69abde361b3e50",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000003",
+      "path": "03_命局判断/BZ-RULE-000003-五行相生.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "五行相生",
+      "systems": [
+        "五行大义"
+      ],
+      "conditions": [
+        "需要判断五行之间的相生关系与生序"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:32",
+        "pdf:33"
+      ],
+      "card_blob_sha": "f981cf82d2348eb9425044f17ab5ccce4547a4dc",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000004",
+      "path": "03_命局判断/BZ-RULE-000004-五行相克.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "五行相克",
+      "systems": [
+        "五行大义"
+      ],
+      "conditions": [
+        "日主五行与他行构成相克关系",
+        "判断相克吉凶或救应时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:49",
+        "pdf:50"
+      ],
+      "card_blob_sha": "81fe42b76534c133b054cdc385c2eff52f9ae802",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000006",
+      "path": "03_命局判断/BZ-RULE-000006-地支六合.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "地支六合",
+      "systems": [
+        "五行大义",
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要判断地支间的六合关系"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:47",
+        "pdf:150"
+      ],
+      "card_blob_sha": "ed3ec75b9be5e24528b6493d41941b555c79376f",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000007",
+      "path": "03_命局判断/BZ-RULE-000007-地支三刑与无礼之刑.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "地支三刑与无礼之刑",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "四柱或岁运出现恃势/无恩/无礼/自刑配对时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:151"
+      ],
+      "card_blob_sha": "1b0c95f09d17ea396ae6a5c7b6c96b6d8a5eb3b6",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000008",
+      "path": "03_命局判断/BZ-RULE-000008-地支六害与冲破.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "地支六害与冲破",
+      "systems": [
+        "五行大义",
+        "渊海子平"
+      ],
+      "conditions": [
+        "四柱或岁运出现六害或六冲配对时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:52",
+        "pdf:150"
+      ],
+      "card_blob_sha": "79c1d69a1d6fc7c5bbe7af61b7424163f51b1e29",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000009",
+      "path": "02_基础知识/BZ-RULE-000009-天干相合.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "天干相合",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要判断天干之间的相合关系"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:148"
+      ],
+      "card_blob_sha": "c6610c2a4702e86a00db0e3e23620325f1b9d034",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000012",
+      "path": "03_命局判断/BZ-RULE-000012-天干生旺死绝.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "天干生旺死绝（十干十二宫）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要查十干沿地支的生旺死绝状态"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:158",
+        "pdf:159"
+      ],
+      "card_blob_sha": "d4682cf15b37925611f07328efe3a93adce77212",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000013",
+      "path": "02_基础知识/BZ-RULE-000013-十神定义.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "十神定义（天干通变）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要定义日干与其他天干的十神关系"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:161",
+        "pdf:162"
+      ],
+      "card_blob_sha": "15d4e0c29fb1daefe0a530f7e34194d24c701b03",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000018",
+      "path": "04_岁运方法/BZ-RULE-000018-论起大运法.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论起大运法",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要推算起运岁数与排布大运"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:174"
+      ],
+      "card_blob_sha": "22bd8d9bc3a3a6350349e0fb45375de26cdbd7f7",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000019",
+      "path": "02_基础知识/BZ-RULE-000019-地支藏遁歌.md",
+      "uses": [
+        "definition",
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "地支藏遁歌（支藏人元）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需要查地支所藏天干（人元）"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:177"
+      ],
+      "card_blob_sha": "74857bf4d91a1d69e028cb0208fa4f9b34a3c727",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000020",
+      "path": "03_命局判断/BZ-RULE-000020-论日为主.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论日为主（子平总纲）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "以子平法排四柱并判断日主为尊时",
+        "月令（提纲）可判强弱取用时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:179",
+        "pdf:180"
+      ],
+      "card_blob_sha": "b68ce3d5e94e6aba7301f31ecd15b8a10290c7b2",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000021",
+      "path": "03_命局判断/BZ-RULE-000021-论生旺活法与生克制化.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论生旺活法与五行生克制化",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "判断旺衰的活法运用与五行生克制化的喜忌"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:180",
+        "pdf:181",
+        "pdf:182"
+      ],
+      "card_blob_sha": "71246d33884f3dab332f00894135f03eb61a502a",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000022",
+      "path": "03_命局判断/BZ-RULE-000022-论正官.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论正官",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "月令或透干见正官成格时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:212",
+        "pdf:213"
+      ],
+      "card_blob_sha": "f1c3a5badbb296aaf26dab71489f32b061ab76e3",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000023",
+      "path": "03_命局判断/BZ-RULE-000023-论七杀.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论七杀（偏官）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "月令或透干见七杀时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:214",
+        "pdf:215"
+      ],
+      "card_blob_sha": "c4225524ddcf95c13418c52ba71cdb74f756ac34",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000024",
+      "path": "03_命局判断/BZ-RULE-000024-论印绶.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论印绶",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "月令或透干见印绶时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:216",
+        "pdf:217"
+      ],
+      "card_blob_sha": "fffef7cd95613311ee3d9dd6556560d773b18f08",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000025",
+      "path": "03_命局判断/BZ-RULE-000025-论财星.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论财星",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "月令或透干见财星时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:218",
+        "pdf:219"
+      ],
+      "card_blob_sha": "0ba1bf7b99d92622c4de82932af19c426344c835",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000026",
+      "path": "03_命局判断/BZ-RULE-000026-论食神与伤官.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论食神与伤官",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "月令或透干见食神或伤官时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:220",
+        "pdf:222"
+      ],
+      "card_blob_sha": "f4517ab6c54fab230d29cecffb2cd63ac671591b",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000036",
+      "path": "03_命局判断/BZ-RULE-000036-论大运吉凶与太岁.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "论大运吉凶与太岁",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "判断岁运与命局生克吉凶时",
+        "日犯岁君需辨有救无救时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:259",
+        "pdf:264"
+      ],
+      "card_blob_sha": "5f6a3e2f2a93bb96bf2b82738b6871411d2d06ac",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000041",
+      "path": "02_基础知识/BZ-RULE-000041-空亡.md",
+      "uses": [
+        "interpretation"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "空亡（六甲/截路/四大）",
+      "systems": [
+        "渊海子平"
+      ],
+      "conditions": [
+        "需区分六甲/截路/四大空亡口径时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00004",
+      "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+      "pages": [
+        "pdf:171"
+      ],
+      "card_blob_sha": "6f719b32839c270d1e90eed3d372031b55e70211",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000048",
+      "path": "04_岁运方法/BZ-RULE-000048-调候用神先于日主强弱.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "梁湘润论命次序——调候用神先于日主强弱",
+      "systems": [
+        "梁湘润"
+      ],
+      "conditions": [
+        "采用梁湘润（子平母法）体系论命时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-01392",
+      "source_sha256": "d26f48375aeded33bbe346a492fba86667660c9ae2aa127e838dd2f2a9a1149b",
+      "pages": [
+        "pdf:26"
+      ],
+      "card_blob_sha": "8f25e8f095d45eed8412ada8ded2925ccc2c5817",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000050",
+      "path": "04_岁运方法/BZ-RULE-000050-神煞应用四要点.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "梁湘润神煞应用四要点——兼宫位、刑冲合会、六亲，与星盘神煞区分",
+      "systems": [
+        "梁湘润"
+      ],
+      "conditions": [
+        "采用梁湘润体系，论神煞时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-01392",
+      "source_sha256": "d26f48375aeded33bbe346a492fba86667660c9ae2aa127e838dd2f2a9a1149b",
+      "pages": [
+        "pdf:32",
+        "pdf:33"
+      ],
+      "card_blob_sha": "0da5a1ef00dd1d256b872d1107e50675bc6cd2a5",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000051",
+      "path": "04_岁运方法/BZ-RULE-000051-母法总纲财官旺支或调候得宜.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "梁湘润母法总纲——财官旺支或调候得宜，二者得一即为常命",
+      "systems": [
+        "梁湘润"
+      ],
+      "conditions": [
+        "采用梁湘润子平母法体系",
+        "判断财官旺支或调候得宜时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-01400",
+      "source_sha256": "9af27ed74c4a454b19b21a1bd43bad411e0bce3ebccd21a877f976b9cd23c89f",
+      "pages": [
+        "pdf:14",
+        "pdf:15"
+      ],
+      "card_blob_sha": "d701685229d450a31248dc8d95402783033a5e07",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000052",
+      "path": "04_岁运方法/BZ-RULE-000052-沈氏取格以月令为第一优先.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "沈氏取格以月令地支为第一优先，不论藏干透否",
+      "systems": [
+        "梁湘润",
+        "沈氏子平真诠"
+      ],
+      "conditions": [
+        "采用沈氏/梁湘润取格法",
+        "以月令地支定格局时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-01426",
+      "source_sha256": "2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225",
+      "pages": [
+        "pdf:10",
+        "pdf:11"
+      ],
+      "card_blob_sha": "6df1a1d8b4e3b2ee123412edf76b5f464d0b3d64",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000053",
+      "path": "03_命局判断/BZ-RULE-000053-扶日主七法与格局喜忌.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "沈氏扶日主七法——不同格局不宜用不同扶法",
+      "systems": [
+        "梁湘润",
+        "沈氏子平真诠"
+      ],
+      "conditions": [
+        "采用沈氏格局喜忌",
+        "日主弱需扶且论用神时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-01426",
+      "source_sha256": "2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225",
+      "pages": [
+        "pdf:15"
+      ],
+      "card_blob_sha": "34db3b6249bcbd571b4483f7de0780cb03442a2a",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    },
+    {
+      "rule_id": "BZ-RULE-000054",
+      "path": "04_岁运方法/BZ-RULE-000054-用神矫正不区分正格特殊格.md",
+      "uses": [
+        "interpretation",
+        "counterevidence"
+      ],
+      "max_claim_strength": "traditional_conditional",
+      "status": "approved",
+      "title": "李顺祥用神矫正——不区分正格特殊格，以五行相对平衡不战为吉",
+      "systems": [
+        "李顺祥"
+      ],
+      "conditions": [
+        "采用李顺祥用神矫正体系",
+        "判断五行相对平衡时"
+      ],
+      "exclusions": [],
+      "source_id": "SRC-00072",
+      "source_sha256": "9405439da38b1bc80226ab070b46b966d888e3d04010bf1b0d80a7c96b36ab8f",
+      "pages": [
+        "pdf:145",
+        "pdf:149"
+      ],
+      "card_blob_sha": "be09e022415dec7f8d0fdf3c789a9bf732b6634d",
+      "evidence_level": "page_verified",
+      "reviewed_by": "codex",
+      "conflicts": "conditions_not_fully_machine_encoded"
+    }
+  ]
+}

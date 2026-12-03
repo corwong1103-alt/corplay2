@@ -1,0 +1,25 @@
+# Fly.io staging 配置（需用户授权后才可 `fly launch/deploy`；本文件本身不部署任何东西）。
+# 用法见 docs/wz-master/STAGING-HOSTING-PLAN.md。
+app = "wenzhen-staging"
+primary_region = "hkg"
+
+[build]
+  dockerfile = "gateway/Dockerfile"
+
+[env]
+  PORT = "8080"
+  WZH_HOST = "0.0.0.0"
+
+# 常驻：关掉自动停机，避免 OAuth 内存态令牌与冷启动带来的连接问题。
+# 成本按秒计费；512MB 共享 CPU 在 Ashburn/Secaucus 约 $3.69/月（以官方定价页为准）。
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

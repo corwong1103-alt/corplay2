@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "storage": "RAM only; no Mac archive or extraction",
+  "package": "corplay-2.0.0.tar.gz",
+  "source": "59ca47d2761110a131fcd35c471a89171cd4367b",
+  "tree": "cd700d405752619f43d26b1f9877fb0e1c70d654",
+  "package_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+  "zip_sha256": "fb30dd3f0707cae653a1ba019197f465ced31e0426d2b5d08a328463bc120fda",
+  "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+  "files": 90,
+  "all_file_hashes": "PASS",
+  "source_package_skill_names": "PASS",
+  "canonical_headers": "PASS",
+  "fingerprint_unchanged": true,
+  "facts_digest_unchanged": true,
+  "quota": {
+    "primary_remaining": 37,
+    "weekly_remaining": 60,
+    "source": "official get_usage_limits"
+  },
+  "disk": "Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on\n/dev/disk3s1   239362496 186737716  18718008    91% 1558307 187180080    1%   /System/Volumes/Data\n"
+}

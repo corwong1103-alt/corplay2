@@ -1,0 +1,55 @@
+{
+  "source": "3dc02e9234026b01886709c5acda689ab3131862",
+  "package_sha256": "05d03bf38596a3c33a820f87266954604934fa841e31fc67ae2317981429c740",
+  "platform": "macOS arm64",
+  "node": "22.23.5",
+  "sealed_files": 154,
+  "sealed_bytes": 4276747,
+  "discovered_tools": [
+    "paipan",
+    "analyze",
+    "report",
+    "evidence",
+    "ziwei",
+    "compare",
+    "divination",
+    "knowledge"
+  ],
+  "doctor": {
+    "ok": true,
+    "files": 153,
+    "knowledge": "in_memory"
+  },
+  "prior_failure": {
+    "source": "aabe29f853245f95b8f54edb66d228daceae336f",
+    "test": "installed compare",
+    "cause": "four runtime quotation files omitted from the archive"
+  },
+  "denied_network": {
+    "method": "macOS sandbox-exec deny network*",
+    "cases": 11,
+    "online_result_byte_equal": true
+  },
+  "uninstall_preview": {
+    "dry_run": true,
+    "removed_files": 0
+  },
+  "portable_install_and_uninstall": "PASS_SCOPED",
+  "registered_agent": "NOT_RUN",
+  "actions": {
+    "disabled_repositories": 5,
+    "active_runs": 0
+  },
+  "isolated_suite": {
+    "command": "bash tools/test-local.sh",
+    "exit_code": 0,
+    "inheritance_checks": "7/7",
+    "frozen_acceptance": "12/12",
+    "ziwei": "20/20",
+    "local_web_and_evidence": "7/7"
+  },
+  "installed_index_rebuild": {
+    "rows": 2003,
+    "doctor": "read_only_cache"
+  }
+}

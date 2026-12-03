@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const data=JSON.parse(readFileSync(new URL('../data/rules/09-朱鹊桥-解释判据.json',import.meta.url)));
+const r=data.records.find(x=>x.key==='JP-SHISHEN-DEF-01');
+assert.equal(r.logic[3],'我生者 = 食神（同性）/ 伤官（异性）','legacy derived line contradicts approved BZ-RULE-000013 and its own examples');
+assert.ok(!r.logic[5].includes('阴干反之'),'relative polarity cannot be reversed merely because day stem is yin');
+assert.equal(r.quote,'克我者正官、偏官，生我者正印、偏印，我克者正财、偏财，我生者伤官、食神，比肩者劫财败财。','original source quote must not change');
+assert.equal(r.anchor.quote_sha1,'953cbb0b759554af');
+assert.equal(r.derivation?.source_rule_id,'BZ-RULE-000013','correction must have an approved definition basis, not promote all legacy records');
+assert.equal(data.records.length,969);
+console.log('legacy definition contradiction corrected with original quote/anchor preserved PASS');

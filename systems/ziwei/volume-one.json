@@ -1,0 +1,653 @@
+[
+ {
+  "rule_id": "ZW-QS-V1-G01",
+  "table": "定贵局",
+  "index": 1,
+  "title": "日月夹命",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "需同版核对空亡与本宫吉星集合",
+  "table_line": 821,
+  "table_quote": "不坐空亡遇逢本宫有吉星是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G02",
+  "table": "定贵局",
+  "index": 2,
+  "title": "日出扶桑",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫",
+    "官禄"
+   ],
+   "branch": "卯",
+   "star": "太阳"
+  },
+  "table_line": 822,
+  "table_quote": "日在卯守命是也，守官禄宫亦然。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G03",
+  "table": "定贵局",
+  "index": 3,
+  "title": "月落亥宫",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "branch": "亥",
+   "star": "太阴"
+  },
+  "table_line": 823,
+  "table_quote": "月在亥守命是也，又名月朗天门。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G04",
+  "table": "定贵局",
+  "index": 4,
+  "title": "月生沧海",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "田宅"
+   ],
+   "branch": "子",
+   "star": "太阴"
+  },
+  "table_line": 824,
+  "table_quote": "月在子宫守田宅是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G05",
+  "table": "定贵局",
+  "index": 5,
+  "title": "辅弼拱主",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "双星已明确，夹与拱的适用范围待合校",
+  "table_line": 825,
+  "table_quote": "紫微守命二星来拱是也，夹之亦然。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G06",
+  "table": "定贵局",
+  "index": 6,
+  "title": "君臣庆会",
+  "status": "candidate",
+  "runtime": true,
+  "reason": "辅星相武阴加会的组合、范围与增益仍待分口径核对。",
+  "table_line": 826,
+  "table_quote": "紫微左右同守命是也，更会相武阴妙上。",
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "star": "紫微",
+   "minor_all": [
+    "左辅",
+    "右弼"
+   ]
+  }
+ },
+ {
+  "rule_id": "ZW-QS-V1-G07",
+  "table": "定贵局",
+  "index": 7,
+  "title": "财印夹禄",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "命财两宫与梁相夹位可读，禄的具体星曜待定义",
+  "table_line": 827,
+  "table_quote": "禄守命梁相来夹是也，入财亦然。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G08",
+  "table": "定贵局",
+  "index": 8,
+  "title": "禄马佩印",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "前宫方向与印星指代待校对",
+  "table_line": 828,
+  "table_quote": "马前有禄印星同宫是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G09",
+  "table": "定贵局",
+  "index": 9,
+  "title": "坐贵向贵",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "坐拱组合与命身宫范围待校对",
+  "table_line": 829,
+  "table_quote": "谓魁钺在命迭相坐拱是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G10",
+  "table": "定贵局",
+  "index": 10,
+  "title": "马头带剑",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "定贵局定义排除居午格，同名异义留待并列",
+  "table_line": 830,
+  "table_quote": "谓马有刃是也不是居午格。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G11",
+  "table": "定贵局",
+  "index": 11,
+  "title": "七杀朝斗",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "七杀朝斗爵禄荣昌",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 831,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G12",
+  "table": "定贵局",
+  "index": 12,
+  "title": "日月并明",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "日月并明佐九重于尧殿",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 832,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G13",
+  "table": "定贵局",
+  "index": 13,
+  "title": "明珠出海",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "三合明珠生旺地稳步蟾宫",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 833,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G14",
+  "table": "定贵局",
+  "index": 14,
+  "title": "日月同临",
+  "status": "candidate",
+  "runtime": true,
+  "reason": "结构条件取合格诀丑宫句「丑宫立命日月朝」；「丙戍生人福禄饶」的干支口径（丙干或丙戌年）待影印本核，不入结构条件",
+  "annotation_quote": "丑宫立命日月朝，丙戍生人福禄饶",
+  "annotation_locator": "卷一・十二宫诸星得地合格诀・丑安命句",
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "branch": "丑",
+   "stars_all": [
+    "太阳",
+    "太阴"
+   ]
+  },
+  "table_line": 834,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G15",
+  "table": "定贵局",
+  "index": 15,
+  "title": "刑囚夹印",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "格名写夹，行内写同临，待比对版本与命身位置",
+  "table_line": 835,
+  "table_quote": "天刑廉贞同临身命主武勇之人。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G16",
+  "table": "定贵局",
+  "index": 16,
+  "title": "科权禄拱",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "科权禄拱名誉昭彰",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 836,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G17",
+  "table": "定贵局",
+  "index": 17,
+  "title": "贪火相逢",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "同守条件可读，独立庙旺及火铃口径待校对",
+  "table_line": 837,
+  "table_quote": "谓二星守命同居庙旺是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G18",
+  "table": "定贵局",
+  "index": 18,
+  "title": "武曲守垣",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "branch": "卯",
+   "star": "武曲"
+  },
+  "table_line": 838,
+  "table_quote": "武守命卯宫是也，余不是。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G19",
+  "table": "定贵局",
+  "index": 19,
+  "title": "府相朝垣",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "府相同来会命宫全家食禄",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 839,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G20",
+  "table": "定贵局",
+  "index": 20,
+  "title": "紫府朝垣",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "批注句「巳位天机天相临」要求机相同宫，与卷二安星诀的天机/天相组合（机阴、机巨、机梁、独坐）不可能相交；疑电子版异文，需影印本核对后才能编码",
+  "annotation_quote": "紫府朝垣食禄万钟",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 840,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G21",
+  "table": "定贵局",
+  "index": 21,
+  "title": "文星暗拱",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "文星暗拱贾谊允矣登科",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 841,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G22",
+  "table": "定贵局",
+  "index": 22,
+  "title": "权禄生逢",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "双星庙旺/失陷表待同版校对",
+  "table_line": 842,
+  "table_quote": "二星守命庙旺是也，陷不是。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G23",
+  "table": "定贵局",
+  "index": 23,
+  "title": "羊刃入庙",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "需确定遇吉的候选星曜和方式",
+  "table_line": 843,
+  "table_quote": "辰戍丑未守命遇吉是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G24",
+  "table": "定贵局",
+  "index": 24,
+  "title": "巨机居卯",
+  "status": "candidate",
+  "runtime": true,
+  "reason": "结构条件取合格诀卯宫句「卯宫机巨武曲逢」；「辛乙生人福气隆」的干支加分待核，不入结构条件",
+  "annotation_quote": "卯宫机巨武曲逢，辛乙生人福气隆",
+  "annotation_locator": "卷一・十二宫诸星得地合格诀・卯安命句",
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "branch": "卯",
+   "stars_all": [
+    "天机",
+    "巨门"
+   ]
+  },
+  "table_line": 844,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G25",
+  "table": "定贵局",
+  "index": 25,
+  "title": "明禄暗禄",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "明禄暗禄锦上添花",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 845,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G26",
+  "table": "定贵局",
+  "index": 26,
+  "title": "科明暗禄",
+  "status": "SOURCE_PENDING",
+  "runtime": false,
+  "reason": "该条转指前文批注，格表本行无完整条件",
+  "annotation_quote": "科明禄暗位列三台",
+  "annotation_locator": "卷一・诸星吉凶歌诀（格表行注「见前批注」所指句）",
+  "table_line": 846,
+  "table_quote": "见前批注"
+ },
+ {
+  "rule_id": "ZW-QS-V1-G27",
+  "table": "定贵局",
+  "index": 27,
+  "title": "金舆扶驾",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "star": "紫微",
+   "neighbors": [
+    "太阳",
+    "太阴"
+   ]
+  },
+  "table_line": 847,
+  "table_quote": "紫微守命前后有日月来夹是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-F01",
+  "table": "定富局",
+  "index": 1,
+  "title": "财荫夹印",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "相守命与田宅条件可读，武梁分邻及异文待核",
+  "table_line": 811,
+  "table_quote": "相守命武梁来夹是也，田宅宫亦然。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-F02",
+  "table": "定富局",
+  "index": 2,
+  "title": "日月夹财",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫",
+    "财帛"
+   ],
+   "star": "武曲",
+   "neighbors": [
+    "太阳",
+    "太阴"
+   ]
+  },
+  "table_line": 812,
+  "table_quote": "武守命日月来夹是也，财帛宫亦然。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-F03",
+  "table": "定富局",
+  "index": 3,
+  "title": "财禄夹马",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "天马位置可读，武禄分邻与生旺口径待核",
+  "table_line": 813,
+  "table_quote": "马守命武禄来夹是也，逢生旺尤妙。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-F04",
+  "table": "定富局",
+  "index": 4,
+  "title": "荫印拱身",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "需同版核身宫、拱冲与空亡口径",
+  "table_line": 814,
+  "table_quote": "身临田宅梁相拱冲是也，勿坐空亡。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-F05",
+  "table": "定富局",
+  "index": 5,
+  "title": "日月照璧",
+  "status": "candidate",
+  "runtime": true,
+  "reason": "喜居墓库为附加条件，墓库在此处的版本与判定口径待核。",
+  "table_line": 815,
+  "table_quote": "日月临田宅宫是也，喜居墓库。",
+  "criterion": {
+   "palaces": [
+    "田宅"
+   ],
+   "stars_all": [
+    "太阳",
+    "太阴"
+   ]
+  }
+ },
+ {
+  "rule_id": "ZW-QS-V1-F06",
+  "table": "定富局",
+  "index": 6,
+  "title": "金灿光辉",
+  "status": "candidate",
+  "runtime": true,
+  "criterion": {
+   "palaces": [
+    "命宫"
+   ],
+   "branch": "午",
+   "star": "太阳",
+   "sole_major": true
+  },
+  "table_line": 816,
+  "table_quote": "太阳单守，命在午宫是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P01",
+  "table": "定贫贱局",
+  "index": 1,
+  "title": "生不逢时",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "命宫空亡集合待校",
+  "table_line": 852,
+  "table_quote": "命坐空亡逢廉贞是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P02",
+  "table": "定贫贱局",
+  "index": 2,
+  "title": "禄逢两杀",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "禄、空亡及空劫在此句的范围待校",
+  "table_line": 853,
+  "table_quote": "禄坐空亡又逢空劫杀星是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P03",
+  "table": "定贫贱局",
+  "index": 3,
+  "title": "马落空亡",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "需明确空亡、落亡及禄冲会的操作定义",
+  "table_line": 854,
+  "table_quote": "马既落亡虽禄冲会无用主奔波。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P04",
+  "table": "定贫贱局",
+  "index": 4,
+  "title": "日月藏辉",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "反背判准及巨暗星曜协同范围待校",
+  "table_line": 855,
+  "table_quote": "日月反背又逢巨暗是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P05",
+  "table": "定贫贱局",
+  "index": 5,
+  "title": "财与囚仇",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "命宫和身宫适用关系待校",
+  "table_line": 856,
+  "table_quote": "武贞同守身命是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P06",
+  "table": "定贫贱局",
+  "index": 6,
+  "title": "一生孤贫",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "名称仅供来源导航，破军落陷需同版亮度表",
+  "table_line": 857,
+  "table_quote": "谓破守命星陷地是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P07",
+  "table": "定贫贱局",
+  "index": 7,
+  "title": "君子在野",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "四杀、身命与落陷范围待校",
+  "table_line": 858,
+  "table_quote": "谓四杀守身命而言临陷地是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-P08",
+  "table": "定贫贱局",
+  "index": 8,
+  "title": "两重华盖",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "二禄与空劫的具体同宫条件待校",
+  "table_line": 859,
+  "table_quote": "谓禄存化禄坐命遇空劫是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z01",
+  "table": "定杂局",
+  "index": 1,
+  "title": "风云际会",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "身命弱、二限、禄马会合条件未定义",
+  "table_line": 864,
+  "table_quote": "身命虽弱二限逢禄马是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z02",
+  "table": "定杂局",
+  "index": 2,
+  "title": "锦上添花",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "恶星、吉地及破的条件未定义",
+  "table_line": 865,
+  "table_quote": "谓限破恶星而行吉地是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z03",
+  "table": "定杂局",
+  "index": 3,
+  "title": "禄衰马困",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "限、空亡与禄马对应关系待校",
+  "table_line": 866,
+  "table_quote": "限逢七杀禄马空亡是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z04",
+  "table": "定杂局",
+  "index": 4,
+  "title": "衣锦还乡",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "年龄、早年状态及墓运语义缺形式化前提",
+  "table_line": 867,
+  "table_quote": "少年不遂四十后行墓运是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z05",
+  "table": "定杂局",
+  "index": 5,
+  "title": "步数无依",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "前限、后限连绵不分的计算口径待校",
+  "table_line": 868,
+  "table_quote": "前限接后限连绵不分是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z06",
+  "table": "定杂局",
+  "index": 6,
+  "title": "水上驾星",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "定杂局未提供流年好坏的可核条件",
+  "table_line": 869,
+  "table_quote": "一年好一年不好是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z07",
+  "table": "定杂局",
+  "index": 7,
+  "title": "吉凶相伴",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "主星、限前、限衰及应用范围待校",
+  "table_line": 870,
+  "table_quote": "命有主星限前则发限衰不发是也。"
+ },
+ {
+  "rule_id": "ZW-QS-V1-Z08",
+  "table": "定杂局",
+  "index": 8,
+  "title": "枯木逢春",
+  "status": "RESEARCH_ONLY",
+  "runtime": false,
+  "reason": "缺命衰与限好的可核条件",
+  "table_line": 871,
+  "table_quote": "谓命衰限好是也。"
+ }
+]

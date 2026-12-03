@@ -1,0 +1,56 @@
+{
+  "repository": "corwong1103-alt/wenzhen-classics-corpus",
+  "commit": "8aa712eefee69d635533bde233618cb8a938cad6",
+  "index_blob_sha": "0c0d081ea3cf4b5736448d8bf656553b94d46a3d",
+  "scope": "3 navigation entries only; no copied body; not approved rule evidence",
+  "chapters": [
+    {
+      "corpus_id": "WZ-CLS-001563",
+      "book_id": "3_1_1",
+      "book_title": "渊海子平",
+      "category": "命",
+      "subcategory": "八字",
+      "volume": "渊海子平卷一",
+      "chapter_title": "天干五阳通变",
+      "chars": 388,
+      "path": "books/命/渊海子平/卷001_渊海子平卷一/0016_01_天干五阳通变.md",
+      "sha256": "50685c67faa2bb6778b2a40310846ff993c96af4f338d58e714282a666a00e42",
+      "source_url": "https://www.iwzbz.com/artical/pcbook/v2/3_1_1_1_16.html",
+      "evidence_level": "uncollated_navigation",
+      "authorized_use": "metadata_navigation_only",
+      "not_equivalent_to": "SRC-00004 verified printed edition"
+    },
+    {
+      "corpus_id": "WZ-CLS-001602",
+      "book_id": "3_1_1",
+      "book_title": "渊海子平",
+      "category": "命",
+      "subcategory": "八字",
+      "volume": "渊海子平卷一",
+      "chapter_title": "论起大运法",
+      "chars": 426,
+      "path": "books/命/渊海子平/卷001_渊海子平卷一/0055_01_论起大运法.md",
+      "sha256": "6e058b6bf95ae1428edc1048087ae0a7533d7c34867ae43900536199edcb722c",
+      "source_url": "https://www.iwzbz.com/artical/pcbook/v2/3_1_1_1_55.html",
+      "evidence_level": "uncollated_navigation",
+      "authorized_use": "metadata_navigation_only",
+      "not_equivalent_to": "SRC-00004 verified printed edition"
+    },
+    {
+      "corpus_id": "WZ-CLS-001608",
+      "book_id": "3_1_1",
+      "book_title": "渊海子平",
+      "category": "命",
+      "subcategory": "八字",
+      "volume": "渊海子平卷一",
+      "chapter_title": "地支藏遁歌",
+      "chars": 107,
+      "path": "books/命/渊海子平/卷001_渊海子平卷一/0061_01_地支藏遁歌.md",
+      "sha256": "a5ed1fe8be07f066e8696a66bf2e649580349944621aaead3ca47890b6e66c59",
+      "source_url": "https://www.iwzbz.com/artical/pcbook/v2/3_1_1_1_61.html",
+      "evidence_level": "uncollated_navigation",
+      "authorized_use": "metadata_navigation_only",
+      "not_equivalent_to": "SRC-00004 verified printed edition"
+    }
+  ]
+}

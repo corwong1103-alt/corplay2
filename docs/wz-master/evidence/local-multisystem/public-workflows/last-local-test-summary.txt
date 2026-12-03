@@ -1,0 +1,31 @@
+Local checks on Darwin arm64 with Node v22.23.5
+2d6a9ecda9f5fdb433f9efa3a8c0974706505c2f
+结论：PASS（7/7 组全过）
+✓ L1-01    四柱           144/144 = 100.0%       阈值 100%
+✓ L1-02    命宫           144/144 = 100.0%       阈值 100%
+✓ L1-03    身宫           144/144 = 100.0%       阈值 100%
+✓ L1-04    交运文本         144/144 = 100.0%       阈值 100%
+✓ L1-06    大运十二步        144/144 = 100.0%       阈值 100%
+✓ L1-05    十神/纳音/长生/藏干/空亡 357/357                阈值 100%
+✓ L2-05    tools/ci.sh 总判定 PASS(7/7)              阈值 PASS(7/7)
+✓ L3-01    同输入两次输出一致    逐字节一致                  阈值 一致
+✓ L4-01/02 边界与非法输入明确报错  ✓✓✓✓                   阈值 100%
+✓ L4-03    完整边界与未知时辰契约  23/23                  阈值 100%
+✓ L5-01    计算字段出处完整性    27/27                  阈值 100%
+✓ L5-02    参考样本来源与抓取日期  361/361；未知日期 0         阈值 100%
+总分：12/12 PASS → 可交付
+wenzhen gateway contract: PASS (2 frozen reference cases + negative requests)
+MCP stdio: initialize/list/4 tools/errors/sequential/order/oversize/SIGTERM/clean-exit PASS
+{"public_reference_pass":36,"total":36,"failed":[]}
+{"public_reference_pass":16,"total":16,"failed":[]}
+26-card explicit decisions, quarantine, school isolation and complete report PASS
+Knowledge paging: matched candidates and source lines preserved; scope and research opt-in PASS
+Source-bound Shen reasoning: dependency, blockers, citations and school isolation PASS
+Source-bound Liang reasoning: exact example, stem presence and school isolation PASS
+Yuanhai reasoning: stage counterexample, timing directions and rescue gates PASS
+# tests 16
+# pass 16
+# fail 0
+# skipped 0
+school selection and unsupported-school isolation PASS
+Completed local checks. See suite output for skips and coverage.

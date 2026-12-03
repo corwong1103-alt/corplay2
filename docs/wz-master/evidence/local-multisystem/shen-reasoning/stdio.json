@@ -1,0 +1,121 @@
+{
+  "client": "active Codex conversation; direct subprocess over JSON-RPC",
+  "registered_mcp_client": "NOT_RUN",
+  "request": {
+    "api_version": "wenzhen.paipan.v1",
+    "calendar": "solar",
+    "birth_datetime": "2020-09-18T12:00:00",
+    "time_precision": "second",
+    "sex": "male",
+    "timezone_offset_minutes": 480,
+    "longitude": 120,
+    "true_solar_time": "off",
+    "late_zi": "off",
+    "jieqi_source": "lunar-js",
+    "ref_year": 2026,
+    "analysis_school": "沈氏子平真诠"
+  },
+  "available": [
+    "corplay_paipan",
+    "corplay_analyze",
+    "corplay_report",
+    "corplay_evidence"
+  ],
+  "pillars": [
+    "庚子",
+    "乙酉",
+    "甲子",
+    "庚午"
+  ],
+  "chain": {
+    "id": "shen-support",
+    "school": "沈氏子平真诠",
+    "status": "conditional_guidance",
+    "pattern": "正官格",
+    "facts_paths": [
+      "/facts/pillars/2/gan",
+      "/facts/pillars/1/zhi"
+    ],
+    "checks": [
+      {
+        "id": "source_example",
+        "result": "pass",
+        "reason": "正官格"
+      },
+      {
+        "id": "support_restriction",
+        "result": "pass",
+        "reason": "第53卡明列正官格的扶身限制"
+      },
+      {
+        "id": "strength",
+        "result": "unknown",
+        "reason": "此规则链未建立完整旺衰判准"
+      },
+      {
+        "id": "pattern_formation",
+        "result": "unknown",
+        "reason": "取格名称不足以判定成格、破格或救应"
+      }
+    ],
+    "citations": [
+      {
+        "rule_id": "BZ-RULE-000052",
+        "title": "沈氏取格以月令地支为第一优先，不论藏干透否",
+        "systems": [
+          "梁湘润",
+          "沈氏子平真诠"
+        ],
+        "source_id": "SRC-01426",
+        "source_sha256": "2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225",
+        "pages": [
+          "pdf:10",
+          "pdf:11"
+        ],
+        "card_blob_sha": "6df1a1d8b4e3b2ee123412edf76b5f464d0b3d64",
+        "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+      },
+      {
+        "rule_id": "BZ-RULE-000053",
+        "title": "沈氏扶日主七法——不同格局不宜用不同扶法",
+        "systems": [
+          "梁湘润",
+          "沈氏子平真诠"
+        ],
+        "source_id": "SRC-01426",
+        "source_sha256": "2e585636b3bca878a7e9c5487be50b68c15a0f1e10306016f5b38bd31ff84225",
+        "pages": [
+          "pdf:15"
+        ],
+        "card_blob_sha": "34db3b6249bcbd571b4483f7de0780cb03442a2a",
+        "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+      }
+    ],
+    "discouraged_support": [
+      "比肩",
+      "劫财",
+      "羊刃"
+    ],
+    "observations": [
+      {
+        "path": "/facts/pillars/1/ss",
+        "value": "劫财"
+      }
+    ],
+    "interpretation": "若后续论证确认需要扶日主，沈氏所列正官格口径不宜选用比肩、劫财或羊刃扶身。干上出现相关十神只表示该十神存在。",
+    "limitations": [
+      "此结果不评价旺衰、成败、救应或岁运吉凶。",
+      "观测仅含天干十神，未据此判断羊刃、藏干或全局制化。"
+    ]
+  },
+  "pages": 3,
+  "identity": {
+    "facts_sha256": "c6e121ea87af323d6e4c9ba078190a4bbf9f08f1331c7ac68ad862ae87c1aac2",
+    "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+    "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+    "analysis_sha256": "d66292e02be5196d0c324a77a7fe8049a7729b65be88359555f392e8e378d384",
+    "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+    "input_sha256": "adb0088a958927b12e316cbb9c69db2f5cf4d71a1d44880a3786cbf3f5ff8ca1",
+    "mode": "strict"
+  }
+}

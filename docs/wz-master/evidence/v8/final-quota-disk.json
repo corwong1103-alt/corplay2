@@ -1,0 +1,151 @@
+{
+  "quota": {
+    "observed_at": "2026-11-12 16:38:54 UTC",
+    "source": "Codex get_usage_limits",
+    "primary": {
+      "used": 47,
+      "remaining": 53,
+      "window_minutes": 300
+    },
+    "secondary": {
+      "used": 49,
+      "remaining": 51,
+      "window_minutes": 10080
+    },
+    "reset_credits_used": 0,
+    "extra_purchase": false
+  },
+  "disk": {
+    "total_KiB": 239362496,
+    "used_KiB": 186696472,
+    "available_KiB": 18759248,
+    "capacity": "91%",
+    "persistent_engineering_writes": 0,
+    "task_created_files_to_remove": 0,
+    "user_files_deleted": 0,
+    "zcode_config_changes": 0
+  },
+  "final_source": "5c51f65717259b68957454ebe913c72879058348",
+  "final_source_tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+  "pin_audit_head": "8b67a3e0da0c31041428fe6430590b90631cd30e",
+  "coord_head": "57bd784e1c67b35cea0c00b3b7762618e111a73c",
+  "source_to_evidence_changes": [
+    {
+      "path": "docs/wz-master/CORPLAY-V8-CANDIDATE.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/README.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/baseline-original-female-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/baseline-original-male-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-0-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-0-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-1-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-1-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-2-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-2-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-3-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-3-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-4-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-4-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-5-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-5-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-6-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-6-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-7-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-7-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-8-after.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/case-8-before.md",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/historical-negative-review.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/negative-quality.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/original-baseline.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/package-verification.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/quality-summary.json",
+      "status": "added"
+    },
+    {
+      "path": "docs/wz-master/evidence/v8/release-audit-source.json",
+      "status": "added"
+    }
+  ],
+  "pin_promotion_changed_files": [
+    "docs/wz-master/CORPLAY-V8-CANDIDATE-SCOPED-24e66ba.json",
+    "docs/wz-master/CORPLAY-V8-CANDIDATE.json",
+    "docs/wz-master/evidence/v8/package-verification-final.json"
+  ]
+}

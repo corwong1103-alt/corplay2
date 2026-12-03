@@ -1,0 +1,29 @@
+[
+  {
+    "path": "tests/fixtures/public-reading/戊辰乙卯丙寅癸巳_男.md",
+    "result": {
+      "status": "FAIL",
+      "failures": [
+        "HIDDEN_ELEMENT_OMISSION:金",
+        "UNAPPROVED_CANDIDATE_REFERENCE",
+        "UNSUPPORTED_LIFE_INFERENCE"
+      ],
+      "scope": "Known textual counterexamples only; no automatic semantic or professional approval",
+      "human_review": "NOT_RUN"
+    }
+  },
+  {
+    "path": "tests/fixtures/public-reading/乙亥甲申甲申壬申_女.md",
+    "result": {
+      "status": "FAIL",
+      "failures": [
+        "HIDDEN_ELEMENT_OMISSION:土",
+        "UNAPPROVED_CANDIDATE_REFERENCE",
+        "UNSUPPORTED_LIFE_INFERENCE",
+        "PALACE_POSITION_CONTRADICTION"
+      ],
+      "scope": "Known textual counterexamples only; no automatic semantic or professional approval",
+      "human_review": "NOT_RUN"
+    }
+  }
+]

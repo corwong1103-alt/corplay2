@@ -1,0 +1,17 @@
+node_modules/
+*.log
+.DS_Store
+
+# 真实命例报告（含个人出生信息）不入库
+reports/
+
+# 解读包与成品稿（含命主出生信息）不入库
+out/briefs/
+out/reading/
+out/*.tmp
+
+# 测试生成的临时产物（不入库）
+v8-evidence/
+portable-result.json
+boundary-reference-parity.json
+public-reference-parity.json

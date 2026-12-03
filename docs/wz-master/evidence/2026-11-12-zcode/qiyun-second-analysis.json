@@ -1,0 +1,736 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NOT_ACCEPTANCE",
+  "question": "后端 qiyunarr 的 6 个分量按 [年,月,日,时,分,秒] 叠加后，与引擎起运时刻的差",
+  "total": 52,
+  "buckets": {
+    "exact": 0,
+    "within_59s": 38,
+    "within_1h": 11,
+    "beyond_1h": 3
+  },
+  "interpretation": [
+    "差值集中在 1–59 秒（38/52），说明 [4]/[5] 很可能是分/秒分量，而不是显示层忽略的无用字段。",
+    "仍有 11/52 落在 1 分钟到 1 小时，集中在交节边界样本；不能据此判定哪一边更接近真值。",
+    "3 条超过 1 小时：含闰日（2000-02-29）与 2090 远端样本，属日历叠加溢出，不能当作算法差异。",
+    "结论：这不构成秒级验收通过。它只把「后端有没有秒级数据」从未知收窄为「有 6 分量，但取整/历法口径未定」。"
+  ],
+  "outliers": [
+    {
+      "id": "WZ-EDGE-PUBLIC-008",
+      "birth": "2000-02-29T12:34:56",
+      "qiyunarr": [
+        1,
+        8,
+        10,
+        15,
+        28,
+        2
+      ],
+      "delta_seconds": 259202
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-031",
+      "birth": "2090-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        4,
+        8,
+        9,
+        10,
+        4
+      ],
+      "delta_seconds": 4444
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-032",
+      "birth": "2090-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        1,
+        11,
+        18,
+        6,
+        8
+      ],
+      "delta_seconds": -4312
+    }
+  ],
+  "rows": [
+    {
+      "id": "WZ-PUBLIC-001",
+      "birth": "1960-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        1,
+        28,
+        20,
+        44,
+        4
+      ],
+      "delta_seconds": 4
+    },
+    {
+      "id": "WZ-PUBLIC-002",
+      "birth": "1960-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        3,
+        23,
+        3,
+        26,
+        8
+      ],
+      "delta_seconds": 8
+    },
+    {
+      "id": "WZ-PUBLIC-003",
+      "birth": "1988-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        2,
+        26,
+        16,
+        6,
+        4
+      ],
+      "delta_seconds": 4
+    },
+    {
+      "id": "WZ-PUBLIC-004",
+      "birth": "1988-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        2,
+        24,
+        19,
+        56,
+        8
+      ],
+      "delta_seconds": 8
+    },
+    {
+      "id": "WZ-PUBLIC-005",
+      "birth": "2000-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        3,
+        8,
+        0,
+        44,
+        4
+      ],
+      "delta_seconds": 4
+    },
+    {
+      "id": "WZ-PUBLIC-006",
+      "birth": "2000-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        2,
+        13,
+        6,
+        0,
+        8
+      ],
+      "delta_seconds": 8
+    },
+    {
+      "id": "WZ-PUBLIC-007",
+      "birth": "2024-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        4,
+        2,
+        2,
+        32,
+        4
+      ],
+      "delta_seconds": 1684
+    },
+    {
+      "id": "WZ-PUBLIC-008",
+      "birth": "2024-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        1,
+        18,
+        17,
+        46,
+        8
+      ],
+      "delta_seconds": -1672
+    },
+    {
+      "id": "WZ-PUBLIC-009",
+      "birth": "2024-02-04T16:25:00",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        3,
+        46,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-PUBLIC-010",
+      "birth": "2024-02-04T16:25:00",
+      "qiyunarr": [
+        9,
+        9,
+        27,
+        23,
+        42,
+        10
+      ],
+      "delta_seconds": 1570
+    },
+    {
+      "id": "WZ-PUBLIC-011",
+      "birth": "2024-02-04T16:26:00",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        1,
+        46,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-PUBLIC-012",
+      "birth": "2024-02-04T16:26:00",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        1,
+        46,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-PUBLIC-013",
+      "birth": "2023-03-16T23:28:00",
+      "qiyunarr": [
+        6,
+        5,
+        18,
+        17,
+        44,
+        7
+      ],
+      "delta_seconds": -1433
+    },
+    {
+      "id": "WZ-PUBLIC-014",
+      "birth": "2023-03-16T23:28:00",
+      "qiyunarr": [
+        3,
+        7,
+        4,
+        7,
+        56,
+        4
+      ],
+      "delta_seconds": 1444
+    },
+    {
+      "id": "WZ-PUBLIC-015",
+      "birth": "2023-03-16T23:28:00",
+      "qiyunarr": [
+        6,
+        5,
+        18,
+        17,
+        44,
+        7
+      ],
+      "delta_seconds": -1433
+    },
+    {
+      "id": "WZ-PUBLIC-016",
+      "birth": "2023-03-16T23:28:00",
+      "qiyunarr": [
+        3,
+        7,
+        4,
+        7,
+        56,
+        4
+      ],
+      "delta_seconds": 1444
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-001",
+      "birth": "1901-01-01T00:00:00",
+      "qiyunarr": [
+        8,
+        0,
+        15,
+        8,
+        20,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-002",
+      "birth": "1901-01-01T00:00:00",
+      "qiyunarr": [
+        1,
+        9,
+        9,
+        10,
+        46,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-003",
+      "birth": "1949-10-01T12:34:56",
+      "qiyunarr": [
+        2,
+        5,
+        23,
+        0,
+        12,
+        4
+      ],
+      "delta_seconds": 4
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-004",
+      "birth": "1949-10-01T12:34:56",
+      "qiyunarr": [
+        7,
+        8,
+        23,
+        9,
+        34,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-005",
+      "birth": "1953-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        4,
+        29,
+        23,
+        56,
+        8
+      ],
+      "delta_seconds": 8
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-006",
+      "birth": "1953-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        0,
+        21,
+        13,
+        44,
+        4
+      ],
+      "delta_seconds": 4
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-007",
+      "birth": "2000-02-29T12:34:56",
+      "qiyunarr": [
+        8,
+        2,
+        19,
+        13,
+        4,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-008",
+      "birth": "2000-02-29T12:34:56",
+      "qiyunarr": [
+        1,
+        8,
+        10,
+        15,
+        28,
+        2
+      ],
+      "delta_seconds": 259202
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-009",
+      "birth": "2023-03-22T00:00:00",
+      "qiyunarr": [
+        4,
+        9,
+        16,
+        1,
+        44,
+        6
+      ],
+      "delta_seconds": -1434
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-010",
+      "birth": "2023-03-22T00:00:00",
+      "qiyunarr": [
+        5,
+        3,
+        6,
+        23,
+        56,
+        6
+      ],
+      "delta_seconds": 1446
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-011",
+      "birth": "2024-02-04T16:25:59",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        1,
+        48,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-012",
+      "birth": "2024-02-04T16:25:59",
+      "qiyunarr": [
+        9,
+        9,
+        28,
+        1,
+        40,
+        10
+      ],
+      "delta_seconds": 1570
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-013",
+      "birth": "2024-02-04T16:26:52",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-014",
+      "birth": "2024-02-04T16:26:52",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-015",
+      "birth": "2024-02-04T16:26:53",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-016",
+      "birth": "2024-02-04T16:26:53",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-017",
+      "birth": "2024-02-04T16:26:54",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-018",
+      "birth": "2024-02-04T16:26:54",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-019",
+      "birth": "1990-01-01T22:59:59",
+      "qiyunarr": [
+        1,
+        3,
+        27,
+        18,
+        30,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-020",
+      "birth": "1990-01-01T22:59:59",
+      "qiyunarr": [
+        8,
+        5,
+        28,
+        6,
+        4,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-021",
+      "birth": "1990-01-01T23:00:00",
+      "qiyunarr": [
+        1,
+        3,
+        27,
+        18,
+        28,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-022",
+      "birth": "1990-01-01T23:00:00",
+      "qiyunarr": [
+        8,
+        5,
+        28,
+        6,
+        6,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-023",
+      "birth": "1990-01-01T23:00:00",
+      "qiyunarr": [
+        1,
+        3,
+        27,
+        18,
+        28,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-024",
+      "birth": "1990-01-01T23:00:00",
+      "qiyunarr": [
+        8,
+        5,
+        28,
+        6,
+        6,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-025",
+      "birth": "1990-01-01T23:59:59",
+      "qiyunarr": [
+        1,
+        3,
+        22,
+        18,
+        30,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-026",
+      "birth": "1990-01-01T23:59:59",
+      "qiyunarr": [
+        8,
+        6,
+        3,
+        6,
+        4,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-027",
+      "birth": "1990-01-01T23:59:59",
+      "qiyunarr": [
+        1,
+        3,
+        22,
+        18,
+        30,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-028",
+      "birth": "1990-01-01T23:59:59",
+      "qiyunarr": [
+        8,
+        6,
+        3,
+        6,
+        4,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-029",
+      "birth": "1990-01-02T00:00:00",
+      "qiyunarr": [
+        1,
+        3,
+        22,
+        18,
+        28,
+        2
+      ],
+      "delta_seconds": 2
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-030",
+      "birth": "1990-01-02T00:00:00",
+      "qiyunarr": [
+        8,
+        6,
+        3,
+        6,
+        6,
+        9
+      ],
+      "delta_seconds": 9
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-031",
+      "birth": "2090-06-15T12:34:56",
+      "qiyunarr": [
+        3,
+        4,
+        8,
+        9,
+        10,
+        4
+      ],
+      "delta_seconds": 4444
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-032",
+      "birth": "2090-06-15T12:34:56",
+      "qiyunarr": [
+        7,
+        1,
+        11,
+        18,
+        6,
+        8
+      ],
+      "delta_seconds": -4312
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-033",
+      "birth": "2024-02-04T16:26:59",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-034",
+      "birth": "2024-02-04T16:26:59",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-035",
+      "birth": "2024-02-04T16:27:00",
+      "qiyunarr": [
+        0,
+        0,
+        0,
+        0,
+        14,
+        1
+      ],
+      "delta_seconds": 1
+    },
+    {
+      "id": "WZ-EDGE-PUBLIC-036",
+      "birth": "2024-02-04T16:27:00",
+      "qiyunarr": [
+        9,
+        10,
+        29,
+        15,
+        2,
+        11
+      ],
+      "delta_seconds": -1669
+    }
+  ]
+}

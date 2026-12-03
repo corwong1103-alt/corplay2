@@ -1,0 +1,306 @@
+{
+ "meta": {
+  "version": "classic-recall-holdout4-v1",
+  "date": "2026-12-02",
+  "kind": "holdout4_written_before_run",
+  "frozen_n": 15,
+  "note": "第四批独立 holdout：先按原文选金标、一次性运行；用于结构修复后的召回验证，不据结果调参。单标注者、无盲审。",
+  "labeling": "single_labeler_no_blind_review",
+  "primary_k": 10,
+  "threshold": 0.95,
+  "corrections": [
+   {
+    "at": "2026-12-02T10:25+08:00",
+    "what": "Q11/Q12 system bazi→ziwei",
+    "reason": "紫微题按 bazi 过滤不可能命中紫微书，属标注错误，非调参"
+   }
+  ]
+ },
+ "queries": [
+  {
+   "id": "Q01",
+   "system": "bazi",
+   "question": "月柱伤官对兄弟有什么影响？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "兄弟",
+   "gold_ids": [
+    "yuanhai#151"
+   ],
+   "reason": "月带伤官兄弟不完"
+  },
+  {
+   "id": "Q02",
+   "system": "bazi",
+   "question": "偏财怕兄弟争夺吗？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "偏财",
+   "gold_ids": [
+    "yuanhai#235"
+   ],
+   "reason": "偏财为众人之财恐兄弟姊妹有夺"
+  },
+  {
+   "id": "Q03",
+   "system": "bazi",
+   "question": "正官的定义是什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "正官",
+   "gold_ids": [
+    "yuanhai#248"
+   ],
+   "reason": "夫正官者甲见辛之类"
+  },
+  {
+   "id": "Q04",
+   "system": "bazi",
+   "question": "行伤官运会怎样？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "伤官",
+   "gold_ids": [
+    "yuanhai#80"
+   ],
+   "reason": "行丙丁巳午运名伤官"
+  },
+  {
+   "id": "Q05",
+   "system": "bazi",
+   "question": "大运到临官帝旺主什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "临官帝旺",
+   "gold_ids": [
+    "sanming#369"
+   ],
+   "reason": "行运长生临官帝旺"
+  },
+  {
+   "id": "Q06",
+   "system": "bazi",
+   "question": "七煞在命里怎么论？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "七煞",
+   "gold_ids": [
+    "sanming#375"
+   ],
+   "reason": "七煞相关段落"
+  },
+  {
+   "id": "Q07",
+   "system": "bazi",
+   "question": "五行配藏府是怎么配的？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "五行大义"
+   ],
+   "expected_topic": "藏府",
+   "gold_ids": [
+    "wuxing-dayi#133"
+   ],
+   "reason": "藏府者由五行六气而成"
+  },
+  {
+   "id": "Q08",
+   "system": "liuyao",
+   "question": "六爻自占病看什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "增删卜易"
+   ],
+   "expected_topic": "旺相",
+   "gold_ids": [
+    "zengshan#9"
+   ],
+   "reason": "自占病世爻旺相"
+  },
+  {
+   "id": "Q09",
+   "system": "meihua",
+   "question": "梅花体用互变怎么断？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "梅花易数"
+   ],
+   "expected_topic": "体用",
+   "gold_ids": [
+    "meihua#547"
+   ],
+   "reason": "体用互变"
+  },
+  {
+   "id": "Q10",
+   "system": "daliuren",
+   "question": "六壬三传是怎么排的？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "六壬大全"
+   ],
+   "expected_topic": "三传",
+   "gold_ids": [
+    "liuren-daquan#5932"
+   ],
+   "reason": "三传排法"
+  },
+  {
+   "id": "Q11",
+   "system": "ziwei",
+   "question": "紫微斗数里化科怎么定？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "紫微斗数全书"
+   ],
+   "expected_topic": "化科",
+   "gold_ids": [
+    "ziwei-quanshu#685"
+   ],
+   "reason": "甲廉破武阳余仿此（系统字段修正：紫微题应为 ziwei，原写 bazi 导致按 bazi 书目过滤）"
+  },
+  {
+   "id": "Q12",
+   "system": "ziwei",
+   "question": "紫微七杀遇紫微会怎样？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "紫微斗数全书"
+   ],
+   "expected_topic": "化權",
+   "gold_ids": [
+    "ziwei-quanshu#273"
+   ],
+   "reason": "七杀遇紫微则化权（系统字段修正：紫微题应为 ziwei，原写 bazi 导致按 bazi 书目过滤）"
+  },
+  {
+   "id": "Q13",
+   "system": "bazi",
+   "question": "乙木生酉月调候用什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "乙丑",
+    "辛巳"
+   ],
+   "expected_books": [
+    "穷通宝鉴"
+   ],
+   "expected_topic": "丹桂",
+   "gold_ids": [
+    "qiongtong#论乙生酉月"
+   ],
+   "reason": "乙木酉月以丹桂为喻"
+  },
+  {
+   "id": "Q14",
+   "system": "bazi",
+   "question": "癸水生四月调候用什么？",
+   "pillars": [
+    "甲辰",
+    "丁巳",
+    "癸丑",
+    "辛巳"
+   ],
+   "expected_books": [
+    "穷通宝鉴"
+   ],
+   "expected_topic": "喜辛金",
+   "gold_ids": [
+    "qiongtong#论癸生巳月"
+   ],
+   "reason": "四月癸水喜辛金"
+  },
+  {
+   "id": "Q15",
+   "system": "bazi",
+   "question": "印绶在十神里是什么意思？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "印綬",
+   "gold_ids": [
+    "yuanhai#49"
+   ],
+   "reason": "十神分阴阳含印绶"
+  }
+ ]
+}

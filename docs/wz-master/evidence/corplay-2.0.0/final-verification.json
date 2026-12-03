@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "task": "WZ-MASTER-001",
+  "product": "corplay",
+  "status": "REVIEW_REQUIRED",
+  "delivery": "INSTALLABLE_CANDIDATE_READY",
+  "final_acceptance": "BLOCKED",
+  "verified_at_utc": "2026-11-12T11:16:19Z",
+  "tested_audit_commit": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+  "source_commit": "59ca47d2761110a131fcd35c471a89171cd4367b",
+  "source_tree": "cd700d405752619f43d26b1f9877fb0e1c70d654",
+  "package_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+  "artifact_url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43206074458/artifacts/13936764037",
+  "artifact_id": 13936764037,
+  "expires_at": "2027-02-10T11:05:22Z",
+  "artifact_zip_sha256": "fb30dd3f0707cae653a1ba019197f465ced31e0426d2b5d08a328463bc120fda",
+  "readback": "PASS: real ZIP/tar in RAM, all 90 files, manifest/SOURCE/Skill/package/headers/hashes",
+  "pinned_source_rebuild": {
+    "status": "PASS",
+    "run_id": 43207300409,
+    "expected_client_fixture": {
+      "case_id": "synthetic-2020-male-001",
+      "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+      "package_version": "2.0.0",
+      "package_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "commit_sha": "59ca47d2761110a131fcd35c471a89171cd4367b",
+      "source_tree": "cd700d405752619f43d26b1f9877fb0e1c70d654",
+      "audit_commit_sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "ci_merge_sha": "5ccc4362910618d47b249c71025b10cf8584217e"
+    }
+  },
+  "runs": [
+    {
+      "id": 43207300365,
+      "name": "CI",
+      "head_sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43207300365"
+    },
+    {
+      "id": 43207300409,
+      "name": "WZ Strict Product Release",
+      "head_sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43207300409"
+    },
+    {
+      "id": 43207300309,
+      "name": "WZ Master",
+      "head_sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43207300309"
+    },
+    {
+      "id": 43207300245,
+      "name": "corplay Installable Candidate",
+      "head_sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/corwong1103-alt/bazi-offline/actions/runs/43207300245"
+    }
+  ],
+  "strict_counts": {
+    "PASS": 41,
+    "BLOCKED": 2,
+    "N/A": 1
+  },
+  "strict_nonpass": [
+    {
+      "id": "two-real-agent-local-install",
+      "status": "BLOCKED",
+      "reason": "V5 本地可安装工具：需两种真实 Agent 各自启动独立 stdio 进程并调用（可共享已验证安装）；当前 Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+      "validation": {
+        "pass": false,
+        "actual_clients": 0,
+        "mcp_clients": 0,
+        "cli_only_records": 0,
+        "rows": [
+          {
+            "agent": "Codex",
+            "status": "NOT_RUN",
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          },
+          {
+            "agent": "Claude Code",
+            "status": "NOT_RUN",
+            "pass": false,
+            "failures": [
+              "not an actual successful Agent record",
+              "missing client version",
+              "client_type must be mcp-stdio or cli",
+              "missing operating system",
+              "missing runtime (e.g. node version)",
+              "user-controlled startup acknowledgement missing",
+              "different or missing synthetic case",
+              "not the current engine fingerprint",
+              "facts differ from the current frozen synthetic case",
+              "package version does not match the current release candidate",
+              "installed package SHA256 missing or different",
+              "source commit is not the current pinned commit",
+              "install_path must be an absolute path without traversal",
+              "mcp_command must point at mcp-stdio.mjs inside install_path",
+              "GitHub evidence and user acknowledgement links required"
+            ]
+          }
+        ],
+        "reason": "Two distinct, user-started local MCP stdio clients with independent stdio sessions (a shared verified installation is allowed), matching the current package hash, engine fingerprint and frozen facts, are required. CLI-only or SDK fixtures do not count as MCP clients.",
+        "human_review_required": true
+      }
+    },
+    {
+      "id": "production-authorization",
+      "status": "N/A",
+      "reason": "V5 产品形态变更为本地可安装 Agent 工具，公网部署不再是交付前提；历史远程要求保留在报告里，不改成 PASS"
+    },
+    {
+      "id": "normalized-start-second-independent-oracle",
+      "status": "BLOCKED",
+      "reason": "52 observed public cases verify start age years/months/days and displayed jiaoyun. Full qiyunarr tail semantics and normalized start seconds remain independently unverified; matching age triples cannot establish them."
+    }
+  ],
+  "coexistence": [
+    {
+      "job": 131141434593,
+      "platform": "clean-build (windows-latest, windows)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    },
+    {
+      "job": 131141434944,
+      "platform": "clean-build (macos-latest, macos)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    },
+    {
+      "job": 131141435797,
+      "platform": "clean-build (ubuntu-latest, linux)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    }
+  ],
+  "legacy_artifact": {
+    "id": 13929379439,
+    "digest": "sha256:614df3cb097e524f6854e0980020546e8b027d6cc3c821b50b2affc8a9ff2e61",
+    "expired": false
+  },
+  "source_preservation": {
+    "core_changes": [],
+    "old_v6_evidence_or_candidate_changes": [],
+    "compare_url": "https://github.com/corwong1103-alt/bazi-offline/compare/da686e92d5cc1d84f13ff2b376e29f580787f8aa...64b45e7005ed5fa4b1c043fe796ce51978656435"
+  },
+  "file_readback": [
+    {
+      "repo": "corwong1103-alt/bazi-offline",
+      "path": "docs/wz-master/CORPLAY-RENAME-REPORT.md",
+      "pass": true,
+      "blob_sha": "80863cab8a07a6038d0c1884a3116d69318f302d"
+    },
+    {
+      "repo": "corwong1103-alt/bazi-offline",
+      "path": "docs/wz-master/CORPLAY-INSTALL.md",
+      "pass": true,
+      "blob_sha": "e4036eba5ed2437a6f8a9fa4715cdcacc837974f"
+    },
+    {
+      "repo": "corwong1103-alt/bazi-offline",
+      "path": "docs/wz-master/CORPLAY-CANDIDATE.json",
+      "pass": true,
+      "blob_sha": "3aa14d14a2333d43f65c835b82d5ac941cf3a94c"
+    },
+    {
+      "repo": "corwong1103-alt/bazi-offline",
+      "path": ".handoff/LATEST.md",
+      "pass": true,
+      "blob_sha": "b9c7d8cf139aba9f25c2c709fdd531f019bbe868"
+    },
+    {
+      "repo": "corwong1103-alt/bazi-offline",
+      "path": "AGENTS.md",
+      "pass": true,
+      "blob_sha": "364418690316670fda2d2ad0a0ce360d5236e2ee"
+    },
+    {
+      "repo": "corwong1103-alt/wenzhen",
+      "path": "PROJECT_STATUS.md",
+      "pass": true,
+      "blob_sha": "bd822ec848ebb2347ff8ef41dad438c084eb5c4e"
+    },
+    {
+      "repo": "corwong1103-alt/wenzhen",
+      "path": ".handoff/LATEST.md",
+      "pass": true,
+      "blob_sha": "a0b49916bd829e23c5938f3f50a045c6d87c699e"
+    },
+    {
+      "repo": "corwong1103-alt/wenzhen",
+      "path": "docs/agent-interop/HANDOFF.md",
+      "pass": true,
+      "blob_sha": "ad8887fd189a8e873a6689f547729b24c746daf3"
+    }
+  ],
+  "refs_before_evidence_commit": [
+    {
+      "id": "engineering",
+      "branch": "codex/wz-master-001",
+      "sha": "64b45e7005ed5fa4b1c043fe796ce51978656435",
+      "pass": true
+    },
+    {
+      "id": "coordination",
+      "branch": "codex/wz-master-001-coordination",
+      "sha": "20555b78c494485b15c6e9d2ff8a400820fa77c3",
+      "pass": true
+    },
+    {
+      "id": "corplay_source",
+      "branch": "codex/corplay-candidate-2.0.0-59ca47d2",
+      "sha": "59ca47d2761110a131fcd35c471a89171cd4367b",
+      "pass": true
+    },
+    {
+      "id": "legacy_source",
+      "branch": "codex/wz-candidate-1.3.6-275efcd7",
+      "sha": "275efcd7ad09e2339c1f65c436e79344f04d433f",
+      "pass": true
+    }
+  ],
+  "quota": {
+    "primary_remaining": 31,
+    "weekly_remaining": 59,
+    "source": "get_usage_limits"
+  },
+  "mac_disk": {
+    "snapshot": "Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on\n/dev/disk3s1   239362496 186717912  18737788    91% 1557695 187377880    1%   /System/Volumes/Data\n",
+    "intentional_persistent_engineering_files": 0,
+    "task_temp_files_needing_cleanup": 0,
+    "installed_runtime": false,
+    "changed_agent_global_config": false,
+    "other_agents_started": false,
+    "user_files_deleted": false
+  },
+  "note": "Final addition is report/evidence only, committed with [skip ci]. Tested head is explicit; final remote SHA is read after commit and posted to Issue #6. No claim that metadata HEAD reran CI."
+}

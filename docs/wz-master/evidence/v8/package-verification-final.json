@@ -1,0 +1,151 @@
+{
+  "source": "5c51f65717259b68957454ebe913c72879058348",
+  "replicas": [
+    {
+      "archive_sha256": "fa4b13803a9afc8b7a405c775345a55212707376f5fc210b352bcad156a144db",
+      "archive_bytes": 763033,
+      "zip_sha256": "1ce47362d041de3a7606f43ea8004be0516cb2bdfd638434101eef7a550b3198",
+      "source": {
+        "schema_version": 1,
+        "source_commit": "5c51f65717259b68957454ebe913c72879058348",
+        "source_tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+        "product_name": "corplay",
+        "product_version": "3.0.0",
+        "engine_version": "1.3.6",
+        "archive_format": "canonical-pax-ustar-gzip-v1",
+        "node_required": ">=22",
+        "build_node": "v22.23.5",
+        "build_zlib": "1.3.1-e00f703"
+      },
+      "portable": {
+        "os": "linux",
+        "arch": "x64",
+        "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+        "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+        "four_tools_called_via_cli_and_mcp": true,
+        "actual_agent_clients": 0
+      },
+      "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+      "files": 100,
+      "bytes": 3008643,
+      "all_file_sums_verified": true
+    },
+    {
+      "archive_sha256": "fa4b13803a9afc8b7a405c775345a55212707376f5fc210b352bcad156a144db",
+      "archive_bytes": 763033,
+      "zip_sha256": "7dd2ed33162d3257eb4e9328f8de0bae0e9382e62cfb2cc3338583c7714c1785",
+      "source": {
+        "schema_version": 1,
+        "source_commit": "5c51f65717259b68957454ebe913c72879058348",
+        "source_tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+        "product_name": "corplay",
+        "product_version": "3.0.0",
+        "engine_version": "1.3.6",
+        "archive_format": "canonical-pax-ustar-gzip-v1",
+        "node_required": ">=22",
+        "build_node": "v22.23.5",
+        "build_zlib": "1.3.1-e00f703"
+      },
+      "portable": {
+        "os": "win32",
+        "arch": "x64",
+        "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+        "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+        "four_tools_called_via_cli_and_mcp": true,
+        "actual_agent_clients": 0
+      },
+      "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+      "files": 100,
+      "bytes": 3008643,
+      "all_file_sums_verified": true
+    },
+    {
+      "archive_sha256": "fa4b13803a9afc8b7a405c775345a55212707376f5fc210b352bcad156a144db",
+      "archive_bytes": 763033,
+      "zip_sha256": "f25b3dd79bc96462a5f681d3b2b365aa646850a869529533fc6453dfdbd226b9",
+      "source": {
+        "schema_version": 1,
+        "source_commit": "5c51f65717259b68957454ebe913c72879058348",
+        "source_tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+        "product_name": "corplay",
+        "product_version": "3.0.0",
+        "engine_version": "1.3.6",
+        "archive_format": "canonical-pax-ustar-gzip-v1",
+        "node_required": ">=22",
+        "build_node": "v22.23.5",
+        "build_zlib": "1.3.1-e00f703"
+      },
+      "portable": {
+        "os": "darwin",
+        "arch": "arm64",
+        "engine_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+        "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c",
+        "four_tools_called_via_cli_and_mcp": true,
+        "actual_agent_clients": 0
+      },
+      "extractor_sha256": "8462f68c0dad65306882485fafe2440c1633f4c7b56554b54cb581fcaafafe0c",
+      "files": 100,
+      "bytes": 3008643,
+      "all_file_sums_verified": true
+    }
+  ],
+  "combined_zip": {
+    "names": [
+      "SHA256SUMS",
+      "corplay-3.0.0.tar.gz",
+      "extract-package.mjs",
+      "package-manifest.json",
+      "verification.json"
+    ],
+    "zip_sha256": "84d5c30b51b49bb20146b763bd5ae8f958bc374dad2093fe4febb39d63d9d6a6",
+    "package_sha256": "fa4b13803a9afc8b7a405c775345a55212707376f5fc210b352bcad156a144db",
+    "verification": {}
+  },
+  "three_os": {
+    "keys": [
+      "status",
+      "final_acceptance",
+      "source_commit",
+      "source_tree",
+      "ci_merge_sha",
+      "run_id",
+      "product_name",
+      "package",
+      "replicas",
+      "external_blockers"
+    ],
+    "summary": {
+      "status": "INSTALLABLE_CANDIDATE_READY",
+      "final_acceptance": "BLOCKED",
+      "source_commit": "5c51f65717259b68957454ebe913c72879058348",
+      "source_tree": "cbb27d3793d4880f8c68518b355e7d7a19cda682",
+      "ci_merge_sha": "a5191d326ef7551f427aa7aff20627e7b8fa3228",
+      "run_id": "43258977191",
+      "product_name": "corplay"
+    },
+    "nested_keys": {
+      "package": [
+        "package",
+        "product_name",
+        "version",
+        "engine_version",
+        "source_commit",
+        "source_tree",
+        "node",
+        "zlib",
+        "extractor_sha256",
+        "files"
+      ]
+    },
+    "list_sizes": {
+      "replicas": 3,
+      "external_blockers": 2
+    }
+  },
+  "quality_outputs_identical": {
+    "from": "24e66ba451ab39166bcc3d97f814e9ab61672522",
+    "to": "5c51f65717259b68957454ebe913c72879058348",
+    "files": 49,
+    "different": []
+  }
+}

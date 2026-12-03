@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="corplay-session" content="SESSION_TOKEN">
+<title>corplay · 术数研究</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><h1>corplay <span>术数研究</span></h1><p id="version">本地运行</p></header>
+<main>
+  <section>
+    <h2>输入</h2>
+    <label>工具 <select id="tool"></select></label>
+    <p id="description"></p>
+    <form id="request">
+      <div id="fields"></div>
+      <details id="advanced" class="advanced">
+        <summary>更多设置（流派 / 经度 / 精度 / 时区）</summary>
+        <div id="advanced-fields"></div>
+      </details>
+      <details><summary>请求 JSON</summary><label for="json">覆盖表单输入</label><textarea id="json" spellcheck="false" rows="8" autocomplete="off"></textarea></details>
+      <button id="run" type="submit">运行</button>
+    </form>
+  </section>
+  <section>
+    <h2>主题浏览</h2>
+    <label>主题 <select id="topic"></select></label>
+    <button id="topic-load" type="button">取该主题原文</button>
+    <p id="topic-status" role="status"></p>
+    <div id="topic-result"></div>
+  </section>
+  <section>
+    <h2>结果</h2>
+    <p id="status" role="status">等待输入</p>
+    <div id="result"></div>
+    <label id="view-label" hidden>阅读内容 <select id="read-view"></select></label>
+    <div id="readout"></div>
+    <div class="actions">
+      <button id="next" hidden>继续阅读</button>
+      <button id="save" hidden>导出 JSON</button>
+      <button id="packet" hidden>导出证据包及原请求</button>
+    </div>
+    <details><summary>复核证据包</summary>
+      <label for="packet-file">选择本地 JSON</label>
+      <input id="packet-file" type="file" accept=".json,application/json">
+      <button id="verify" type="button">核对版本和内容</button>
+      <p id="verification" role="status"></p>
+    </details>
+  </section>
+</main>
+<details class="coverage"><summary>支持范围与版本</summary><ul id="coverage"></ul></details>
+</body>
+</html>

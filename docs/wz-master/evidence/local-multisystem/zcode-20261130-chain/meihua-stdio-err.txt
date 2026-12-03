@@ -1,0 +1,1 @@
+[corplay] stdio ready protocol=2025-06-18 fingerprint=5d6398cac6a6

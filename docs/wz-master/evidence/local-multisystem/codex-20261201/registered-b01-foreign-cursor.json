@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"api_version\":\"corplay.error.v2\",\"status\":\"error\",\"error\":{\"code\":\"E_INVALID_CURSOR\",\"message\":\"游标损坏或与命例、视图、页大小、版本不匹配；从第一页重新读取。\",\"retryable\":false}}"
+    }
+  ],
+  "isError": true
+}

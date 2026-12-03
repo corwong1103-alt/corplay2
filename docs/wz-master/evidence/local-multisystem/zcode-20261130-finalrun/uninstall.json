@@ -1,0 +1,12 @@
+{
+  "uninstalled": true,
+  "version": "3.0.0",
+  "prefix": "/Users/bigcor/.local/state/corplay-local-v9/20261130-012427/zcode3-20261130-1700/finalrun-prefix/corplay",
+  "target": "/Users/bigcor/.local/state/corplay-local-v9/20261130-012427/zcode3-20261130-1700/finalrun-prefix/corplay/corplay-3.0.0",
+  "dry_run": false,
+  "removed_files": 153,
+  "retained_files": 962,
+  "launcher_removed": true,
+  "launcher_preserved": null,
+  "installed_record_removed": true
+}

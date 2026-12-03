@@ -1,0 +1,21 @@
+{
+  "id": "Z04",
+  "prompt": "想试一下农历2020年闰四月初八14点在广州出生的女性，按北京时间看紫微，闰月按什么办法处理？",
+  "tool": "corplay_ziwei",
+  "args": {
+    "calendar": "lunar",
+    "year": 2020,
+    "month": 4,
+    "day": 8,
+    "leap": true,
+    "time_index": 7,
+    "sex": "female",
+    "leap_month_policy": "split",
+    "question": "闰月按什么办法处理？"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": null,
+    "text": "{\"api_version\":\"corplay.error.v2\",\"status\":\"error\",\"error\":{\"code\":\"E_ZIWEI_INPUT\",\"message\":\"请求未完成；请核对输入、显式研究许可和读取预算。\",\"retryable\":false}}"
+  }
+}

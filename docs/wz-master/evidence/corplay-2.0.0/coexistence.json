@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "proofs": [
+    {
+      "job": 131141434593,
+      "platform": "clean-build (windows-latest, windows)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    },
+    {
+      "job": 131141434944,
+      "platform": "clean-build (macos-latest, macos)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    },
+    {
+      "job": 131141435797,
+      "platform": "clean-build (ubuntu-latest, linux)",
+      "status": "PASS",
+      "old_archive_sha256": "26b7ff71aa747ce7afee532c808fdc609dfbe815df8cafb0e31649eb25cb9282",
+      "corplay_archive_sha256": "9dbeac6aa3dd6e1febfaf17202ceaa9a1d9a7f89ae0fb75c04ed679c7efd6182",
+      "coexist": true,
+      "legacy_runtime_launcher_skill_config_unchanged": true,
+      "old_version_still_runs": true,
+      "actual_agents": 0
+    }
+  ],
+  "old_artifact_readback": {
+    "id": 13929379439,
+    "digest": "sha256:614df3cb097e524f6854e0980020546e8b027d6cc3c821b50b2affc8a9ff2e61",
+    "expired": false
+  }
+}

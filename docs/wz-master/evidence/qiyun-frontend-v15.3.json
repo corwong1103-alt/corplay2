@@ -1,0 +1,31 @@
+{
+  "kind": "public frontend static observations, not full-source republication",
+  "sources": [
+    {
+      "url": "https://res.iwzbz.com/res/bz/v15_3/static/js/1.57b5d4b1a7140d9fe4c4.js",
+      "sha256": "b12b40d6b76357f2bcce451b5ba63feaf65551d4bb0d5dc1470a1889add3e320",
+      "captured_at": "2026-11-12T02:14:52.345345+00:00",
+      "index_usage_counts": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "tail_examples": [],
+      "observation": "calculateJiaoyunArr truncates bornArr to y/m/d/h/minute; then applies setFullYear, setMonth, setDate, setHours with indices0..3. This is display code, not server oracle."
+    },
+    {
+      "url": "https://res.iwzbz.com/res/bz/v15_3/static/js/2.2d5f88a68184eaa4b9d7.js",
+      "sha256": "cbdcac01e273b627da6bd4966148e92291a8bc9fc6bbcd7b18eeaa9374034980",
+      "captured_at": "2026-11-12T02:14:52.458335+00:00",
+      "index_usage_counts": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4
+      },
+      "tail_examples": [],
+      "observation": "calculateJiaoyunArr truncates bornArr to y/m/d/h/minute; then applies setFullYear, setMonth, setDate, setHours with indices0..3. This is display code, not server oracle."
+    }
+  ]
+}

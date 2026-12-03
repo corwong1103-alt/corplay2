@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/analyze.response.schema.json",
+  "type": "object",
+  "required": [
+    "api_version",
+    "status",
+    "chart",
+    "knowledge_commit",
+    "analysis",
+    "unresolved",
+    "rule_evaluations",
+    "knowledge_conflicts"
+  ],
+  "properties": {
+    "api_version": {
+      "const": "wenzhen.analyze.v1"
+    },
+    "status": {
+      "const": "partial"
+    },
+    "chart": {
+      "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/paipan.response.schema.json"
+    },
+    "knowledge_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "analysis": {
+      "type": "array",
+      "items": {
+        "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/knowledge.defs.schema.json#/$defs/applied_rule"
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "capability",
+          "status",
+          "reason"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "unsupported",
+              "insufficient_evidence"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rule_evaluations": {
+      "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/knowledge.defs.schema.json#/$defs/evaluations"
+    },
+    "knowledge_conflicts": {
+      "$ref": "https://github.com/corwong1103-alt/bazi-offline/blob/main/contracts/v1/knowledge.defs.schema.json#/$defs/conflict_navigation"
+    }
+  },
+  "additionalProperties": false
+}

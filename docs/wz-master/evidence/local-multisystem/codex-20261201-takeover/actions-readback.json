@@ -1,0 +1,22 @@
+[
+  {
+    "repo": "bazi-knowledge-base",
+    "enabled": false
+  },
+  {
+    "repo": "bazi-offline",
+    "enabled": false
+  },
+  {
+    "repo": "corplay-bazi-test",
+    "enabled": false
+  },
+  {
+    "repo": "wenzhen-classics-corpus",
+    "enabled": false
+  },
+  {
+    "repo": "wenzhen",
+    "enabled": false
+  }
+]

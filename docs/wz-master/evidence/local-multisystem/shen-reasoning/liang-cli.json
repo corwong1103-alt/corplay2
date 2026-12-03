@@ -1,0 +1,165 @@
+[
+  {
+    "request": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2020-09-10T12:00:00",
+      "time_precision": "second",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 120,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "梁湘润"
+    },
+    "pillars": [
+      "庚子",
+      "乙酉",
+      "丙辰",
+      "甲午"
+    ],
+    "identity": {
+      "facts_sha256": "1721560a78710d6d800861378682a1417e071029ebf68c24ea5e09b6b73ee7bd",
+      "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+      "analysis_sha256": "98e766cfc4a10fc86a59531a6a47ec3b6bb98b120e2afbf563612dbe69345351",
+      "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+      "input_sha256": "4b7c6218eb29a83c3eacc173608e1eecf9cc299ea150cc6e21438b0b26d0d7fe",
+      "mode": "strict"
+    },
+    "chain": {
+      "id": "liang-seasonal-priority",
+      "school": "梁湘润",
+      "status": "conditional_guidance",
+      "example_stem": "壬",
+      "facts_paths": [
+        "/facts/pillars/2/gan",
+        "/facts/pillars/1/zhi"
+      ],
+      "checks": [
+        {
+          "id": "source_example",
+          "result": "pass",
+          "reason": "丙日酉月为来源所举例型"
+        },
+        {
+          "id": "example_stem_presence",
+          "result": "fail",
+          "reason": "已列天干及藏干未见壬"
+        },
+        {
+          "id": "overall_selection",
+          "result": "unknown",
+          "reason": "全局调候、制化和扶抑尚未建立完整评价条件"
+        }
+      ],
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000048",
+          "title": "梁湘润论命次序——调候用神先于日主强弱",
+          "systems": [
+            "梁湘润"
+          ],
+          "source_id": "SRC-01392",
+          "source_sha256": "d26f48375aeded33bbe346a492fba86667660c9ae2aa127e838dd2f2a9a1149b",
+          "pages": [
+            "pdf:26"
+          ],
+          "card_blob_sha": "8f25e8f095d45eed8412ada8ded2925ccc2c5817",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "observations": [],
+      "interpretation": "梁湘润在丙日酉月的例子里先讨论壬水调候，再处理日主强弱。盘面检查仅定位该例所指的壬干。",
+      "limitations": [
+        "未确认全局用神、取代方式、成格及岁运。"
+      ]
+    }
+  },
+  {
+    "request": {
+      "api_version": "wenzhen.paipan.v1",
+      "calendar": "solar",
+      "birth_datetime": "2020-09-10T22:00:00",
+      "time_precision": "second",
+      "sex": "male",
+      "timezone_offset_minutes": 480,
+      "longitude": 120,
+      "true_solar_time": "off",
+      "late_zi": "off",
+      "jieqi_source": "lunar-js",
+      "ref_year": 2026,
+      "analysis_school": "梁湘润"
+    },
+    "pillars": [
+      "庚子",
+      "乙酉",
+      "丙辰",
+      "己亥"
+    ],
+    "identity": {
+      "facts_sha256": "4d6a75b3453e056e880d851556ab0deafe6a996316ade1e1dec36726d4115172",
+      "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+      "analysis_sha256": "98e766cfc4a10fc86a59531a6a47ec3b6bb98b120e2afbf563612dbe69345351",
+      "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+      "input_sha256": "ae2fb141475dc8a2d0151f331b70833fc4f6f118ecd0b0ce791f4fa11448efb8",
+      "mode": "strict"
+    },
+    "chain": {
+      "id": "liang-seasonal-priority",
+      "school": "梁湘润",
+      "status": "conditional_guidance",
+      "example_stem": "壬",
+      "facts_paths": [
+        "/facts/pillars/2/gan",
+        "/facts/pillars/1/zhi"
+      ],
+      "checks": [
+        {
+          "id": "source_example",
+          "result": "pass",
+          "reason": "丙日酉月为来源所举例型"
+        },
+        {
+          "id": "example_stem_presence",
+          "result": "pass",
+          "reason": "天干或藏干可定位壬"
+        },
+        {
+          "id": "overall_selection",
+          "result": "unknown",
+          "reason": "全局调候、制化和扶抑尚未建立完整评价条件"
+        }
+      ],
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000048",
+          "title": "梁湘润论命次序——调候用神先于日主强弱",
+          "systems": [
+            "梁湘润"
+          ],
+          "source_id": "SRC-01392",
+          "source_sha256": "d26f48375aeded33bbe346a492fba86667660c9ae2aa127e838dd2f2a9a1149b",
+          "pages": [
+            "pdf:26"
+          ],
+          "card_blob_sha": "8f25e8f095d45eed8412ada8ded2925ccc2c5817",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "observations": [
+        {
+          "path": "/facts/pillars/3/cg/0",
+          "value": "壬"
+        }
+      ],
+      "interpretation": "梁湘润在丙日酉月的例子里先讨论壬水调候，再处理日主强弱。盘面检查仅定位该例所指的壬干。",
+      "limitations": [
+        "未确认全局用神、取代方式、成格及岁运。"
+      ]
+    }
+  }
+]

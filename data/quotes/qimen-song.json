@@ -1,0 +1,94 @@
+{
+ "book": "煙波釣叟歌（引文层）",
+ "meta": {
+  "source_id": "QM-YBDSG-WIKISOURCE-1336835",
+  "system": "qimen",
+  "edition": "维基文库 oldid 1336835",
+  "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835",
+  "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+  "license": "public_domain_classical_text",
+  "note": "起局口径关键句；按行号锚",
+  "stored_sha256": "862657ff1fe7fcca769d24580b0f3a61141bea83c9b62b127fe63f764985296e"
+ },
+ "sections": [
+  {
+   "key": "QM-JIUGONG-01",
+   "title": "九宫八卦起局",
+   "paras": [
+    "先須掌上排九宮，縱橫十五圖其中。次將八卦分八節，一氣統三為正宗。"
+   ],
+   "locator": {
+    "section": "起局诀",
+    "anchor": "L11-12"
+   }
+  },
+  {
+   "key": "QM-DUNYUAN-01",
+   "title": "阴阳二遁与三元",
+   "paras": [
+    "陰陽二遁分順逆，一氣三元人莫測。五日都來接一元，接氣超神為準則。"
+   ],
+   "locator": {
+    "section": "遁三元诀",
+    "anchor": "L13-14"
+   }
+  },
+  {
+   "key": "QM-ZHIFU-01",
+   "title": "值符值使",
+   "paras": [
+    "認取九宮為九星，八門又逐九宮行。九宮逢甲為直符，八門值使自分明。符上之門為直使，十時一易堪憑據。值符常遣加時干，值使順逆遁宮去。"
+   ],
+   "locator": {
+    "section": "值符值使诀",
+    "anchor": "L15-18"
+   }
+  },
+  {
+   "key": "QM-LIUYI-01",
+   "title": "六仪三奇布法",
+   "paras": [
+    "六甲元號六儀名，三奇即是乙丙丁。陽遁順儀奇逆布，陰遁逆儀奇順行。"
+   ],
+   "locator": {
+    "section": "六仪三奇诀",
+    "anchor": "L21-22"
+   }
+  },
+  {
+   "key": "QM-GATE-WONDER-01",
+   "title": "吉门与三奇同宫及限制",
+   "paras": [
+    "吉門偶合爾三奇，萬事開三萬事宜。",
+    "更合從旁加檢點，餘宮不可有微疵。"
+   ],
+   "locator": {
+    "section": "三奇得使前",
+    "anchor": "L23-24"
+   }
+  },
+  {
+   "key": "QM-GATES-01",
+   "title": "八门歌·开休生",
+   "paras": [
+    "八門若遇開休生，諸事逢之總趁情。"
+   ],
+   "locator": {
+    "section": "八门歌",
+    "anchor": "L104"
+   }
+  },
+  {
+   "key": "QM-TRAVEL-01",
+   "title": "出门与奇门相照",
+   "paras": [
+    "更得奇門相照輝，出門百事總欣欣。"
+   ],
+   "locator": {
+    "section": "煙波釣叟歌",
+    "anchor": "更得奇門相照輝",
+    "oldid": 1336835
+   }
+  }
+ ]
+}

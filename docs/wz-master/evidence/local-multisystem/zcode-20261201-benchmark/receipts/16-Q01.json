@@ -1,0 +1,349 @@
+{
+  "id": "Q01",
+  "prompt": "以北京时间2026年6月2日14点、地点北京起时家奇门。我想问短途出行，先说局怎么来的。",
+  "tool": "corplay_divination",
+  "args": {
+    "system": "qimen",
+    "method": "chaibu_rotating",
+    "cast_datetime": "2026-06-02T14:00:00",
+    "jieqi_source": "lunar-js",
+    "question": "我想问短途出行，先说局怎么来的。"
+  },
+  "result": {
+    "ok": true,
+    "structuredContent": {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "qimen",
+        "method": "chaibu_rotating",
+        "cast_datetime": "2026-06-02T14:00:00",
+        "jieqi_source": "lunar-js",
+        "question": "我想问短途出行，先说局怎么来的。"
+      },
+      "conventions": {
+        "timezone_offset_minutes": 480,
+        "day_boundary": "23:00",
+        "term_precision": "minute",
+        "center_lodge": 2
+      },
+      "term": {
+        "name": "小满",
+        "at": "2026-05-21 08:36:45"
+      },
+      "futou": "甲辰",
+      "yuan": "下元",
+      "ju": 8,
+      "dun": "阳遁",
+      "day_ganzhi": "丁未",
+      "hour_ganzhi": "丁未",
+      "xunshou": "甲辰",
+      "chief_star": {
+        "name": "天冲",
+        "palace": 2
+      },
+      "chief_gate": {
+        "name": "伤门",
+        "palace": 6
+      },
+      "palaces": [
+        {
+          "index": 1,
+          "name": "坎一宫",
+          "earth_stem": "庚",
+          "heaven_stem": "辛",
+          "star": "天芮",
+          "lodged_star": "天禽",
+          "gate": "杜门",
+          "deity": "六合"
+        },
+        {
+          "index": 2,
+          "name": "坤二宫",
+          "earth_stem": "辛",
+          "heaven_stem": "壬",
+          "star": "天冲",
+          "lodged_star": null,
+          "gate": "休门",
+          "deity": "值符"
+        },
+        {
+          "index": 3,
+          "name": "震三宫",
+          "earth_stem": "壬",
+          "heaven_stem": "丙",
+          "star": "天心",
+          "lodged_star": null,
+          "gate": "死门",
+          "deity": "玄武"
+        },
+        {
+          "index": 4,
+          "name": "巽四宫",
+          "earth_stem": "癸",
+          "heaven_stem": "庚",
+          "star": "天蓬",
+          "lodged_star": null,
+          "gate": "惊门",
+          "deity": "九地"
+        },
+        {
+          "index": 5,
+          "name": "中五宫",
+          "earth_stem": "丁",
+          "heaven_stem": "丁",
+          "star": "天禽",
+          "lodged_star": null,
+          "gate": null,
+          "deity": null
+        },
+        {
+          "index": 6,
+          "name": "乾六宫",
+          "earth_stem": "丙",
+          "heaven_stem": "己",
+          "star": "天英",
+          "lodged_star": null,
+          "gate": "伤门",
+          "deity": "太阴"
+        },
+        {
+          "index": 7,
+          "name": "兑七宫",
+          "earth_stem": "乙",
+          "heaven_stem": "癸",
+          "star": "天辅",
+          "lodged_star": null,
+          "gate": "生门",
+          "deity": "螣蛇"
+        },
+        {
+          "index": 8,
+          "name": "艮八宫",
+          "earth_stem": "戊",
+          "heaven_stem": "乙",
+          "star": "天柱",
+          "lodged_star": null,
+          "gate": "景门",
+          "deity": "白虎"
+        },
+        {
+          "index": 9,
+          "name": "离九宫",
+          "earth_stem": "己",
+          "heaven_stem": "戊",
+          "star": "天任",
+          "lodged_star": null,
+          "gate": "开门",
+          "deity": "九天"
+        }
+      ],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "report": {
+        "status": "insufficient_evidence",
+        "sections": [
+          {
+            "id": "structure",
+            "title": "排盘结构",
+            "text": "小满节内，符头甲辰，下元为阳遁8局。值符天冲在2宫，值使伤门在6宫。",
+            "facts_paths": [
+              "/term",
+              "/futou",
+              "/yuan",
+              "/dun",
+              "/ju",
+              "/chief_star",
+              "/chief_gate",
+              "/palaces"
+            ],
+            "origins": [
+              {
+                "title": "煙波釣叟歌",
+                "locator": "阴阳二遁、三元与起局歌",
+                "url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+              }
+            ]
+          },
+          {
+            "id": "limits",
+            "title": "解释范围",
+            "text": "以上为所选方法的结构记录。进一步传统断法仍待对照底本和独立案例。"
+          },
+          {
+            "id": "classical",
+            "title": "古籍语义正文",
+            "status": "quoted",
+            "topic": {
+              "status": "research_only",
+              "topic": "travel",
+              "selected": [
+                {
+                  "quote_id": "QM-TRAVEL-01",
+                  "title": "出门与奇门相照",
+                  "paras": [
+                    "更得奇門相照輝，出門百事總欣欣。"
+                  ],
+                  "locator": {
+                    "section": "煙波釣叟歌",
+                    "anchor": "更得奇門相照輝",
+                    "oldid": 1336835
+                  },
+                  "license": "public_domain_classical_text",
+                  "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+                },
+                {
+                  "quote_id": "QM-GATES-01",
+                  "title": "八门歌·开休生",
+                  "paras": [
+                    "八門若遇開休生，諸事逢之總趁情。"
+                  ],
+                  "locator": {
+                    "section": "八门歌",
+                    "anchor": "L104"
+                  },
+                  "license": "public_domain_classical_text",
+                  "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                  "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+                }
+              ],
+              "integrity": "verified",
+              "application": {
+                "gate_seats": [
+                  {
+                    "palace": 2,
+                    "gate": "休门",
+                    "heaven_stem": "壬",
+                    "has_wonder": false,
+                    "facts_path": "/palaces/1"
+                  },
+                  {
+                    "palace": 7,
+                    "gate": "生门",
+                    "heaven_stem": "癸",
+                    "has_wonder": false,
+                    "facts_path": "/palaces/6"
+                  },
+                  {
+                    "palace": 9,
+                    "gate": "开门",
+                    "heaven_stem": "戊",
+                    "has_wonder": false,
+                    "facts_path": "/palaces/8"
+                  }
+                ],
+                "counterevidence_status": "adjacent_palace_conditions_not_evaluated",
+                "destination_direction_status": "missing",
+                "limitation": "只核开休生和天盘奇的候选宫。未提供出行方向，无法选定适用宫，更不能据候选断行程结果。"
+              }
+            },
+            "integrity": "verified",
+            "document": {
+              "edition": "维基文库 oldid 1336835",
+              "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835",
+              "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+              "license": "public_domain_classical_text"
+            },
+            "quotes": [
+              {
+                "quote_id": "QM-JIUGONG-01",
+                "title": "九宫八卦起局",
+                "paras": [
+                  "先須掌上排九宮，縱橫十五圖其中。次將八卦分八節，一氣統三為正宗。"
+                ],
+                "locator": {
+                  "section": "起局诀",
+                  "anchor": "L11-12"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+              },
+              {
+                "quote_id": "QM-DUNYUAN-01",
+                "title": "阴阳二遁与三元",
+                "paras": [
+                  "陰陽二遁分順逆，一氣三元人莫測。五日都來接一元，接氣超神為準則。"
+                ],
+                "locator": {
+                  "section": "遁三元诀",
+                  "anchor": "L13-14"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+              },
+              {
+                "quote_id": "QM-ZHIFU-01",
+                "title": "值符值使",
+                "paras": [
+                  "認取九宮為九星，八門又逐九宮行。九宮逢甲為直符，八門值使自分明。符上之門為直使，十時一易堪憑據。值符常遣加時干，值使順逆遁宮去。"
+                ],
+                "locator": {
+                  "section": "值符值使诀",
+                  "anchor": "L15-18"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+              },
+              {
+                "quote_id": "QM-LIUYI-01",
+                "title": "六仪三奇布法",
+                "paras": [
+                  "六甲元號六儀名，三奇即是乙丙丁。陽遁順儀奇逆布，陰遁逆儀奇順行。"
+                ],
+                "locator": {
+                  "section": "六仪三奇诀",
+                  "anchor": "L21-22"
+                },
+                "license": "public_domain_classical_text",
+                "document_sha256": "702f6311b7b5f19812f4ccf73a5523e877617f807eb6d55cb03f851bd6812d55",
+                "document_url": "https://zh.wikisource.org/w/index.php?oldid=1336835"
+              }
+            ],
+            "note": "引文逐字摘录须带 quote_id 与 locator；示例占例仅作方法示意，不是本卦结论。"
+          },
+          {
+            "id": "verification",
+            "title": "自洽校验",
+            "checks": [],
+            "text": "内置校验全部通过。"
+          },
+          {
+            "id": "interpretation_brief",
+            "title": "解读合同",
+            "allowed_claims": [
+              "结构事实：仅可复述 structure 节 facts_paths 指向的字段与数字。",
+              "语义正文：引用 classical 或 classical.topic.selected 的引文须核对 locator/quote_id/document_sha256。",
+              "主题应用：只使用已命中的正文和对应事实路径；候选爻位不等于完成用神取舍。",
+              "梅花体用/互卦：可引用 body_use 与 mutual 字段及其 quote 对应原文。",
+              "不确定性：insufficient_evidence 与 verification 未覆盖项必须如实说明。"
+            ],
+            "forbidden_claims": [
+              "吉凶、应期、成败等断语（引文中的断例仅作方法示意，不构成本卦结论）。",
+              "把引文示例的占验故事（观梅、牡丹等）当作本卦预测。",
+              "脱离引文凭记忆补写卦辞爻辞或断法。"
+            ],
+            "verification_required": [
+              "复算 moving_flip/mutual_derivation 等内置校验全过",
+              "引用逐条核对 quote_id 与 locator",
+              "交付时附 identity（facts/sources/version）供复核"
+            ],
+            "status": "ready_for_agent_interpretation"
+          }
+        ],
+        "evidence_identity": {
+          "version": "corplay.divination-evidence.v1",
+          "input_sha256": "93bd88db22ae7497c03ba5f335fcef87d564c105dc060a9056567642622e28c4",
+          "facts_sha256": "b5a35c6e898e6872d9dd1e40fe9c6aba966d1b6c6bacbe0b6ac36da8f73b9398",
+          "sources_sha256": "ee9ebdef25580be38008fafd048b29d92f6e1236db25744296610706ca7ffa2e"
+        }
+      }
+    },
+    "text": "研究排盘结果见 structuredContent。"
+  }
+}

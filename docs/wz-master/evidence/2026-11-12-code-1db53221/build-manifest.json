@@ -1,0 +1,45 @@
+{
+  "task": "WZ-MASTER-001",
+  "source_commit": "8ed82bb84eb04aea0657041226e7725ba0a01253",
+  "engine": {
+    "name": "bazi-offline",
+    "displayName": "离线八字引擎",
+    "version": "1.3.6"
+  },
+  "engine_fingerprint": "b9c3ac6125698138d86b04f7af5f30f2f87e4e323dcbd10b92ef3d7cad30bdb9",
+  "node_version": "22.23.5",
+  "platform": "linux",
+  "architecture": "x64",
+  "dependencies": {
+    "runtime_external_packages": [],
+    "vendored": [
+      {
+        "name": "6tail/lunar-javascript",
+        "file": "vendor/lunar.js",
+        "sha256": "9750324bfe1aa63c146f8c72b1143df924466c11c8a5277d7d9225c541a18aaa",
+        "license": "MIT",
+        "license_sha256": "d9210caf1844dcf410095cea464b79800aad30dbd49df092076b9f0ddc015404"
+      }
+    ],
+    "official_sdk_ci_lock_sha256": "301b1380144f45089462b2473addaccb3342b724113b356f0eafaa416f2dd08b",
+    "python_ci_hash_lock_sha256": "68fc9abb78243649089773f83daf3a1e5109181ad993d05851ebe82f42af9186"
+  },
+  "repositories": {
+    "bazi_offline": "8ed82bb84eb04aea0657041226e7725ba0a01253",
+    "knowledge_base": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+    "corpus": "8aa712eefee69d635533bde233618cb8a938cad6",
+    "wenzhen_coordination": "2c6b2ad45754caf22729c3fde5fc933dfb090f5f"
+  },
+  "docker_base": "FROM node:22.23.5-trixie-slim@sha256:68c76cfad89921b927eae28ba21407475e29d0ce450afcdbe70c1532db042b64",
+  "compatibility_fixture": {
+    "case_id": "synthetic-2020-male-001",
+    "fact_digest": "39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c"
+  },
+  "rights": {
+    "own_code": "NOASSERTION-private repository; no public license granted here",
+    "vendored_lunar": "MIT notice retained",
+    "classics_and_modern_transcriptions": "UNVERIFIED_EXTERNAL_REDISTRIBUTION; no public registry/image publication authorized"
+  },
+  "deployment": "BLOCKED_DEPLOY_AUTH",
+  "actual_agent_clients": "NOT_VERIFIED"
+}

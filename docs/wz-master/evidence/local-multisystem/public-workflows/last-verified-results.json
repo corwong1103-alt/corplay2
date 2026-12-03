@@ -1,0 +1,1606 @@
+{
+  "status": "PASS_SCOPED",
+  "mcp_stdio_cli_cases": 10,
+  "registered_agent_client": "NOT_RUN",
+  "knowledge": [
+    {
+      "id": "BZ-RULE-000021",
+      "title": "论生旺活法与五行生克制化",
+      "system": "bazi",
+      "school": "渊海子平",
+      "source_id": "SRC-00004",
+      "review_status": "approved_card",
+      "collection": "bazi_kb",
+      "domain": "",
+      "license": "metadata_only",
+      "source_version": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+      "locator": "pdf:180 pdf:181 pdf:182"
+    }
+  ],
+  "bazi": {
+    "pillars": [
+      {
+        "pos": "year",
+        "gz": "庚子",
+        "gan": "庚",
+        "zhi": "子",
+        "ss": "偏财",
+        "cg": [
+          "癸"
+        ],
+        "cgss": [
+          "正官"
+        ],
+        "changSheng": "胎",
+        "ziZuo": "死",
+        "nayin": "壁上土",
+        "kongWang": "辰巳",
+        "shensha": [
+          "月德贵人",
+          "福星贵人",
+          "德秀贵人",
+          "将星",
+          "飞刃",
+          "空亡"
+        ]
+      },
+      {
+        "pos": "month",
+        "gz": "乙酉",
+        "gan": "乙",
+        "zhi": "酉",
+        "ss": "正印",
+        "cg": [
+          "辛"
+        ],
+        "cgss": [
+          "正财"
+        ],
+        "changSheng": "死",
+        "ziZuo": "绝",
+        "nayin": "泉中水",
+        "kongWang": "午未",
+        "shensha": [
+          "天乙贵人",
+          "太极贵人",
+          "德秀贵人",
+          "月德合",
+          "桃花",
+          "天喜",
+          "披麻"
+        ]
+      },
+      {
+        "pos": "day",
+        "gz": "丙辰",
+        "gan": "丙",
+        "zhi": "辰",
+        "ss": "元男",
+        "cg": [
+          "戊",
+          "乙",
+          "癸"
+        ],
+        "cgss": [
+          "食神",
+          "正印",
+          "正官"
+        ],
+        "changSheng": "冠带",
+        "ziZuo": "冠带",
+        "nayin": "沙中土",
+        "kongWang": "子丑",
+        "shensha": [
+          "国印贵人",
+          "地网",
+          "十灵日",
+          "童子煞",
+          "华盖",
+          "空亡"
+        ]
+      },
+      {
+        "pos": "hour",
+        "gz": "己亥",
+        "gan": "己",
+        "zhi": "亥",
+        "ss": "伤官",
+        "cg": [
+          "壬",
+          "甲"
+        ],
+        "cgss": [
+          "七杀",
+          "偏印"
+        ],
+        "changSheng": "绝",
+        "ziZuo": "胎",
+        "nayin": "平地木",
+        "kongWang": "辰巳",
+        "shensha": [
+          "天乙贵人",
+          "太极贵人",
+          "文昌贵人",
+          "天厨贵人",
+          "天德合",
+          "词馆",
+          "亡神"
+        ]
+      }
+    ],
+    "identity": {
+      "facts_sha256": "4d6a75b3453e056e880d851556ab0deafe6a996316ade1e1dec36726d4115172",
+      "core_fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283",
+      "approved_lock_sha256": "a0d74980aeb286bf75f3a12041dae68499675a880382262d6a4ce75158b739e2",
+      "analysis_sha256": "0ffb6c256fc67c4e7a79061890508fe4c345b685e338f538610598494cbee9c0",
+      "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9",
+      "input_sha256": "163736b8ec148c39d6be32adefe6bdbb46c3f073340206a07207166d79f83cc4",
+      "mode": "strict"
+    },
+    "reasoning": {
+      "id": "yuanhai-stage-counterexample",
+      "school": "渊海子平",
+      "status": "conditional_guidance",
+      "citations": [
+        {
+          "rule_id": "BZ-RULE-000021",
+          "title": "论生旺活法与五行生克制化",
+          "systems": [
+            "渊海子平"
+          ],
+          "source_id": "SRC-00004",
+          "source_sha256": "84918a32fb582e790497e977d18558f1104f1d9a5adcaa1f49cf19734fdffbf6",
+          "pages": [
+            "pdf:180",
+            "pdf:181",
+            "pdf:182"
+          ],
+          "card_blob_sha": "71246d33884f3dab332f00894135f03eb61a502a",
+          "knowledge_commit": "7f380123ae9ab92e002347bfdaca406c07c9d0b9"
+        }
+      ],
+      "facts_paths": [
+        "/facts/pillars/2/gan",
+        "/facts/pillars/3/zhi"
+      ],
+      "observations": [
+        {
+          "path": "/facts/pillars/3/changSheng",
+          "value": "绝"
+        },
+        {
+          "path": "/facts/pillars/3/cg/1",
+          "value": "甲"
+        },
+        {
+          "path": "/facts/pillars/3/cgss/1",
+          "value": "偏印"
+        }
+      ],
+      "checks": [
+        {
+          "id": "source_example",
+          "result": "pass",
+          "reason": "丙日亥时，核对时支十二长生与藏印"
+        },
+        {
+          "id": "overall_strength",
+          "result": "unknown",
+          "reason": "尚未核定全局力量与制化"
+        },
+        {
+          "id": "rescue",
+          "result": "unknown",
+          "reason": "藏印出现尚不足以确认救应"
+        }
+      ],
+      "interpretation": "原文明列亥中藏印作为丙日亥时的反证。此盘可同时定位绝与藏甲偏印，整体旺衰仍需合看全局。"
+    },
+    "report_markdown": "# corplay 中文阅读报告\n\n## 命局概述\n\n公历输入2020-09-10T22:00:00，男命。本盘采用固定东八区，不启用真太阳时。晚子时选项为off：23:00起日柱进次日；时干仍依引擎既定口径。四柱为庚子、乙酉、丙辰、己亥，以日干丙为观察中心。月令为酉。这是干支和十神的计算结果；十神名称不等于现实人格或命运。\n\n## 十神与藏干\n\n年柱为庚子，天干十神为偏财，藏干癸，对应十神正官。\n月柱为乙酉，天干十神为正印，藏干辛，对应十神正财。\n日柱为丙辰，天干十神为元男，藏干戊、乙、癸，对应十神食神、正印、正官。\n时柱为己亥，天干十神为伤官，藏干壬、甲，对应十神七杀、偏印。\n天干为明见、藏干为支内所藏，不能把出现次数直接当作旺衰分数；日柱天干的“元男／元女”是日主标记。\n\n## 命盘结构\n\n月柱酉与日柱辰存在六合配对。只标注结构，不自动合化、不推断现实事件。\n年柱庚与月柱乙存在天干五合配对。只标注结构，不自动合化、不推断现实事件。\n\n## 旺衰与格局\n\n月令酉的主气十神为正财。已批准卡片没有提供完整、无冲突的旺衰与格局可执行条件，不能据此定身旺身弱或成格。旧朱鹊桥三判准及取格顺序可在研究视图核对，仍属未审核候选，不能与沈氏月令取格混算。\n\n## 调候与喜忌\n\n以日干丙、月支酉可以检索旧调候表，但调候用神、扶抑用神和格局用神不是同一概念。当前没有同时满足审核、条件和反证核验的正式取用结论；不将某五行直接标作人生喜忌。研究结果单列，不能作为已经核准的建议。\n\n## 性格\n\n本盘可核对的相关十神落位：日柱地支辰藏戊为食神；时柱天干己为伤官。\n不能从十神落位直接断定人格，应与实际行为经验核对。\n【渊海子平·食神与伤官】盘面见日支戊为食神、时干己为伤官。须核日主强弱及财官印搭配；不能直接认定才华、性格、子女数量或健康。 当前条件链仍有未知项，不形成正式领域结论。\n\n## 父母\n\n本盘可核对的相关十神落位：年柱天干庚为偏财；月柱天干乙为正印；月柱地支酉藏辛为正财；日柱地支辰藏乙为正印；时柱地支亥藏甲为偏印。\n星与宫位须按同一体系核验；现有批准条件不足以判断父母关系或亲属遭遇。\n【渊海子平·印绶】盘面见月干乙为正印、日支乙为正印、时支甲为偏印。须核日主是否需要生扶、月令、财星制印及官星生印；不能直接等同学业或亲属支持。 当前条件链仍有未知项，不形成正式领域结论。\n\n## 兄弟姐妹\n\n本盘可核对的相关十神落位：四柱天干及所列藏干未见这些十神。\n同类十神出现不等于兄弟姐妹数量、性别或助力，现有批准条件不足以判断手足关系。\n\n## 婚恋\n\n本盘可核对的相关十神落位：年柱天干庚为偏财；年柱地支子藏癸为正官；月柱地支酉藏辛为正财；日柱地支辰藏癸为正官；时柱地支亥藏壬为七杀。\n性别和日支已明确，但配偶星、宫位、合冲须按同一流派核验，不能据单星断结婚或离婚。\n\n## 子女\n\n本盘可核对的相关十神落位：日柱地支辰藏戊为食神；时柱天干己为伤官。\n食伤出现与否不能证明子女数量、性别、生育能力或具体生育年份。\n\n## 事业\n\n本盘可核对的相关十神落位：年柱地支子藏癸为正官；月柱天干乙为正印；日柱地支辰藏戊为食神；日柱地支辰藏乙为正印；日柱地支辰藏癸为正官；时柱天干己为伤官；时柱地支亥藏壬为七杀；时柱地支亥藏甲为偏印。\n官杀、印星、食伤只是传统分析入口，尚不足以认定职业、职位、成功或失业。\n【渊海子平·正官】盘面见年支癸为正官、日支癸为正官。须核日主承受力、官星纯杂、伤官与刑冲；只见正官不能推断事业地位。 当前条件链仍有未知项，不形成正式领域结论。\n【渊海子平·七杀】盘面见时支壬为七杀。须核承受力、食神制杀或印绶化杀，以及制化是否过度；只见杀不能断凶。 当前条件链仍有未知项，不形成正式领域结论。\n\n## 财运\n\n本盘可核对的相关十神落位：年柱天干庚为偏财；月柱地支酉藏辛为正财。\n财星落位不能等同收入、资产或投资收益；未核准喜忌前不作财富等级判断。\n【渊海子平·财星】盘面见年干庚为偏财、月支辛为正财。须核日主承受力、比劫、印绶与官杀；财星数量不等于资产，藏而不透也不能说全无。 当前条件链仍有未知项，不形成正式领域结论。\n\n## 健康相关传统解读\n\n本盘日主为丙，传统五行关联不构成医学证据。现有规则没有获准的个体健康推断条件，因此不推断疾病、寿命或器官风险；身体不适应按实际症状就医。\n\n## 大运与流年\n\n参考公历年为2026。以下时刻为引擎计算显示值；节气判断按分钟，起运秒值尚无独立复核。区间左含右不含；同一年跨交运日可涉及两步运，不按整年归为一步。\n十二步大运：\n第1步 丙戌：2029-10-10 12:32:00 起，至 2039-10-10 12:32:00 前；天干十神比肩、地支十神食神。\n第2步 丁亥：2039-10-10 12:32:00 起，至 2049-10-10 12:32:00 前；天干十神劫财、地支十神七杀。\n第3步 戊子：2049-10-10 12:32:00 起，至 2059-10-10 12:32:00 前；天干十神食神、地支十神正官。\n第4步 己丑：2059-10-10 12:32:00 起，至 2069-10-10 12:32:00 前；天干十神伤官、地支十神伤官。\n第5步 庚寅：2069-10-10 12:32:00 起，至 2079-10-10 12:32:00 前；天干十神偏财、地支十神偏印。\n第6步 辛卯：2079-10-10 12:32:00 起，至 2089-10-10 12:32:00 前；天干十神正财、地支十神正印。\n第7步 壬辰：2089-10-10 12:32:00 起，至 2099-10-10 12:32:00 前；天干十神七杀、地支十神食神。\n第8步 癸巳：2099-10-10 12:32:00 起，至 2109-10-10 12:32:00 前；天干十神正官、地支十神比肩。\n第9步 甲午：2109-10-10 12:32:00 起，至 2119-10-10 12:32:00 前；天干十神偏印、地支十神劫财。\n第10步 乙未：2119-10-10 12:32:00 起，至 2129-10-10 12:32:00 前；天干十神正印、地支十神伤官。\n第11步 丙申：2129-10-10 12:32:00 起，至 2139-10-10 12:32:00 前；天干十神比肩、地支十神偏财。\n第12步 丁酉：2139-10-10 12:32:00 起，后续换运界未列；天干十神劫财、地支十神正财。\n逐年：\n2026立春年为丙午：2026-02-04 04:02:08 至 2027-02-04 09:46:18；重叠大运尚未进入所列大运。\n2027立春年为丁未：2027-02-04 09:46:18 至 2028-02-04 15:31:13；重叠大运尚未进入所列大运。\n2028立春年为戊申：2028-02-04 15:31:13 至 2029-02-03 21:20:47；重叠大运尚未进入所列大运。\n2029立春年为己酉：2029-02-03 21:20:47 至 2030-02-04 03:08:28；重叠大运丙戌（2029-10-10 12:32:00至2030-02-04 03:08:28）。\n2030立春年为庚戌：2030-02-04 03:08:28 至 2031-02-04 08:58:19；重叠大运丙戌（2030-02-04 03:08:28至2031-02-04 08:58:19）。\n2031立春年为辛亥：2031-02-04 08:58:19 至 2032-02-04 14:48:59；重叠大运丙戌（2031-02-04 08:58:19至2032-02-04 14:48:59）。\n2032立春年为壬子：2032-02-04 14:48:59 至 2033-02-03 20:41:36；重叠大运丙戌（2032-02-04 14:48:59至2033-02-03 20:41:36）。\n2033立春年为癸丑：2033-02-03 20:41:36 至 2034-02-04 02:41:10；重叠大运丙戌（2033-02-03 20:41:36至2034-02-04 02:41:10）。\n2034立春年为甲寅：2034-02-04 02:41:10 至 2035-02-04 08:31:35；重叠大运丙戌（2034-02-04 02:41:10至2035-02-04 08:31:35）。\n2035立春年为乙卯：2035-02-04 08:31:35 至 2036-02-04 14:19:57；重叠大运丙戌（2035-02-04 08:31:35至2036-02-04 14:19:57）。\n节气表至2100年；跨出表界的立春年不外推。具体干支结构和完整时间记录详见 timeline 分页；这里只陈述计算结构，不能从某年合冲直接推断人生事件。起运秒值仍缺独立复核。\n\n## 实际建议\n\n可先核对出生时刻、性别、真太阳时和晚子时选项；这些会影响命盘。若希望进一步传统研读，应逐条核验旺衰、格局和取用所属流派，再考虑领域推论。当前报告可用于理解盘面和整理问题，不据此作医疗、投资或婚姻决定。\n\n## 重要局限\n\n本报告为确定性离线阅读版：排盘计算不等于人生预测，定义和合冲结构不等于吉凶。适用固定东八区与已列时间选项，历史时区和夏令时不在支持范围；起运秒值与可选附加盘仍保留各自验证状态。旺衰、格局、调候和领域推论证据尚未完整审核，人工传统专业复核尚未进行。"
+  },
+  "comparison": {
+    "api_version": "corplay.compare.research.v1",
+    "bazi": {
+      "year_boundary": "立春",
+      "engine": {
+        "name": "bazi-offline",
+        "version": "1.3.6",
+        "fingerprint": "5d6398cac6a6b578bc7d4eec3159a1f6c7d553d430072048ad3b01fa3b5f6283"
+      },
+      "pillars": [
+        {
+          "gz": "庚子",
+          "ss": "偏财",
+          "cg": [
+            "癸"
+          ]
+        },
+        {
+          "gz": "乙酉",
+          "ss": "正印",
+          "cg": [
+            "辛"
+          ]
+        },
+        {
+          "gz": "丙辰",
+          "ss": "元男",
+          "cg": [
+            "戊",
+            "乙",
+            "癸"
+          ]
+        },
+        {
+          "gz": "己亥",
+          "ss": "伤官",
+          "cg": [
+            "壬",
+            "甲"
+          ]
+        }
+      ],
+      "late_zi": "off"
+    },
+    "ziwei": {
+      "api_version": "corplay.ziwei.research.v1",
+      "engine": {
+        "name": "iztro",
+        "version": "2.6.5"
+      },
+      "scope": "research_chart",
+      "traditional_review": "NOT_RUN",
+      "conventions": {
+        "algorithm": "default",
+        "yearDivide": "normal",
+        "horoscopeDivide": "normal",
+        "ageDivide": "normal",
+        "dayDivide": "forward",
+        "chart": "heaven",
+        "time_input": "traditional_time_index",
+        "reference_time_index": 6
+      },
+      "rule_checks": [
+        {
+          "rule_id": "ZW-QS-P0001",
+          "system": "ziwei",
+          "school": "紫微斗數全書所载格例",
+          "review_status": "candidate",
+          "applicability": "fail",
+          "checks": [
+            {
+              "id": "ziwei_tianfu_in_soul",
+              "group": "required_conditions",
+              "fact": "two_stars_in_soul",
+              "observed": false,
+              "result": "fail",
+              "paths": [
+                "/chart/palaces/7/majorStars"
+              ]
+            },
+            {
+              "id": "soul_in_yin_or_shen",
+              "group": "required_conditions",
+              "fact": "soul_branch",
+              "observed": "酉",
+              "result": "fail",
+              "paths": [
+                "/chart/earthlyBranchOfSoulPalace"
+              ]
+            },
+            {
+              "id": "jia_birth_year",
+              "group": "required_conditions",
+              "fact": "year_stem",
+              "observed": "庚",
+              "result": "fail",
+              "paths": [
+                "/chart/rawDates/chineseDate/yearly/0"
+              ]
+            },
+            {
+              "id": "affliction_exclusion",
+              "group": "required_conditions",
+              "fact": "affliction_excluded",
+              "result": "unknown",
+              "paths": []
+            }
+          ],
+          "source": {
+            "source_id": "ZW-QS-WIKISOURCE-2268626",
+            "version": "Wikisource oldid 2268626",
+            "title": "紫微斗數全書",
+            "locator": "卷三・論諸星同垣各司所宜分別富貴貧賤夭壽",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+            "license_status": "bibliographic_reference_only"
+          },
+          "limitations": [
+            "当前底本和煞曜排除范围仍待校勘。",
+            "未做独立紫微专业判断。"
+          ]
+        }
+      ],
+      "timing": {
+        "decadal": {
+          "index": 7,
+          "name": "大限",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "palaceNames": [
+            "仆役",
+            "迁移",
+            "疾厄",
+            "财帛",
+            "子女",
+            "夫妻",
+            "兄弟",
+            "命宫",
+            "父母",
+            "福德",
+            "田宅",
+            "官禄"
+          ],
+          "mutagen": [
+            "天机",
+            "天梁",
+            "紫微",
+            "太阴"
+          ],
+          "stars": [
+            [
+              {
+                "name": "运陀",
+                "type": "tough",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运禄",
+                "type": "lucun",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运羊",
+                "type": "tough",
+                "scope": "decadal"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "运昌",
+                "type": "soft",
+                "scope": "decadal"
+              },
+              {
+                "name": "运鸾",
+                "type": "flower",
+                "scope": "decadal"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "运钺",
+                "type": "soft",
+                "scope": "decadal"
+              },
+              {
+                "name": "运曲",
+                "type": "soft",
+                "scope": "decadal"
+              }
+            ],
+            [],
+            [],
+            [
+              {
+                "name": "运马",
+                "type": "tianma",
+                "scope": "decadal"
+              }
+            ],
+            [
+              {
+                "name": "运魁",
+                "type": "soft",
+                "scope": "decadal"
+              },
+              {
+                "name": "运喜",
+                "type": "flower",
+                "scope": "decadal"
+              }
+            ],
+            []
+          ]
+        },
+        "yearly": {
+          "index": 4,
+          "name": "流年",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "午",
+          "palaceNames": [
+            "财帛",
+            "子女",
+            "夫妻",
+            "兄弟",
+            "命宫",
+            "父母",
+            "福德",
+            "田宅",
+            "官禄",
+            "仆役",
+            "迁移",
+            "疾厄"
+          ],
+          "mutagen": [
+            "天同",
+            "天机",
+            "文昌",
+            "廉贞"
+          ],
+          "stars": [
+            [],
+            [
+              {
+                "name": "流喜",
+                "type": "flower",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "年解",
+                "type": "helper",
+                "scope": "yearly"
+              },
+              {
+                "name": "流陀",
+                "type": "tough",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流禄",
+                "type": "lucun",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流曲",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流羊",
+                "type": "tough",
+                "scope": "yearly"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "流昌",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流马",
+                "type": "tianma",
+                "scope": "yearly"
+              }
+            ],
+            [
+              {
+                "name": "流钺",
+                "type": "soft",
+                "scope": "yearly"
+              },
+              {
+                "name": "流鸾",
+                "type": "flower",
+                "scope": "yearly"
+              }
+            ],
+            [],
+            [
+              {
+                "name": "流魁",
+                "type": "soft",
+                "scope": "yearly"
+              }
+            ],
+            [],
+            []
+          ],
+          "yearlyDecStar": {
+            "suiqian12": [
+              "白虎",
+              "天德",
+              "吊客",
+              "病符",
+              "岁建",
+              "晦气",
+              "丧门",
+              "贯索",
+              "官符",
+              "小耗",
+              "大耗",
+              "龙德"
+            ],
+            "jiangqian12": [
+              "指背",
+              "咸池",
+              "月煞",
+              "亡神",
+              "将星",
+              "攀鞍",
+              "岁驿",
+              "息神",
+              "华盖",
+              "劫煞",
+              "灾煞",
+              "天煞"
+            ]
+          }
+        }
+      },
+      "soul_trine_and_opposition": [
+        "酉",
+        "丑",
+        "卯",
+        "巳"
+      ],
+      "facts": {
+        "gender": "男",
+        "solarDate": "2020-09-10",
+        "lunarDate": "二〇二〇年七月廿三",
+        "chineseDate": "庚子 甲申 丙辰 己亥",
+        "rawDates": {
+          "lunarDate": {
+            "lunarYear": 2020,
+            "lunarMonth": 7,
+            "lunarDay": 23,
+            "isLeap": false
+          },
+          "chineseDate": {
+            "yearly": [
+              "庚",
+              "子"
+            ],
+            "monthly": [
+              "甲",
+              "申"
+            ],
+            "daily": [
+              "丙",
+              "辰"
+            ],
+            "hourly": [
+              "己",
+              "亥"
+            ]
+          }
+        },
+        "time": "亥时",
+        "timeRange": "21:00~23:00",
+        "sign": "处女座",
+        "zodiac": "鼠",
+        "earthlyBranchOfBodyPalace": "未",
+        "earthlyBranchOfSoulPalace": "酉",
+        "soul": "文曲",
+        "body": "火星",
+        "fiveElementsClass": "水二局",
+        "copyright": "copyright © 2023-2026 iztro (https://github.com/SylarLong/iztro)"
+      },
+      "palaces": [
+        {
+          "index": 0,
+          "name": "仆役",
+          "earthlyBranch": "寅",
+          "heavenlyStem": "戊"
+        },
+        {
+          "index": 1,
+          "name": "迁移",
+          "earthlyBranch": "卯",
+          "heavenlyStem": "己"
+        },
+        {
+          "index": 2,
+          "name": "疾厄",
+          "earthlyBranch": "辰",
+          "heavenlyStem": "庚"
+        },
+        {
+          "index": 3,
+          "name": "财帛",
+          "earthlyBranch": "巳",
+          "heavenlyStem": "辛"
+        },
+        {
+          "index": 4,
+          "name": "子女",
+          "earthlyBranch": "午",
+          "heavenlyStem": "壬"
+        },
+        {
+          "index": 5,
+          "name": "夫妻",
+          "earthlyBranch": "未",
+          "heavenlyStem": "癸"
+        },
+        {
+          "index": 6,
+          "name": "兄弟",
+          "earthlyBranch": "申",
+          "heavenlyStem": "甲"
+        },
+        {
+          "index": 7,
+          "name": "命宫",
+          "earthlyBranch": "酉",
+          "heavenlyStem": "乙"
+        },
+        {
+          "index": 8,
+          "name": "父母",
+          "earthlyBranch": "戌",
+          "heavenlyStem": "丙"
+        },
+        {
+          "index": 9,
+          "name": "福德",
+          "earthlyBranch": "亥",
+          "heavenlyStem": "丁"
+        },
+        {
+          "index": 10,
+          "name": "田宅",
+          "earthlyBranch": "子",
+          "heavenlyStem": "戊"
+        },
+        {
+          "index": 11,
+          "name": "官禄",
+          "earthlyBranch": "丑",
+          "heavenlyStem": "己"
+        }
+      ],
+      "palace": null,
+      "year_boundary": "农历年界"
+    },
+    "comparison": {
+      "status": "insufficient_evidence",
+      "domains": [
+        {
+          "domain": "命局结构",
+          "status": "insufficient_evidence"
+        },
+        {
+          "domain": "运限",
+          "status": "insufficient_evidence"
+        }
+      ],
+      "scientific_prediction": false
+    }
+  },
+  "ziwei": {
+    "api_version": "corplay.ziwei.research.v1",
+    "engine": {
+      "name": "iztro",
+      "version": "2.6.5"
+    },
+    "scope": "research_chart",
+    "traditional_review": "NOT_RUN",
+    "conventions": {
+      "algorithm": "default",
+      "yearDivide": "normal",
+      "horoscopeDivide": "normal",
+      "ageDivide": "normal",
+      "dayDivide": "forward",
+      "chart": "heaven",
+      "time_input": "traditional_time_index",
+      "reference_time_index": 6
+    },
+    "rule_checks": [
+      {
+        "rule_id": "ZW-QS-P0001",
+        "system": "ziwei",
+        "school": "紫微斗數全書所载格例",
+        "review_status": "candidate",
+        "applicability": "unknown",
+        "checks": [
+          {
+            "id": "ziwei_tianfu_in_soul",
+            "group": "required_conditions",
+            "fact": "two_stars_in_soul",
+            "observed": true,
+            "result": "pass",
+            "paths": [
+              "/chart/palaces/6/majorStars"
+            ]
+          },
+          {
+            "id": "soul_in_yin_or_shen",
+            "group": "required_conditions",
+            "fact": "soul_branch",
+            "observed": "申",
+            "result": "pass",
+            "paths": [
+              "/chart/earthlyBranchOfSoulPalace"
+            ]
+          },
+          {
+            "id": "jia_birth_year",
+            "group": "required_conditions",
+            "fact": "year_stem",
+            "observed": "甲",
+            "result": "pass",
+            "paths": [
+              "/chart/rawDates/chineseDate/yearly/0"
+            ]
+          },
+          {
+            "id": "affliction_exclusion",
+            "group": "required_conditions",
+            "fact": "affliction_excluded",
+            "result": "unknown",
+            "paths": []
+          }
+        ],
+        "source": {
+          "source_id": "ZW-QS-WIKISOURCE-2268626",
+          "version": "Wikisource oldid 2268626",
+          "title": "紫微斗數全書",
+          "locator": "卷三・論諸星同垣各司所宜分別富貴貧賤夭壽",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=2268626",
+          "license_status": "bibliographic_reference_only"
+        },
+        "limitations": [
+          "当前底本和煞曜排除范围仍待校勘。",
+          "未做独立紫微专业判断。"
+        ]
+      }
+    ],
+    "timing": {
+      "decadal": {
+        "index": 1,
+        "name": "童限",
+        "heavenlyStem": "丁",
+        "earthlyBranch": "卯",
+        "palaceNames": [
+          "兄弟",
+          "命宫",
+          "父母",
+          "福德",
+          "田宅",
+          "官禄",
+          "仆役",
+          "迁移",
+          "疾厄",
+          "财帛",
+          "子女",
+          "夫妻"
+        ],
+        "mutagen": [
+          "太阴",
+          "天同",
+          "天机",
+          "巨门"
+        ],
+        "stars": [
+          [],
+          [],
+          [],
+          [
+            {
+              "name": "运曲",
+              "type": "soft",
+              "scope": "decadal"
+            },
+            {
+              "name": "运陀",
+              "type": "tough",
+              "scope": "decadal"
+            },
+            {
+              "name": "运马",
+              "type": "tianma",
+              "scope": "decadal"
+            }
+          ],
+          [
+            {
+              "name": "运禄",
+              "type": "lucun",
+              "scope": "decadal"
+            },
+            {
+              "name": "运喜",
+              "type": "flower",
+              "scope": "decadal"
+            }
+          ],
+          [
+            {
+              "name": "运羊",
+              "type": "tough",
+              "scope": "decadal"
+            }
+          ],
+          [],
+          [
+            {
+              "name": "运钺",
+              "type": "soft",
+              "scope": "decadal"
+            },
+            {
+              "name": "运昌",
+              "type": "soft",
+              "scope": "decadal"
+            }
+          ],
+          [],
+          [
+            {
+              "name": "运魁",
+              "type": "soft",
+              "scope": "decadal"
+            }
+          ],
+          [
+            {
+              "name": "运鸾",
+              "type": "flower",
+              "scope": "decadal"
+            }
+          ],
+          []
+        ]
+      },
+      "yearly": {
+        "index": 4,
+        "name": "流年",
+        "heavenlyStem": "丙",
+        "earthlyBranch": "午",
+        "palaceNames": [
+          "财帛",
+          "子女",
+          "夫妻",
+          "兄弟",
+          "命宫",
+          "父母",
+          "福德",
+          "田宅",
+          "官禄",
+          "仆役",
+          "迁移",
+          "疾厄"
+        ],
+        "mutagen": [
+          "天同",
+          "天机",
+          "文昌",
+          "廉贞"
+        ],
+        "stars": [
+          [],
+          [
+            {
+              "name": "流喜",
+              "type": "flower",
+              "scope": "yearly"
+            }
+          ],
+          [
+            {
+              "name": "年解",
+              "type": "helper",
+              "scope": "yearly"
+            },
+            {
+              "name": "流陀",
+              "type": "tough",
+              "scope": "yearly"
+            }
+          ],
+          [
+            {
+              "name": "流禄",
+              "type": "lucun",
+              "scope": "yearly"
+            }
+          ],
+          [
+            {
+              "name": "流曲",
+              "type": "soft",
+              "scope": "yearly"
+            },
+            {
+              "name": "流羊",
+              "type": "tough",
+              "scope": "yearly"
+            }
+          ],
+          [],
+          [
+            {
+              "name": "流昌",
+              "type": "soft",
+              "scope": "yearly"
+            },
+            {
+              "name": "流马",
+              "type": "tianma",
+              "scope": "yearly"
+            }
+          ],
+          [
+            {
+              "name": "流钺",
+              "type": "soft",
+              "scope": "yearly"
+            },
+            {
+              "name": "流鸾",
+              "type": "flower",
+              "scope": "yearly"
+            }
+          ],
+          [],
+          [
+            {
+              "name": "流魁",
+              "type": "soft",
+              "scope": "yearly"
+            }
+          ],
+          [],
+          []
+        ],
+        "yearlyDecStar": {
+          "suiqian12": [
+            "白虎",
+            "天德",
+            "吊客",
+            "病符",
+            "岁建",
+            "晦气",
+            "丧门",
+            "贯索",
+            "官符",
+            "小耗",
+            "大耗",
+            "龙德"
+          ],
+          "jiangqian12": [
+            "指背",
+            "咸池",
+            "月煞",
+            "亡神",
+            "将星",
+            "攀鞍",
+            "岁驿",
+            "息神",
+            "华盖",
+            "劫煞",
+            "灾煞",
+            "天煞"
+          ]
+        }
+      }
+    },
+    "soul_trine_and_opposition": [
+      "申",
+      "子",
+      "寅",
+      "辰"
+    ],
+    "facts": {
+      "gender": "男",
+      "solarDate": "2024-06-04",
+      "lunarDate": "二〇二四年四月廿八",
+      "chineseDate": "甲辰 己巳 己亥 癸酉",
+      "rawDates": {
+        "lunarDate": {
+          "lunarYear": 2024,
+          "lunarMonth": 4,
+          "lunarDay": 28,
+          "isLeap": false
+        },
+        "chineseDate": {
+          "yearly": [
+            "甲",
+            "辰"
+          ],
+          "monthly": [
+            "己",
+            "巳"
+          ],
+          "daily": [
+            "己",
+            "亥"
+          ],
+          "hourly": [
+            "癸",
+            "酉"
+          ]
+        }
+      },
+      "time": "酉时",
+      "timeRange": "17:00~19:00",
+      "sign": "双子座",
+      "zodiac": "龙",
+      "earthlyBranchOfBodyPalace": "寅",
+      "earthlyBranchOfSoulPalace": "申",
+      "soul": "廉贞",
+      "body": "文昌",
+      "fiveElementsClass": "金四局",
+      "copyright": "copyright © 2023-2026 iztro (https://github.com/SylarLong/iztro)"
+    },
+    "palaces": [
+      {
+        "index": 0,
+        "name": "迁移",
+        "earthlyBranch": "寅",
+        "heavenlyStem": "丙"
+      },
+      {
+        "index": 1,
+        "name": "疾厄",
+        "earthlyBranch": "卯",
+        "heavenlyStem": "丁"
+      },
+      {
+        "index": 2,
+        "name": "财帛",
+        "earthlyBranch": "辰",
+        "heavenlyStem": "戊"
+      },
+      {
+        "index": 3,
+        "name": "子女",
+        "earthlyBranch": "巳",
+        "heavenlyStem": "己"
+      },
+      {
+        "index": 4,
+        "name": "夫妻",
+        "earthlyBranch": "午",
+        "heavenlyStem": "庚"
+      },
+      {
+        "index": 5,
+        "name": "兄弟",
+        "earthlyBranch": "未",
+        "heavenlyStem": "辛"
+      },
+      {
+        "index": 6,
+        "name": "命宫",
+        "earthlyBranch": "申",
+        "heavenlyStem": "壬"
+      },
+      {
+        "index": 7,
+        "name": "父母",
+        "earthlyBranch": "酉",
+        "heavenlyStem": "癸"
+      },
+      {
+        "index": 8,
+        "name": "福德",
+        "earthlyBranch": "戌",
+        "heavenlyStem": "甲"
+      },
+      {
+        "index": 9,
+        "name": "田宅",
+        "earthlyBranch": "亥",
+        "heavenlyStem": "乙"
+      },
+      {
+        "index": 10,
+        "name": "官禄",
+        "earthlyBranch": "子",
+        "heavenlyStem": "丙"
+      },
+      {
+        "index": 11,
+        "name": "仆役",
+        "earthlyBranch": "丑",
+        "heavenlyStem": "丁"
+      }
+    ],
+    "palace": null
+  },
+  "divination": [
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "yijing",
+        "method": "hexagram_number",
+        "sequence": 64
+      },
+      "original": {
+        "name": "火水未济",
+        "sequence": 64,
+        "upper": "离",
+        "lower": "坎",
+        "lines": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "changed": null,
+      "moving_positions": [],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence"
+    },
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "liuyao",
+        "method": "supplied_lines",
+        "lines": [
+          9,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "day_stem": "甲"
+      },
+      "original": {
+        "name": "乾为天",
+        "sequence": 1,
+        "upper": "乾",
+        "lower": "乾",
+        "lines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "changed": {
+        "name": "天风姤",
+        "sequence": 44,
+        "upper": "乾",
+        "lower": "巽",
+        "lines": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "moving_positions": [
+        1
+      ],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "palace": {
+        "name": "乾",
+        "stage": "本宫卦",
+        "element": "金",
+        "shi": 6,
+        "ying": 3
+      },
+      "lines": [
+        {
+          "position": 1,
+          "supplied_value": 9,
+          "original": {
+            "ganzhi": "甲子",
+            "element": "水",
+            "relative": "子孙"
+          },
+          "changed": {
+            "ganzhi": "辛丑",
+            "element": "土",
+            "relative": "父母"
+          },
+          "six_spirit": "青龙"
+        },
+        {
+          "position": 2,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "甲寅",
+            "element": "木",
+            "relative": "妻财"
+          },
+          "changed": null,
+          "six_spirit": "朱雀"
+        },
+        {
+          "position": 3,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "甲辰",
+            "element": "土",
+            "relative": "父母"
+          },
+          "changed": null,
+          "six_spirit": "勾陈"
+        },
+        {
+          "position": 4,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "壬午",
+            "element": "火",
+            "relative": "官鬼"
+          },
+          "changed": null,
+          "six_spirit": "螣蛇"
+        },
+        {
+          "position": 5,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "壬申",
+            "element": "金",
+            "relative": "兄弟"
+          },
+          "changed": null,
+          "six_spirit": "白虎"
+        },
+        {
+          "position": 6,
+          "supplied_value": 7,
+          "original": {
+            "ganzhi": "壬戌",
+            "element": "土",
+            "relative": "父母"
+          },
+          "changed": null,
+          "six_spirit": "玄武"
+        }
+      ]
+    },
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "meihua",
+        "method": "object_count",
+        "count": 8,
+        "hour_number": 4
+      },
+      "original": {
+        "name": "地雷复",
+        "sequence": 24,
+        "upper": "坤",
+        "lower": "震",
+        "lines": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "changed": {
+        "name": "山雷颐",
+        "sequence": 27,
+        "upper": "艮",
+        "lower": "震",
+        "lines": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "moving_positions": [
+        6
+      ],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend",
+        "https://zh.wikisource.org/wiki/梅花易數/卷一#物數占例"
+      ],
+      "interpretation_status": "insufficient_evidence"
+    },
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "qimen",
+        "method": "chaibu_rotating",
+        "cast_datetime": "2024-05-21T12:00:00",
+        "jieqi_source": "lunar-js"
+      },
+      "conventions": {
+        "timezone_offset_minutes": 480,
+        "day_boundary": "23:00",
+        "term_precision": "minute",
+        "center_lodge": 2
+      },
+      "term": {
+        "name": "小满",
+        "at": "2024-05-20 20:59:31"
+      },
+      "futou": "甲申",
+      "yuan": "中元",
+      "ju": 2,
+      "dun": "阳遁",
+      "day_ganzhi": "乙酉",
+      "hour_ganzhi": "壬午",
+      "xunshou": "甲戌",
+      "chief_star": {
+        "name": "天冲",
+        "palace": 6
+      },
+      "chief_gate": {
+        "name": "伤门",
+        "palace": 2
+      },
+      "palaces": [
+        {
+          "index": 1,
+          "name": "坎一宫",
+          "earth_stem": "乙",
+          "heaven_stem": "庚",
+          "star": "天辅",
+          "lodged_star": null,
+          "gate": "死门",
+          "deity": "螣蛇"
+        },
+        {
+          "index": 2,
+          "name": "坤二宫",
+          "earth_stem": "戊",
+          "heaven_stem": "乙",
+          "star": "天蓬",
+          "lodged_star": null,
+          "gate": "伤门",
+          "deity": "九地"
+        },
+        {
+          "index": 3,
+          "name": "震三宫",
+          "earth_stem": "己",
+          "heaven_stem": "戊",
+          "star": "天芮",
+          "lodged_star": "天禽",
+          "gate": "开门",
+          "deity": "六合"
+        },
+        {
+          "index": 4,
+          "name": "巽四宫",
+          "earth_stem": "庚",
+          "heaven_stem": "癸",
+          "star": "天柱",
+          "lodged_star": null,
+          "gate": "休门",
+          "deity": "白虎"
+        },
+        {
+          "index": 5,
+          "name": "中五宫",
+          "earth_stem": "辛",
+          "heaven_stem": "辛",
+          "star": "天禽",
+          "lodged_star": null,
+          "gate": null,
+          "deity": null
+        },
+        {
+          "index": 6,
+          "name": "乾六宫",
+          "earth_stem": "壬",
+          "heaven_stem": "己",
+          "star": "天冲",
+          "lodged_star": null,
+          "gate": "景门",
+          "deity": "值符"
+        },
+        {
+          "index": 7,
+          "name": "兑七宫",
+          "earth_stem": "癸",
+          "heaven_stem": "丁",
+          "star": "天任",
+          "lodged_star": null,
+          "gate": "杜门",
+          "deity": "九天"
+        },
+        {
+          "index": 8,
+          "name": "艮八宫",
+          "earth_stem": "丁",
+          "heaven_stem": "丙",
+          "star": "天英",
+          "lodged_star": null,
+          "gate": "惊门",
+          "deity": "太阴"
+        },
+        {
+          "index": 9,
+          "name": "离九宫",
+          "earth_stem": "丙",
+          "heaven_stem": "壬",
+          "star": "天心",
+          "lodged_star": null,
+          "gate": "生门",
+          "deity": "玄武"
+        }
+      ],
+      "sources": [
+        "https://github.com/qilaidev/metaphysics-engine/tree/0536f4e12ea8dbc3f81263e7f5d9170109789e84/backend"
+      ],
+      "interpretation_status": "insufficient_evidence"
+    },
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "daliuren",
+        "method": "supplied_calendar",
+        "month_general": "亥",
+        "day_ganzhi": "甲子",
+        "hour_branch": "卯"
+      },
+      "sources": [
+        "https://zh.wikisource.org/wiki/六壬指南/1",
+        "https://zh.wikisource.org/wiki/六壬大全/1"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "plates": [
+        {
+          "earth": "子",
+          "heaven": "申"
+        },
+        {
+          "earth": "丑",
+          "heaven": "酉"
+        },
+        {
+          "earth": "寅",
+          "heaven": "戌"
+        },
+        {
+          "earth": "卯",
+          "heaven": "亥"
+        },
+        {
+          "earth": "辰",
+          "heaven": "子"
+        },
+        {
+          "earth": "巳",
+          "heaven": "丑"
+        },
+        {
+          "earth": "午",
+          "heaven": "寅"
+        },
+        {
+          "earth": "未",
+          "heaven": "卯"
+        },
+        {
+          "earth": "申",
+          "heaven": "辰"
+        },
+        {
+          "earth": "酉",
+          "heaven": "巳"
+        },
+        {
+          "earth": "戌",
+          "heaven": "午"
+        },
+        {
+          "earth": "亥",
+          "heaven": "未"
+        }
+      ],
+      "lessons": [
+        {
+          "role": "干阳",
+          "lower": "甲",
+          "upper": "戌",
+          "lower_element": "木",
+          "lower_controls_upper": true,
+          "upper_controls_lower": false
+        },
+        {
+          "role": "干阴",
+          "lower": "戌",
+          "upper": "午",
+          "lower_element": "土",
+          "lower_controls_upper": false,
+          "upper_controls_lower": false
+        },
+        {
+          "role": "支阳",
+          "lower": "子",
+          "upper": "申",
+          "lower_element": "水",
+          "lower_controls_upper": false,
+          "upper_controls_lower": false
+        },
+        {
+          "role": "支阴",
+          "lower": "申",
+          "upper": "辰",
+          "lower_element": "金",
+          "lower_controls_upper": false,
+          "upper_controls_lower": false
+        }
+      ],
+      "transmissions": {
+        "status": "computed",
+        "selection": "unique_lower_control",
+        "branches": [
+          "戌",
+          "午",
+          "寅"
+        ]
+      }
+    },
+    {
+      "api_version": "corplay.divination.research.v1",
+      "scope": "research_calculation",
+      "input": {
+        "system": "xiaoliuren",
+        "method": "yuxia_month_day_hour",
+        "lunar_month": 3,
+        "lunar_day": 5,
+        "hour_branch": "辰"
+      },
+      "sources": [
+        "https://zh.wikisource.org/wiki/玉匣記#雜占篇　李淳風六壬時課"
+      ],
+      "interpretation_status": "insufficient_evidence",
+      "steps": [
+        {
+          "by": "month",
+          "index": 3,
+          "position": "速喜"
+        },
+        {
+          "by": "day",
+          "index": 5,
+          "position": "大安"
+        },
+        {
+          "by": "hour",
+          "index": 5,
+          "position": "小吉"
+        }
+      ]
+    }
+  ]
+}

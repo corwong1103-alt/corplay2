@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "version": "classic-recall-holdout3-v1",
+  "date": "2026-12-02",
+  "kind": "holdout3_frozen_unrun",
+  "frozen_n": 15,
+  "note": "第三批独立 holdout：仅标注冻结，未运行、未据此调参；用于后续路由改造后的一次性验证。单标注者、无盲审。",
+  "labeling": "single_labeler_no_blind_review",
+  "primary_k": 10,
+  "threshold": 0.95
+ },
+ "queries": [
+  {
+   "id": "Q01",
+   "system": "bazi",
+   "question": "正印是什么意思？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "正印",
+   "gold_ids": [
+    "yuanhai#326"
+   ],
+   "reason": "夫印綬者生我之谓也"
+  },
+  {
+   "id": "Q02",
+   "system": "bazi",
+   "question": "偏官偏印怎么讲？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "偏印",
+   "gold_ids": [
+    "yuanhai#286"
+   ],
+   "reason": "偏官偏印最难明"
+  },
+  {
+   "id": "Q03",
+   "system": "bazi",
+   "question": "伤官在十神里怎么分？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "分之阴阳",
+   "gold_ids": [
+    "yuanhai#49"
+   ],
+   "reason": "十神分阴阳"
+  },
+  {
+   "id": "Q04",
+   "system": "bazi",
+   "question": "阳刃桃花同时出现怎么看？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "渊海子平"
+   ],
+   "expected_topic": "桃花",
+   "gold_ids": [
+    "yuanhai#82"
+   ],
+   "reason": "阳刃桃花"
+  },
+  {
+   "id": "Q05",
+   "system": "bazi",
+   "question": "五行从哪里来？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "五行大义"
+   ],
+   "expected_topic": "五行",
+   "gold_ids": [
+    "wuxing-dayi#4"
+   ],
+   "reason": "五行者造化之根源"
+  },
+  {
+   "id": "Q06",
+   "system": "daliuren",
+   "question": "六壬最重什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "六壬大全"
+   ],
+   "expected_topic": "天乙",
+   "gold_ids": [
+    "liuren-daquan#5"
+   ],
+   "reason": "六壬所重莫过于天乙贵神"
+  },
+  {
+   "id": "Q07",
+   "system": "qimen",
+   "question": "奇门最重什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "奇门宝鉴御定"
+   ],
+   "expected_topic": "格局",
+   "gold_ids": [
+    "qimen-baojian#32"
+   ],
+   "reason": "奇门最重格局"
+  },
+  {
+   "id": "Q08",
+   "system": "liuyao",
+   "question": "六爻占六亲病怎么取用神？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "增删卜易"
+   ],
+   "expected_topic": "六亲",
+   "gold_ids": [
+    "zengshan#14"
+   ],
+   "reason": "占三党六亲诸人之病"
+  },
+  {
+   "id": "Q09",
+   "system": "meihua",
+   "question": "梅花体用是什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "梅花易数"
+   ],
+   "expected_topic": "体用",
+   "gold_ids": [
+    "meihua#539"
+   ],
+   "reason": "体用即动静之说"
+  },
+  {
+   "id": "Q10",
+   "system": "meihua",
+   "question": "梅花变卦怎么看？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "梅花易数"
+   ],
+   "expected_topic": "变卦",
+   "gold_ids": [
+    "meihua#551"
+   ],
+   "reason": "体用云者"
+  },
+  {
+   "id": "Q11",
+   "system": "bazi",
+   "question": "滴天髓讲理气进退是什么意思？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "滴天髓阐微"
+   ],
+   "expected_topic": "理气",
+   "gold_ids": [
+    "ditiansui#90"
+   ],
+   "reason": "必当审明理气之进退"
+  },
+  {
+   "id": "Q12",
+   "system": "bazi",
+   "question": "干支里的人元是什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "滴天髓阐微"
+   ],
+   "expected_topic": "人元",
+   "gold_ids": [
+    "ditiansui#67"
+   ],
+   "reason": "支中所藏为人元"
+  },
+  {
+   "id": "Q13",
+   "system": "bazi",
+   "question": "辛金生正月调候用什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "穷通宝鉴"
+   ],
+   "expected_topic": "正月辛金",
+   "gold_ids": [
+    "qiongtong#论辛生寅月"
+   ],
+   "reason": "正月辛金"
+  },
+  {
+   "id": "Q14",
+   "system": "bazi",
+   "question": "三命通会里的贵人怎么讲？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "三命通会"
+   ],
+   "expected_topic": "贵人",
+   "gold_ids": [
+    "sanming#141"
+   ],
+   "reason": "贵人相关段落"
+  },
+  {
+   "id": "Q15",
+   "system": "liuyao",
+   "question": "六爻子孙持世代表什么？",
+   "pillars": [
+    "甲辰",
+    "癸酉",
+    "甲午",
+    "辛未"
+   ],
+   "expected_books": [
+    "增删卜易"
+   ],
+   "expected_topic": "子孙",
+   "gold_ids": [
+    "zengshan#4"
+   ],
+   "reason": "子孙持世"
+  }
+ ]
+}
