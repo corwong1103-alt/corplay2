@@ -34,8 +34,8 @@ const include = [
   'web/server.mjs', 'web/index.html', 'web/style.css', 'web/app.js',
   ...['cast.mjs','reference-data.mjs','cli.mjs','input.schema.json','README.md','LICENSE-METAPHYSICS-ENGINE.txt']
     .map(file => 'systems/yijing/' + file),
-  ...['cast.mjs','reference-data.mjs','LICENSE-METAPHYSICS-ENGINE.txt','README.md'].map(file => 'systems/qimen/' + file),
-  'systems/liuren/cast.mjs','systems/liuren/README.md', 'gateway/ziwei-research.mjs', 'gateway/compare-domains.mjs', 'gateway/classical-links.mjs', 'knowledge/rules.mjs', 'knowledge/rule.schema.json',
+  ...['cast.mjs','reference-data.mjs','LICENSE-METAPHYSICS-ENGINE.txt','README.md','input.schema.json'].map(file => 'systems/qimen/' + file),
+  'systems/liuren/cast.mjs','systems/liuren/README.md','systems/liuren/input.schema.json', 'gateway/ziwei-research.mjs', 'gateway/compare-domains.mjs', 'gateway/classical-links.mjs', 'knowledge/rules.mjs', 'knowledge/rule.schema.json',
   'data/quotes/meihua-juan1.json', 'data/quotes/meihua-juan2.json', 'data/quotes/yuanhai-officer.json', 'data/quotes/geju-conditions.json', 'data/quotes/zengshan-yongshen.json', 'data/quotes/daliuren-zhinan1.json',
   'data/quotes/zhouyi.json', 'data/quotes/qimen-song.json', 'data/quotes/yuxia-liuke.json', 'data/quotes/ziwei-verses.json',
   ...['ziwei.mjs','oracle.mjs','ziwei-book-tables.json','patterns.mjs','rules.json','volume-one.mjs','volume-one.json','cli.mjs','input.schema.json','package.json','package-lock.json','README.md']

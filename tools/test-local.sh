@@ -3,12 +3,30 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 expected_node=v22.23.5
-if [ "$(node --version)" != "$expected_node" ]; then
-  printf 'Package reproduction requires Node %s on PATH.\n' "$expected_node" >&2
+strict=0
+case "${1:-}" in
+  '') ;;
+  --strict) strict=1; shift ;;
+  *) printf 'Usage: bash tools/test-local.sh [--strict]\n' >&2; exit 2 ;;
+esac
+if [ "$#" -ne 0 ]; then
+  printf 'Usage: bash tools/test-local.sh [--strict]\n' >&2
   exit 2
 fi
+case "${CI:-}" in
+  ''|0|false) ;;
+  *) strict=1 ;;
+esac
+actual_node=$(node --version)
+if [ "$actual_node" != "$expected_node" ]; then
+  if [ "$strict" -eq 1 ] || [[ "$actual_node" != v22.* ]]; then
+    printf 'Node %s required, found %s.\n' "$expected_node" "$actual_node" >&2
+    exit 2
+  fi
+  printf 'Warning: running development checks on %s. Reproduction and strict checks require %s.\n' "$actual_node" "$expected_node" >&2
+fi
 
-printf 'Local checks on %s %s with Node %s\n' "$(uname -s)" "$(uname -m)" "$expected_node"
+printf 'Local checks on %s %s with Node %s\n' "$(uname -s)" "$(uname -m)" "$actual_node"
 git rev-parse HEAD
 bash tools/ci.sh
 node tools/accept.js

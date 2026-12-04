@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Qimen chaibu rotating casting input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "system",
+    "method",
+    "cast_datetime",
+    "jieqi_source"
+  ],
+  "properties": {
+    "system": {
+      "const": "qimen"
+    },
+    "method": {
+      "const": "chaibu_rotating"
+    },
+    "cast_datetime": {
+      "type": "string",
+      "minLength": 19,
+      "maxLength": 19,
+      "pattern": "^(?:(?:19(?:0[1-9]|[1-9][0-9])|20[0-9]{2})-(?:(?:01|03|05|07|08|10|12)-(?:0[1-9]|[12][0-9]|3[01])|(?:04|06|09|11)-(?:0[1-9]|[12][0-9]|30)|02-(?:0[1-9]|1[0-9]|2[0-8]))|(?:2000|(?:19|20)(?:0[48]|[2468][048]|[13579][26]))-02-29)T(?:[01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]$",
+      "description": "UTC+08 civil time, 1901–2099 inclusive, with seconds."
+    },
+    "jieqi_source": {
+      "enum": [
+        "lunar-js",
+        "wz"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "maxLength": 500
+    }
+  }
+}

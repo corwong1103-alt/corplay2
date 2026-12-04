@@ -6,3 +6,8 @@
 - 小六壬 `{"system":"xiaoliuren","method":"yuxia_month_day_hour","lunar_month":3,"lunar_day":5,"hour_branch":"辰"}`。按月、日、时保留三个实际取位，不在此入口换算农历或处理闰月变例。卷中测试例得速喜、大安、小吉。[玉匣记](https://zh.wikisource.org/wiki/玉匣記)
 
 输出为传统算式的结果。当前只采用所列口径，未作独立专业审查或现实应验推断。
+
+## 模块入口
+
+`cast.mjs` 导出 `castLiuren(input)`，两种输入分别由 [input.schema.json](input.schema.json) 定义。
+大六壬使用 `system: "daliuren"` 与 `method: "supplied_calendar"`，实算字段为月将、日干支和时支。小六壬使用 `system: "xiaoliuren"` 与 `method: "yuxia_month_day_hour"`，实算字段为农历月、日与时支。可选的 `cast_datetime` 和 `question` 随请求传递。输入错误使用 `E_DIVINATION_INPUT`。CLI 与 MCP 共用 `corplay_divination` 分发入口。
