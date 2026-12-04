@@ -4,7 +4,8 @@
 
 - 更新时间：2026-12-04 14:04:21 +0800
 - 分支：`feat/corplay-final-delivery`
-- 最新实测提交 SHA：`6f351476e90845440b6e20391f78e0d16caca2ac`。汇报回填进入同一阶段提交，发布提交 SHA 以 Git 历史为准。
+- 最新实现提交 SHA：`fb7f6f317aca417ab96267d7579f3f2e816da4f4`。
+- 最新实测提交 SHA：`6f351476e90845440b6e20391f78e0d16caca2ac`。实测提交与实现提交之间只有汇报和交接文档差异。
 - Phase 1 **DONE** · Phase 2 **DONE** · Phase 3 **DONE** · Phase 4 **DONE**
 
 ## 2. 分阶段改动明细
@@ -43,16 +44,13 @@
 | --- | --- | ---: | --- |
 | 1 | `node --test gateway/reading-knowledge.test.mjs gateway/reading-retrieval.test.mjs gateway/mcp-stdio.test.mjs knowledge/search.test.mjs` | 0 | 14 通过，0 失败，0 跳过 |
 | 1 | `bash tools/test-local.sh`（干净候选，Node 22.23.5） | 0 | 工程 7/7，固定验收 12/12，显式 TAP 批次 55 通过、0 失败、0 跳过，其余脚本均退出 0 |
-
 | 2 | `node --test gateway/worker-pool.test.mjs gateway/oauth.test.mjs gateway/server.test.mjs gateway/metrics.test.mjs gateway/tls.test.mjs gateway/protocol-negative.test.mjs web/server.test.mjs gateway/evidence-pack.test.mjs`（临时自签 TLS 测试证书） | 0 | 16 通过，0 失败，0 跳过 |
 | 2 | `bash tools/test-local.sh`（干净候选，Node 22.23.5） | 0 | 工程 7/7，固定验收 12/12，显式 TAP 批次 62 通过、0 失败、0 跳过，其余脚本均退出 0 |
-
 | 3 | `node --test systems/qimen/cast.test.mjs systems/liuren/cast.test.mjs gateway/divination-chain.test.mjs` | 0 | 8 通过，0 失败，0 跳过 |
 | 3 | `uv run --with jsonschema python -`（Draft 2020-12 校验、调用实际 cast 对照） | 0 | 135 输入探针通过，0 失败，0 跳过。覆盖奇门日期边界、六壬字段、全部 120 种干支组合 |
 | 3 | `bash -n tools/test-local.sh` 与临时 Node 版本探针调用 `bash tools/test-local.sh [--strict]` | 0 | 4 探针通过，0 失败，0 跳过。模拟版本用于验证分支行为 |
 | 3 | `ruby -ryaml -e '…'`（读取 CI 配置并断言两个事件均含开发分支） | 0 | push 和 pull_request 两项通过 |
 | 3 | `bash tools/test-local.sh`（干净候选，Node 22.23.5） | 0 | 工程 7/7，固定验收 12/12，显式 TAP 批次 62 通过、0 失败、0 跳过，其余脚本均退出 0 |
-
 | 4 | `node --check src/index.js` 与 `node --check gateway/product.mjs` | 0 | 2 项语法检查通过 |
 | 4 | `node --test gateway/paipan.test.mjs gateway/mcp-stdio.test.mjs tools/corplay-rename.test.mjs tools/corplay-coexist.test.mjs` | 0 | 3 个测试文件执行通过，1 个旧版共存文件自行报告 SKIP，0 失败 |
 | 4 | 临时目录 `npm install --prefix <temp> --no-audit --no-fund --ignore-scripts typescript@5.9.3`，通过 `node -e` 运行严格 TypeScript 调用方探针 | 0 | 正常调用与 5 处预期类型错误均核对通过，探针未纳入仓库 |
