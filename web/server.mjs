@@ -1,8 +1,8 @@
 import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
-import { callTool, toolDefinitions, productCapabilities } from '../gateway/product.mjs';
-import { exportEvidencePack, verifyEvidencePack } from '../gateway/reading-export.mjs';
+import { toolDefinitions, productCapabilities } from '../gateway/product.mjs';
+import { createWorkerPool } from '../gateway/worker-pool.mjs';
 import { errorEnvelope } from '../gateway/product-errors.mjs';
 
 const BODY_LIMIT = 65_536;
@@ -28,7 +28,7 @@ function json(response, code, data) {
   reply(response, code, 'application/json', JSON.stringify(data));
 }
 
-export async function startWeb(port = 0) {
+export async function startWeb(port = 0, {timeoutMs=5000,maxWorkers=4,workerUrl} = {}) {
   if (!Number.isInteger(port) || port < 0 || port > 65_535) throw new Error('端口须为 0 至 65535 的整数。');
   const token = randomBytes(32).toString('hex');
   const index = readFileSync(new URL('./index.html', import.meta.url), 'utf8').replace('SESSION_TOKEN', token);
@@ -38,6 +38,7 @@ export async function startWeb(port = 0) {
   const capabilities = productCapabilities(definitions);
   const allowed = new Set(definitions.map(({name}) => name));
   let active = 0;
+  const pool = createWorkerPool({timeoutMs,maxWorkers,workerUrl});
   const server = createServer({requestTimeout:10_000, headersTimeout:5_000}, async (request, response) => {
     const host = '127.0.0.1:' + server.address().port;
     if (request.headers.host !== host) return json(response, 403, {error:'主机校验失败'});
@@ -58,7 +59,7 @@ export async function startWeb(port = 0) {
       response.setHeader('connection','close');
       return json(response, 413, {error:'请求过大'});
     }
-    if (active >= 4) return json(response, 429, {error:'请求过多'});
+    if (active >= maxWorkers) return json(response, 429, {error:'请求过多'});
     active++;
     try {
       const chunks = [];
@@ -75,18 +76,26 @@ export async function startWeb(port = 0) {
       try { input = JSON.parse(Buffer.concat(chunks).toString('utf8')); }
       catch { return json(response, 400, {error:'JSON 格式无效'}); }
       if (request.url === '/api/capabilities') return json(response, 200, capabilities);
-      if (request.url === '/api/evidence/verify') return json(response, 200, verifyEvidencePack(input));
       try {
-        if (request.url === '/api/evidence/export') return json(response, 200, exportEvidencePack(input));
-        if (!allowed.has(input?.tool)) return json(response, 400, {error:'工具不可用'});
-        return json(response, 200, callTool(input.tool, input.args));
-      } catch (error) { return json(response, 400, errorEnvelope(error)); }
+        let result;
+        if (request.url === '/api/evidence/verify') result = await pool.run(null,input,'verify');
+        else if (request.url === '/api/evidence/export') result = await pool.run(null,input,'export');
+        else {
+          if (!allowed.has(input?.tool)) return json(response,400,{error:'工具不可用'});
+          result = await pool.run(input.tool,input.args,'product');
+        }
+        return result.ok ? json(response,200,result.value) : json(response,400,result.error);
+      } catch (error) {
+        const status = {E_TIMEOUT:408,E_BUSY:429,E_INTERNAL:500}[error.code]??400;
+        return json(response,status,errorEnvelope(error));
+      }
     } catch {
       if (!response.headersSent && !response.destroyed) json(response, 400, {error:'请求读取失败'});
     } finally {
       active--;
     }
   });
+  server.once('close',()=>{void pool.close();});
   server.setTimeout(10_000, socket => socket.destroy());
   await new Promise((resolve,reject) => {
     server.once('error',reject);

@@ -4,7 +4,8 @@
 import http from 'node:http';
 import https from 'node:https';
 import { readFileSync } from 'node:fs';
-import { Worker } from 'node:worker_threads';
+import { createWorkerPool } from './worker-pool.mjs';
+import { createRateLimiter } from './rate-limiter.mjs';
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { toolDefinitions } from './service.mjs';
@@ -22,11 +23,12 @@ export function createGateway({tokens,oauth=null,origins=[],rateLimit=60,rateWin
  if(!Array.isArray(tokens)||!tokens.length||tokens.length>64||tokens.some(t=>!object(t)||typeof t.token!=='string'||t.token.length<32||t.token.length>512||!Array.isArray(t.scopes)||new Set(t.scopes).size!==t.scopes.length||t.scopes.some(s=>!toolDefinitions().some(d=>d.name===s)))||new Set(tokens.map(t=>t?.token)).size!==tokens.length
  ||!Array.isArray(origins)||origins.some(o=>!validOrigin(o))||!bounded(rateLimit,10000)||!bounded(rateWindowMs,3600000)||!bounded(maxBody,1048576)||!bounded(timeoutMs,60000)||!bounded(maxWorkers,32)) throw Error('E_CONFIG');
  if(oauth!==null && (typeof oauth.lookup!=='function'||typeof oauth.metadata!=='function'||typeof oauth.token!=='function')) throw Error('E_CONFIG');
- const auth=tokens.map(t=>({hash:digest(t.token),scopes:t.scopes,count:0,reset:0}));
+ const auth=tokens.map(t=>({hash:digest(t.token),scopes:t.scopes}));
  const issuerOrigin=oauth?oauth.origin:null;
  const allowedOrigins=new Set([...origins,...(issuerOrigin?[issuerOrigin]:[])]);
  const metrics={requests:0,responses:{},elapsed_ms_total:0};
- const workers=new Set();
+ const pool=createWorkerPool({maxWorkers,timeoutMs});
+ const limitPrincipal=createRateLimiter({limit:rateLimit,windowMs:rateWindowMs});
  const version=fingerprint();
  if(expectedFingerprint&&expectedFingerprint!==version) throw Error('E_VERSION_MISMATCH');
  function send(res,status,data,extra={}) {
@@ -47,26 +49,11 @@ export function createGateway({tokens,oauth=null,origins=[],rateLimit=60,rateWin
     req.once('error',()=>{clearTimeout(timer);reject(Object.assign(new Error(),{code:'E_INVALID_REQUEST'}));});
    });
  }
- function run(name,args) {
-   if(workers.size>=maxWorkers) return Promise.reject(Object.assign(new Error(),{code:'E_BUSY'}));
-   return new Promise((resolve,reject)=>{
-    const worker=new Worker(new URL('./worker.mjs',import.meta.url),{workerData:{name,args},resourceLimits:{maxOldGenerationSizeMb:128}});
-    workers.add(worker);
-    let settled=false;
-    const timer=setTimeout(()=>finish(null,Object.assign(new Error(),{code:'E_TIMEOUT'})),timeoutMs);
-    function finish(value,error) {
-     if(settled)return;settled=true;clearTimeout(timer);workers.delete(worker);void worker.terminate();
-     if(error)reject(error);else resolve(value);
-    }
-    worker.once('message',m=>finish(m));
-    worker.once('error',()=>finish(null,Object.assign(new Error(),{code:'E_INTERNAL'})));
-    worker.once('exit',()=>{if(!settled)finish(null,Object.assign(new Error(),{code:'E_INTERNAL'}));});
-   });
- }
  const makeServer=tls?handler=>https.createServer(tls,handler):handler=>http.createServer(handler);
  const server=makeServer(async(req,res)=>{
   metrics.requests++;const started=performance.now();
   res.once('finish',()=>{const status=String(res.statusCode);metrics.responses[status]=(metrics.responses[status]||0)+1;metrics.elapsed_ms_total+=Math.max(0,performance.now()-started);});
+  let retryAfterMs=0;
   try {
    const url=new URL(req.url,'http://placeholder');
    const path=url.pathname;
@@ -124,20 +111,20 @@ export function createGateway({tokens,oauth=null,origins=[],rateLimit=60,rateWin
    if(typeof raw==='string'&&raw.startsWith('Bearer ')&&raw.length<=520) {
      const hash=digest(raw.slice(7));
      const found=auth.find(t=>timingSafeEqual(hash,t.hash));
-     if(found) principal={scopes:found.scopes,kind:'static',state:found};
-     else if(oauth) principal=oauth.lookup(raw.slice(7));
+     if(found) principal={scopes:found.scopes,key:'static:'+found.hash.toString('hex')};
+     else if(oauth) {
+       const account=oauth.lookup(raw.slice(7));
+       if(account) principal={scopes:account.scopes,key:'oauth:'+(account.id??hash.toString('hex'))};
+     }
    }
    if(!principal) {
      const extra=oauth?{'WWW-Authenticate':`Bearer resource_metadata="${oauth.origin}/.well-known/oauth-protected-resource"`}:{};
      return send(res,401,errorEnvelope({code:'E_UNAUTHORIZED'}),extra);
    }
-   if(principal.kind==='static') {
-     const p=principal.state;const now=Date.now();
-     if(now>=p.reset){p.count=0;p.reset=now+rateWindowMs;}
-     if(++p.count>rateLimit) raise('E_RATE_LIMIT');
-   }
+   retryAfterMs=limitPrincipal(principal.key);
+   if(retryAfterMs) raise('E_RATE_LIMIT');
    if(req.method==='GET'&&path==='/healthz') return send(res,200,{status:'ok',fingerprint:version,protocol:PROTOCOL,oauth:Boolean(oauth)});
-   if(req.method==='GET'&&path==='/metrics')return send(res,200,{...metrics,active_workers:workers.size,retention:'process-memory-only',oauth:oauth?oauth.size():null});
+   if(req.method==='GET'&&path==='/metrics')return send(res,200,{...metrics,active_workers:pool.active,retention:'process-memory-only',oauth:oauth?oauth.size():null});
    if(req.method!=='POST') return send(res,405,errorEnvelope({code:'E_NOT_SUPPORTED'}),{Allow:'POST'});
    if(path==='/mcp') {
      if(req.headers['content-type']?.split(';')[0].trim()!=='application/json') return send(res,415,errorEnvelope({code:'E_SCHEMA'}));
@@ -166,7 +153,7 @@ export function createGateway({tokens,oauth=null,origins=[],rateLimit=60,rateWin
      if(body.method==='tools/call') {
       if(!object(body.params)||typeof body.params.name!=='string'||!body.params.name||(body.params.arguments!==undefined&&!object(body.params.arguments)))return invalidParams();
       if(!principal.scopes.includes(body.params?.name)) return reply({isError:true,content:[{type:'text',text:JSON.stringify(errorEnvelope({code:'E_FORBIDDEN'}))}]});
-      let result;try{result=await run(body.params.name,body.params.arguments);}catch(e){result={ok:false,error:errorEnvelope(e)};}
+      let result;try{result=await pool.run(body.params.name,body.params.arguments);}catch(e){result={ok:false,error:errorEnvelope(e)};}
       const value=result.ok?result.value:result.error;
       return reply({isError:!result.ok,content:[{type:'text',text:JSON.stringify(value)}],...(result.ok?{structuredContent:value}:{})});
      }
@@ -181,15 +168,15 @@ export function createGateway({tokens,oauth=null,origins=[],rateLimit=60,rateWin
    let body;try{body=JSON.parse(await readRaw(req,maxBody));}catch(e){if(e.code)throw e;raise('E_INVALID_JSON');}
    const expected=req.headers['x-wenzhen-fingerprint'];
    if(expected&&expected!==version) raise('E_VERSION_MISMATCH');
-   const result=await run(name,body);
+   const result=await pool.run(name,body);
    return send(res,result.ok?200:422,result.ok?result.value:result.error);
   }catch(e){
    const status={E_UNAUTHORIZED:401,E_FORBIDDEN:403,E_RATE_LIMIT:429,E_BODY_TOO_LARGE:413,E_TIMEOUT:408,E_NOT_FOUND:404,E_VERSION_MISMATCH:409,E_BUSY:503}[e.code]||400;
-   if(!res.headersSent)send(res,status,errorEnvelope(e),e.code==='E_RATE_LIMIT'?{'Retry-After':String(Math.ceil(rateWindowMs/1000))}:{});
+   if(!res.headersSent)send(res,status,errorEnvelope(e),e.code==='E_RATE_LIMIT'?{'Retry-After':String(Math.ceil(retryAfterMs/1000))}:{});
   }
  });
  server.requestTimeout=timeoutMs+1000;server.headersTimeout=timeoutMs;server.maxHeadersCount=30;
- server.on('close',()=>{for(const w of workers)void w.terminate();});
+ server.on('close',()=>{void pool.close();});
  return server;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){

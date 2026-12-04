@@ -16,7 +16,7 @@ const REDIRECT = 'https://chatgpt.com/connector_platform_oauth_redirect';
 const { createOAuth } = await import('./oauth.mjs');
 const oauth = createOAuth({ publicUrl: PUBLIC, ownerSecret: SECRET, redirectAllow: ['https://chatgpt.com/'] });
 const staticTokens = [{ token: 'x'.repeat(40), scopes: ['wenzhen_paipan'] }];
-const server = createGateway({ tokens: staticTokens, oauth });
+const server = createGateway({ tokens: staticTokens, oauth, rateLimit:3 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const base = 'http://127.0.0.1:' + server.address().port;
 const form = (o) => new URLSearchParams(o).toString();
@@ -101,6 +101,11 @@ const refRes = await fetch(base + '/oauth/token', { method: 'POST', headers: { '
 assert.equal(refRes.status, 200);
 const rotated = await refRes.json();
 assert.ok(rotated.access_token);
+const limited = await fetch(base+'/healthz',{headers:{authorization:'Bearer '+rotated.access_token}});
+assert.equal(limited.status,429);
+assert.equal((await limited.json()).error.code,'E_RATE_LIMIT');
+assert.ok(Number(limited.headers.get('retry-after'))>0);
+assert.equal((await fetch(base+'/healthz',{headers:{authorization:'Bearer '+staticTokens[0].token}})).status,200);
 const reuse = await fetch(base + '/oauth/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: form({ grant_type: 'refresh_token', refresh_token: tokens.refresh_token }) });
 assert.equal(reuse.status, 400);
 

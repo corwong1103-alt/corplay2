@@ -30,6 +30,7 @@ const include = [
   'vendor/lunar.js', 'vendor/lunar.js.LICENSE',
   'skill/corplay/SKILL.md', 'gateway/divination-research.mjs', 'gateway/knowledge-research.mjs', 'gateway/classic-search.mjs', 'gateway/decision-brief.mjs', 'knowledge/search.mjs', 'knowledge/intake.mjs', 'knowledge/public-segments.jsonl',
   'docs/knowledge/MIGRATION-INVENTORY.jsonl',
+  'gateway/worker-pool.mjs', 'gateway/worker.mjs',
   'web/server.mjs', 'web/index.html', 'web/style.css', 'web/app.js',
   ...['cast.mjs','reference-data.mjs','cli.mjs','input.schema.json','README.md','LICENSE-METAPHYSICS-ENGINE.txt']
     .map(file => 'systems/yijing/' + file),

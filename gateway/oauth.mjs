@@ -171,24 +171,24 @@ export function createOAuth({ ownerSecret, publicUrl, redirectAllow = [], access
       if (b64url(sha256(verifier)) !== stored.challenge) return { ok: false, error: 'invalid_grant' };
       stored.used = true;
       codes.delete(code);
-      return { ok: true, value: issue(stored.scope) };
+      return { ok: true, value: issue(stored.scope,stored.clientId) };
     }
     if (grant === 'refresh_token') {
       const supplied = body.get('refresh_token');
       const stored = refresh.get(supplied);
       if (!stored || stored.exp <= now()) return { ok: false, error: 'invalid_grant' };
       refresh.delete(supplied);
-      return { ok: true, value: issue(stored.scope) };
+      return { ok: true, value: issue(stored.scope,stored.clientId) };
     }
     return { ok: false, error: 'unsupported_grant_type' };
   }
 
-  function issue(scope) {
+  function issue(scope,clientId) {
     const t = now();
     const at = rand(32);
     const rt = rand(32);
-    access.set(at, { exp: t + accessTtlMs, scope, scopes: OAUTH_SCOPES });
-    refresh.set(rt, { exp: t + refreshTtlMs, scope });
+    access.set(at, { exp: t + accessTtlMs, scope, clientId, scopes: OAUTH_SCOPES });
+    refresh.set(rt, { exp: t + refreshTtlMs, scope, clientId });
     return {
       access_token: at,
       token_type: 'Bearer',
@@ -203,7 +203,7 @@ export function createOAuth({ ownerSecret, publicUrl, redirectAllow = [], access
     if (typeof token !== 'string' || token.length < 20) return null;
     const t = access.get(token);
     if (!t || t.exp <= now()) return null;
-    return { scopes: t.scopes, kind: 'oauth' };
+    return { scopes: t.scopes, kind: 'oauth', id: t.clientId };
   }
 
   return {

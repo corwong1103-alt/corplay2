@@ -58,3 +58,32 @@ test('report evidence transfer uses the same verifier as the CLI', async t => {
   pack.records.pop();
   assert.equal((await (await post('/api/evidence/verify',{request,pack})).json()).valid,false);
 });
+
+test('a timed-out or crashed worker leaves the loopback server responsive', async t => {
+  const {url,server} = await startWeb(0,{
+    timeoutMs:300,maxWorkers:1,
+    workerUrl:new URL('../gateway/fixtures/pool-worker.mjs',import.meta.url),
+  });
+  t.after(()=>new Promise(resolve=>server.close(resolve)));
+  const token = (await (await fetch(url)).text()).match(/name="corplay-session" content="([a-f0-9]{64})"/)[1];
+  const run = operation=>fetch(url+'/api/tool',{
+    method:'POST',
+    headers:{origin:url,'content-type':'application/json','x-corplay-session':token},
+    body:JSON.stringify({tool:'corplay_paipan',args:{operation}}),
+  });
+  const warm = await run('fast');
+  assert.equal(warm.status,200);
+  const first = await warm.json();
+  const slow = run('slow');
+  assert.equal((await fetch(url+'/style.css')).status,200);
+  const timeout = await slow;
+  assert.equal(timeout.status,408);
+  assert.equal((await timeout.json()).error.code,'E_TIMEOUT');
+  const recovered = await run('fast');
+  assert.equal(recovered.status,200);
+  assert.notEqual(await recovered.json(),first);
+  const crash = await run('crash');
+  assert.equal(crash.status,500);
+  assert.equal((await crash.json()).error.code,'E_INTERNAL');
+  assert.equal((await run('fast')).status,200);
+});

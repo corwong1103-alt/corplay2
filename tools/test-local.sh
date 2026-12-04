@@ -29,7 +29,7 @@ node tools/duplicate-adjudication.test.mjs
 node tools/same-source-dossier.test.mjs
 node --test knowledge/rules.test.mjs knowledge/search.test.mjs knowledge/intake.test.mjs systems/yijing/cast.test.mjs systems/qimen/cast.test.mjs systems/liuren/cast.test.mjs
 node gateway/schools.test.mjs
-node --test web/server.test.mjs gateway/evidence-pack.test.mjs
+node --test gateway/worker-pool.test.mjs gateway/server.test.mjs gateway/oauth.test.mjs gateway/metrics.test.mjs gateway/protocol-negative.test.mjs web/server.test.mjs gateway/evidence-pack.test.mjs
 node tools/run-public-multisystem.mjs > /dev/null
 printf 'Public synthetic CLI and MCP multisystem workflow PASS.\n'
 (cd systems/ziwei && npm test)
