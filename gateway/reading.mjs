@@ -6,7 +6,7 @@ import {normalizePaipanRequest,paipan} from './paipan.mjs';
 import {callTool as legacyCall} from './service.mjs';
 import {scopedGeju,domainConditions,shenSupportReasoning,liangSeasonalReasoning,yuanhaiReasoning,strengthSeasonal,changShengMonth,rootsPeersObservation,zhengGuanPattern,qiShaPattern,caiShiPattern,sealMonthResearch,tiaohouLookup,integratedBazi,xijiConditional,zhuqiaoStrength,zhuqiaoTimeline,gejuConditionRecord,qiyunCaliber,suiyunBinglin,deLingCandidates,deDiCandidates,deShiCandidates,zhiHuaCandidates,shangGuanPatternCandidates,yinShouCandidates} from './reading-conditions.mjs';
 import {timingRecords} from './reading-timeline.mjs';
-import {knowledgeRecords} from './reading-knowledge.mjs';
+import {knowledgeRecords,researchSectionEvidence} from './reading-knowledge.mjs';
 import {lookupReadingKnowledge} from './reading-retrieval.mjs';
 import {searchClassics} from './classic-search.mjs';
 import {decisionBrief} from './decision-brief.mjs';
@@ -146,6 +146,25 @@ function model(request,mode,knowledgeScope,view,question){
   const legacy=cast({...normalizePaipanRequest(request),caliber:'zhuqiao'});
   if(JSON.stringify(legacy.pillars)!==JSON.stringify(p))bad('E_RESEARCH_FACT_MISMATCH');
   if(knowledgeScope!==undefined) knowledge=knowledgeRecords(legacy.reading?.brief,knowledgeScope);
+  if(['sections','claims','evidence_pack'].includes(view)){
+   const evidence=researchSectionEvidence(chart,legacy.reading?.brief,question,retrieval.question_scope);
+   const target=sections.find(section=>section.id===evidence.section);
+   target.research_evidence={status:evidence.status,citations:evidence.citations};
+   if(!evidence.citations.length){
+    target.text+='\n研究证据缺口（'+evidence.status+'）：当前问题及流派下未取得可引用的研究材料。';
+   }
+   for(const citation of evidence.citations){
+    const id='research-source-'+citation.id;
+    const locator=typeof citation.locator==='string' ? citation.locator : 'PDF '+citation.locator.pdf_page+'，判据第 '+citation.locator.line+' 行';
+    const excerpt=citation.excerpt+(citation.excerpt_truncated ? '…' : '');
+    const text='研究候选 '+citation.id+'《'+citation.source+'》（'+locator+'）：「'+excerpt+'」。'
+     +(citation.relevance==='natal_candidate' ? '本命检索已匹配候选，仍需复核行内条件与反例。' : '词法或盘面定位命中，适用条件与反例待复核。');
+    target.text+='\n'+text;
+    target.claim_ids.push(id);
+    claims.push({id,kind:'research_only',domain:target.id,text,facts:['pillars'],
+     conditions:[{name:'applicability_and_counterevidence',result:'pending_review'}],citations:[citation]});
+   }
+  }
   for(const [name,result] of Object.entries(legacy.reading||{}))research.push({id:'legacy-'+name,status:'research_only',school:name==='tiaohou'?'穷通宝鉴':name==='strength'?'朱鹊桥':'legacy_mixed_unreviewed',warning:'未经现行规则卡审核；仅供条件、原始出处和缺口研究，不进入正式结论。',result});
  }
  return {chart,claims:[...claims,...reviews],sections,timeline,research,audit,knowledge,reasoning,observations,retrieval,question};

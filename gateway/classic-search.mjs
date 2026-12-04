@@ -374,6 +374,7 @@ export function searchClassics({ question = '', chart = {}, system = null, bookI
   }
   return picked.map((h) => ({
     book: h.book,
+    source_id: h.book_id,
     id: h.id,
     locator: h.locator,
     chapter: h.chapter,

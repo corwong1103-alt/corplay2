@@ -190,14 +190,14 @@ function invalid() {
 
 export function searchKnowledge(input, {indexPath} = {}) {
   if (!input||typeof input!=='object'||Array.isArray(input)||
-      Object.keys(input).some(key=>![...filters,'term','limit','offset','index_version'].includes(key))) throw invalid();
+      Object.keys(input).some(key=>![...filters,'id','term','limit','offset','index_version'].includes(key))) throw invalid();
   const { term='', limit=10, offset=0, index_version:expectedVersion } = input;
   if ((expectedVersion!==undefined && (typeof expectedVersion!=='string'||!/^[a-f0-9]{64}$/.test(expectedVersion))) ||
       typeof term!=='string'||term.length>120||term.includes('\0')||
       !Number.isInteger(limit)||limit<1||limit>20||!Number.isInteger(offset)||offset<0||offset>100_000) throw invalid();
   const predicates=[];
   const bindings=[];
-  for (const key of filters) {
+  for (const key of [...filters,'id']) {
     if (!Object.hasOwn(input,key)) continue;
     if (typeof input[key]!=='string'||!input[key]||input[key].length>120) throw invalid();
     predicates.push(key+'=?');

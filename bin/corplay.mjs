@@ -4,7 +4,7 @@
 //   corplay paipan   [--in req.json] [--pretty]
 //   corplay analyze  [--in req.json] [--pretty]
 //   corplay report   [--in req.json] [--pretty]
-//   corplay evidence [--in req.json] [--pretty]
+//   corplay evidence [--in req.json | --term WORD | --topic TOPIC | --question TEXT | --body-id ID] [--pretty]
 //   corplay --version
 // 输入也可以直接走 stdin（管道）。成功输出 JSON 到 stdout；失败输出错误 JSON 并以 1 退出。
 import { readFileSync } from 'node:fs';
@@ -67,7 +67,19 @@ function runTool() {
   let input = '';
   const file = opt('in');
   try {
-    input = file ? readFileSync(file, 'utf8') : readFileSync(0, 'utf8');
+    const evidenceFlags = {term:'term',topic:'topic',question:'question','body-id':'body_id'};
+    const supplied = Object.keys(evidenceFlags).filter(flag=>cmd==='evidence' && argv.includes('--'+flag));
+    if (supplied.length) {
+      const [flag] = supplied;
+      if (supplied.length!==1 || argv.includes('--in') || !opt(flag) ||
+          argv.filter(arg=>arg==='--'+flag).length!==1) {
+        process.stdout.write(JSON.stringify(errorEnvelope({code:'E_SCHEMA'}))+'\n');
+        process.exit(1);
+      }
+      input = JSON.stringify({[evidenceFlags[flag]]:opt(flag)});
+    } else {
+      input = file ? readFileSync(file, 'utf8') : readFileSync(0, 'utf8');
+    }
   } catch (e) {
     process.stdout.write(JSON.stringify(errorEnvelope({ code: 'E_INPUT_READ' })) + '\n');
     process.exit(1);

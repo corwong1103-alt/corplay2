@@ -42,3 +42,40 @@ assert.deepEqual(JSON.parse(execFileSync(process.execPath, [cli, 'analyze'], {
   encoding: 'utf8',
 })), first);
 console.log('Knowledge paging: matched candidates and source lines preserved; scope and research opt-in PASS');
+
+function chapter(mode, question, section) {
+  const args = { ...request, question, analysis_mode: mode, delivery: { view: 'sections', section } };
+  const fragments = [];
+  do {
+    const result = callTool('corplay_analyze', args);
+    fragments.push(...result.items);
+    if (result.pagination.complete) break;
+    args.delivery.cursor = result.pagination.next_cursor;
+  } while (true);
+  return JSON.parse(fragments.map(item => item.data).join(''));
+}
+
+const strict = chapter('strict', '调候用神', 'useful');
+const research = chapter('research', '调候用神', 'useful');
+assert.notEqual(research.text, strict.text);
+assert.equal(strict.research_evidence, undefined);
+assert.equal(research.research_evidence.status, 'hit');
+for (const citation of research.research_evidence.citations) {
+  assert.ok(citation.source_id && citation.id && citation.locator);
+  assert.ok(research.text.includes(citation.id));
+}
+assert.equal(chapter('research', 'zzzzzzzzz', 'limitations').research_evidence.status, 'no_match');
+
+for (const query of [{ term: '正官' }, { topic: '正官' }, { question: '如何理解正官？' }]) {
+  const result = callTool('corplay_evidence', query);
+  assert.equal(result.status, 'ok');
+  assert.ok(result.items.some(item => item.source_id && item.locator && item.source_version));
+}
+const hit = callTool('corplay_evidence', { term: '正官', collection: 'zhuqiao_legacy' }).items[0];
+const body = callTool('corplay_evidence', { body_id: hit.id });
+assert.equal(body.status, 'ok');
+assert.equal(body.item.id, hit.id);
+assert.ok(body.body.key === hit.id && body.item.locator);
+assert.deepEqual(JSON.parse(execFileSync(process.execPath, [cli, 'evidence', '--body-id', hit.id], {
+  encoding: 'utf8',
+})), body);

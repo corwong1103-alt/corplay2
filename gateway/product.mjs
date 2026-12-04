@@ -5,7 +5,7 @@ const readingOutput=JSON.parse(readFileSync(new URL('./reading-response.schema.j
 import {readingCall} from './reading.mjs';
 import {ziweiResearchAvailable,ziweiResearchDefinition,ziweiResearchCall,compareResearchDefinition,compareResearchCall} from './ziwei-research.mjs';
 import {divinationResearchEnabled,divinationResearchDefinition,divinationResearchCall} from './divination-research.mjs';
-import {knowledgeResearchEnabled,knowledgeResearchDefinition,knowledgeResearchCall} from './knowledge-research.mjs';
+import {knowledgeResearchEnabled,knowledgeResearchDefinition,knowledgeResearchCall,evidenceDefinition,isKnowledgeEvidence,knowledgeEvidence} from './knowledge-research.mjs';
 import {ENGINE} from '../src/index.js';
 export const PRODUCT_NAME='corplay';
 export const PRODUCT_VERSION='3.0.0';
@@ -28,7 +28,7 @@ function typedBirthInput(tool) {
   },
  };
 }
-export function toolDefinitions(){const tools=legacyDefinitions().map(typedBirthInput).map(t=>({...t,name:t.name.replace(/^wenzhen_/,'corplay_'),...(/_(analyze|report)$/.test(t.name)?{outputSchema:readingOutput,description:'中文分析短摘要；delivery.view=sections|claims|timeline|audit|reasoning|evidence_pack 分页。research 需显式 analysis_mode=research；逐页读取到 complete=true。',inputSchema:{...t.inputSchema,properties:{...t.inputSchema.properties,question:{type:'string',maxLength:500},analysis_mode:{enum:['strict','research'],default:'strict'},delivery:{type:'object',additionalProperties:false,properties:{view:{enum:['summary','sections','claims','timeline','audit','reasoning','research','knowledge','evidence_pack','legacy'],default:'summary'},section:{type:'string'},page_size:{type:'integer',minimum:1,maximum:3},cursor:{type:'string',maxLength:700}}}}}}:{})}));if(ziweiResearchAvailable())tools.push(ziweiResearchDefinition(),compareResearchDefinition(tools.find(tool=>tool.name==='corplay_paipan').inputSchema));if(divinationResearchEnabled)tools.push(divinationResearchDefinition());if(knowledgeResearchEnabled)tools.push(knowledgeResearchDefinition());return tools;}
+export function toolDefinitions(){const tools=legacyDefinitions().map(typedBirthInput).map(t=>({...t,name:t.name.replace(/^wenzhen_/,'corplay_'),...(/_(analyze|report)$/.test(t.name)?{outputSchema:readingOutput,description:'中文分析短摘要；delivery.view=sections|claims|timeline|audit|reasoning|evidence_pack 分页。research 需显式 analysis_mode=research；逐页读取到 complete=true。',inputSchema:{...t.inputSchema,properties:{...t.inputSchema.properties,question:{type:'string',maxLength:500},analysis_mode:{enum:['strict','research'],default:'strict'},delivery:{type:'object',additionalProperties:false,properties:{view:{enum:['summary','sections','claims','timeline','audit','reasoning','research','knowledge','evidence_pack','legacy'],default:'summary'},section:{type:'string'},page_size:{type:'integer',minimum:1,maximum:3},cursor:{type:'string',maxLength:700}}}}}}:{})}));const evidenceIndex=tools.findIndex(tool=>tool.name==='corplay_evidence');tools[evidenceIndex]=evidenceDefinition(tools[evidenceIndex]);if(ziweiResearchAvailable())tools.push(ziweiResearchDefinition(),compareResearchDefinition(tools.find(tool=>tool.name==='corplay_paipan').inputSchema));if(divinationResearchEnabled)tools.push(divinationResearchDefinition());if(knowledgeResearchEnabled)tools.push(knowledgeResearchDefinition());return tools;}
 export function callTool(name,args){
  if(name==='corplay_knowledge'&&knowledgeResearchEnabled)return knowledgeResearchCall(args);
  if(name==='corplay_divination'&&divinationResearchEnabled)return divinationResearchCall(args);
@@ -38,6 +38,7 @@ export function callTool(name,args){
  const suffix=typeof name==='string'&&name.startsWith('corplay_')?name.slice(8):'';
  if(!commands.includes(suffix))return legacyCall('__unsupported_corplay_tool__',args);
  if(['analyze','report'].includes(suffix))return readingCall(suffix,args);
+ if(suffix==='evidence'&&isKnowledgeEvidence(args))return knowledgeEvidence(args);
  const result=legacyCall('wenzhen_'+suffix,args);
  // Product heading only; facts, provenance, schema IDs and computational fingerprint stay frozen.
  return suffix==='report'?{...result,markdown:result.markdown.replace(/^# Wenzhen /,'# corplay ')}:result;
