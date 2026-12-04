@@ -2,10 +2,10 @@
 
 ## 1. 总体概览
 
-- 更新日期：2026-12-04（UTC+08）
+- 更新时间：2026-12-04 14:04:21 +0800
 - 分支：`feat/corplay-final-delivery`
-- 最新实测提交 SHA：`5fe6d24978d94330cce0e8a1e060792dd2ccf944`。汇报回填进入同一阶段提交，发布提交 SHA 以 Git 历史为准。
-- Phase 1 **DONE** · Phase 2 **DONE** · Phase 3 **DONE** · Phase 4 **SKIPPED**（待开始）
+- 最新实测提交 SHA：`6f351476e90845440b6e20391f78e0d16caca2ac`。汇报回填进入同一阶段提交，发布提交 SHA 以 Git 历史为准。
+- Phase 1 **DONE** · Phase 2 **DONE** · Phase 3 **DONE** · Phase 4 **DONE**
 
 ## 2. 分阶段改动明细
 
@@ -32,7 +32,10 @@
 
 ### Phase 4 · JSDoc 与目录评估
 
-待执行。
+- 修改 `src/index.js`、`gateway/product.mjs`、`tools/corplay-rename.test.mjs`、`tools/corplay-coexist.test.mjs`、`.handoff/LATEST.md` 及本汇报。
+- `Chart` 明确描述四柱派生项的可省略性、非核心结果的 null 或空容器约定、`meta.warnings` 与出处台账。工具层记录排盘、解读、证据与研究入口的参数和返回类型。
+- 保留现有 `gateway/` 路径。类型改动限于注释，现行字节指纹计算自然更新为 `a048c26e2152538590cf1cee38672a4718aeb9c6b5518213aa05eeebb2854cbb`。两处固定指纹断言更新到该值，计算代码与指纹算法无改动。
+- 审查入口：`src/index.js:cast`、`gateway/product.mjs:callTool`、`toolDefinitions`。
 
 ## 3. 实测验证记录
 
@@ -50,12 +53,20 @@
 | 3 | `ruby -ryaml -e '…'`（读取 CI 配置并断言两个事件均含开发分支） | 0 | push 和 pull_request 两项通过 |
 | 3 | `bash tools/test-local.sh`（干净候选，Node 22.23.5） | 0 | 工程 7/7，固定验收 12/12，显式 TAP 批次 62 通过、0 失败、0 跳过，其余脚本均退出 0 |
 
+| 4 | `node --check src/index.js` 与 `node --check gateway/product.mjs` | 0 | 2 项语法检查通过 |
+| 4 | `node --test gateway/paipan.test.mjs gateway/mcp-stdio.test.mjs tools/corplay-rename.test.mjs tools/corplay-coexist.test.mjs` | 0 | 3 个测试文件执行通过，1 个旧版共存文件自行报告 SKIP，0 失败 |
+| 4 | 临时目录 `npm install --prefix <temp> --no-audit --no-fund --ignore-scripts typescript@5.9.3`，通过 `node -e` 运行严格 TypeScript 调用方探针 | 0 | 正常调用与 5 处预期类型错误均核对通过，探针未纳入仓库 |
+| 4 | `bash tools/test-local.sh`（干净候选，Node 22.23.5） | 0 | 工程 7/7，固定验收 12/12，显式 TAP 批次 62 通过、0 失败、0 跳过，其余脚本退出 0 |
+
+Phase 4 初次专项运行另包含 `gateway/fingerprint-isolation.test.mjs`，TAP 退出 1，3 通过、1 失败。该测试以 `E_CLOUD_ONLY_TEST` 拒绝在非 Actions 环境运行，文件隔离变异断言仍待在 GitHub runner 执行。源码指纹断言已在本机 CLI、MCP 和全量回归中验证。
+
 Phase 2 首轮专项测试未提供 TLS 试验凭据，15 通过、1 失败、0 跳过。生成回环测试专用自签证书后重跑收到上述结果。
 
 首次工作树诊断的打包测试拒绝为存在未提交修改的源码生成带提交标识的包。保留此保护，并在干净候选上完成重跑。
 
 ## 4. 未解决项与待重点审查清单
 
+- 旧版共存测试在脱敏历史中找不到冻结旧提交，保留脚本自报 SKIP。目录拆分为可选项，本次保留原布局，Docker 构建未执行。
 - GitHub API 回读确认 `origin` 的 Actions 当前禁用。活跃分支已纳入触发配置，远端工作流执行未验证。
 - 索引中只有元数据的条目返回 `body_unavailable`。正文覆盖随本地已提供并允许使用的来源而定。
 - 传统解读适用性与引文专业复核、实际注册客户端验收均未执行。额度状态为 `QUOTA_UNKNOWN`。

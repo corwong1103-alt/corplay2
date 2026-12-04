@@ -37,7 +37,7 @@ try{
  assert.deepEqual(snapshot(oldPrefix),before.runtime);assert.deepEqual(snapshot(mockHome),before.config);
  const version=ok(run(path.join(fresh.target,'bin/corplay.mjs'),['--version']));
  assert.equal(version.name,'corplay');assert.equal(version.product_version,'3.0.0');assert.equal(version.engine_version,'1.3.6');
- assert.equal(version.engine_fingerprint,'5ed213f42a97bdb41b09b90403ad4c6fcf43c9d96566f04ea567266e9a744b1d');
+ assert.equal(version.engine_fingerprint,'a048c26e2152538590cf1cee38672a4718aeb9c6b5518213aa05eeebb2854cbb');
  assert.equal(readFileSync(path.join(fresh.target,'SKILL.md'),'utf8').includes('name: corplay'),true);
  assert.equal(existsSync(path.join(fresh.target,'bin/wenzhen.mjs')),false);
  ok(run(path.join(fresh.target,'uninstall.mjs'),['--prefix',newPrefix],fresh.target));

@@ -175,6 +175,93 @@ function dataSelfCheck() {
 }
 
 /**
+ * @typedef {{pos:'year'|'month'|'day'|'hour', gz:string, gan:string, zhi:string}} CorePillar
+ */
+
+/**
+ * @typedef {CorePillar & {
+ *   ss?: string, cg?: string[], cgss?: string[], changSheng?: string,
+ *   ziZuo?: string, nayin?: string, kongWang: string, shensha: string[]
+ * }} ChartPillar
+ * 派生计算失败时省略可选字段。旬空和神煞各自回落为空字符串或空数组。
+ */
+
+/**
+ * @typedef {object} ChartMeta
+ * @property {string} engine
+ * @property {string} name
+ * @property {string} version
+ * @property {ReturnType<typeof dataInfo>} data
+ * @property {ReturnType<typeof normalize>['jieqiSource']} jieqiSource
+ * @property {ReturnType<typeof normalize>['rysl']} rysl
+ * @property {number} refYear
+ * @property {unknown} caseId 可选来案标识，缺省为 null。
+ * @property {string[]} caveats 支持范围与输入口径。
+ * @property {string[]} warnings 非核心步骤的降级诊断；没有降级时为空数组。
+ */
+
+/**
+ * @typedef {{gz: string, nayin: string}} ExtraPillar
+ */
+
+/**
+ * @typedef {object} ChartExtras
+ * @property {ExtraPillar|null} taiyuan
+ * @property {ExtraPillar|null} taixi
+ * @property {ExtraPillar|null} minggong
+ * @property {ExtraPillar|null} shenggong
+ * @property {null} minggua
+ * @property {null} chengGu
+ * @property {ReturnType<typeof buildExtras>['rysl']|null} rysl
+ * @property {string} jieqiText
+ * @property {ReturnType<typeof buildExtras>['term']} [term]
+ * @property {ReturnType<typeof buildExtras>['status']} [status]
+ */
+
+/**
+ * @typedef {object} ChartResolved
+ * @property {ReturnType<typeof normalize>['civil']} civil
+ * @property {ReturnType<typeof toTrueSolar>['trueSolar']} trueSolar 失败时回落到 civil。
+ * @property {number} offsetSec
+ * @property {ReturnType<typeof toTrueSolar>['steps']} steps
+ * @property {ReturnType<typeof solarToLunar>|null} lunar
+ * @property {ReturnType<typeof buildPillars>['jieqi']} jieqi
+ * @property {ReturnType<typeof buildPillars>['dayBoundary']} dayBoundary
+ * @property {string[]} notes
+ */
+
+/**
+ * @typedef {Partial<ReturnType<typeof interpret>> & {
+ *   strength: ReturnType<typeof judgeStrength>|null,
+ *   fortune?: ReturnType<typeof fortuneList>|null,
+ *   liuyue?: ReturnType<typeof liuyueList>|null,
+ *   analysis?: ReturnType<typeof analyze>|null,
+ *   life?: ReturnType<typeof lifeReading>|null,
+ *   brief?: ReturnType<typeof retrieveAll>|null,
+ *   book?: null
+ * }} ChartReading
+ * 扩展解读可能为空。整体解释失败时仍返回解读容器与警告，未运行的扩展字段可省略。
+ */
+
+/**
+ * @typedef {object} Chart
+ * @property {ChartMeta} meta
+ * @property {Pick<ReturnType<typeof normalize>, 'sex'|'lng'|'tzOffsetMin'|'truesolar'|'lateZi'|'jieqiSource'|'rysl'|'xiaoyunMode'> & {
+ *   mode: string, caliber: string|null, solar: ChartResolved['civil']|null,
+ *   lunar: object|null, pillars: object|string[]|null, refYear: number
+ * }} input
+ * @property {ChartResolved} resolved
+ * @property {ChartPillar[]} pillars
+ * @property {Omit<ReturnType<typeof buildYun>, 'prov'>|null} yun 运程计算失败时为空。
+ * @property {ChartExtras} extras 附加盘计算失败时保留容器，具体字段为空。
+ * @property {ReturnType<typeof derive>|null} derive
+ * @property {Pick<ReturnType<typeof computeShensha>, 'byPillar'|'byDayun'|'byLiunian'|'detail'>|null} shensha
+ * @property {ReturnType<typeof computeRelations>} relations 失败时返回空关系列表。
+ * @property {Record<string, object|object[]|null>} prov 出处台账，按步骤记录可用证据。
+ * @property {ChartReading} reading
+ */
+
+/**
  * 排盘 + 解读：编排全链路，组装 chart。
  *
  * chart 形状（契约 §3.18 + 渲染层约定的补充字段）：
@@ -184,7 +271,7 @@ function dataSelfCheck() {
  *   · prov 是出处台账（D10），供 --explain 逐条打印
  *
  * @param {object} input ChartInput（契约 §2）
- * @returns {object} chart
+ * @returns {Chart}
  */
 export function cast(input) {
   if (!input || typeof input !== 'object') throw new Error('E_INVALID_INPUT: cast 需要 ChartInput 对象');

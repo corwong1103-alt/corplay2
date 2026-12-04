@@ -18,7 +18,7 @@ for(const cmd of ['paipan','analyze','evidence','report']){
  assert.deepEqual(callTool('wenzhen_'+cmd,args),legacy('wenzhen_'+cmd,args));
 }
 const chart=callTool('corplay_paipan',base);
-assert.equal(chart.engine.fingerprint,'5ed213f42a97bdb41b09b90403ad4c6fcf43c9d96566f04ea567266e9a744b1d');
+assert.equal(chart.engine.fingerprint,'a048c26e2152538590cf1cee38672a4718aeb9c6b5518213aa05eeebb2854cbb');
 assert.equal(createHash('sha256').update(JSON.stringify(chart.facts)).digest('hex'),'39791d12d23c738ee95fb09242c17e15017061195e0a6ea4ba9b2d63f47a747c');
 assert.throws(()=>callTool('corplay_unknown',{}),e=>e.code==='E_NOT_SUPPORTED');
 assert.throws(()=>callTool('corplay_paipan',{...base,time_precision:'unknown'}));

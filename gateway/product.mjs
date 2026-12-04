@@ -13,6 +13,87 @@ export const ENGINE_VERSION=ENGINE.version;
 export const MCP_ADAPTER_VERSION='3.0.0';
 export const CLI_ADAPTER_VERSION='3.0.0';
 const commands=['paipan','analyze','evidence','report'];
+
+/**
+ * @typedef {object} BirthRequestFields
+ * @property {'wenzhen.paipan.v1'} api_version
+ * @property {string} birth_datetime 固定东八区墙钟，格式 YYYY-MM-DDTHH:mm:ss。
+ * @property {'minute'|'second'} time_precision
+ * @property {'male'|'female'} sex
+ * @property {480} timezone_offset_minutes
+ * @property {number} longitude
+ * @property {'on'|'off'} true_solar_time
+ * @property {'on'|'off'} late_zi
+ * @property {'lunar-js'|'wz'} jieqi_source
+ * @property {number} ref_year
+ * @property {'zipingzhenquan'|'sanmingtonghui'|'yuanhaiziping'|'shenfengtongkao'|'xingpinghuihai'|'wanyuwu'} [rysl]
+ * @property {'渊海子平'|'五行大义'|'朱鹊桥'|'子平真诠'|'梁湘润'|'all'|'李顺祥'|'沈氏子平真诠'} [analysis_school]
+ */
+
+/**
+ * @typedef {BirthRequestFields & (
+ *   {calendar:'solar',lunar_is_leap?:never} |
+ *   {calendar:'lunar',lunar_is_leap:boolean}
+ * )} PaipanRequest
+ */
+
+/**
+ * @typedef {object} ReadingDelivery
+ * @property {'summary'|'sections'|'claims'|'timeline'|'audit'|'reasoning'|'research'|'knowledge'|'evidence_pack'|'legacy'} [view]
+ * @property {string} [section]
+ * @property {1|2|3} [page_size]
+ * @property {string} [cursor] 前一页返回的原始游标。
+ */
+
+/**
+ * @typedef {PaipanRequest & {
+ *   delivery?:ReadingDelivery, analysis_mode?:'strict'|'research', question?:string
+ * }} ReadingRequest
+ */
+
+/**
+ * @typedef {object} KnowledgeFilters
+ * @property {string} [system]
+ * @property {string} [school]
+ * @property {string} [source_id]
+ * @property {string} [review_status]
+ * @property {string} [collection]
+ * @property {string} [domain]
+ * @property {string} [license]
+ * @property {string} [index_version]
+ * @property {number} [limit]
+ * @property {number} [offset]
+ */
+
+/**
+ * @typedef {{rule_ids:string[]} | {corpus_ids:string[]} |
+ *   ({body_id:string} & Pick<KnowledgeFilters,'collection'|'index_version'>) |
+ *   (({term:string}|{topic:string}|{question:string}) & KnowledgeFilters)} EvidenceRequest
+ */
+
+/**
+ * @typedef {object} LegacyEvidenceResult
+ * @property {'wenzhen.evidence.v1'} api_version
+ * @property {'ok'|'partial'} status
+ * @property {string} knowledge_commit
+ * @property {object[]} evidence
+ * @property {object[]} navigation
+ * @property {string[]} limitations
+ */
+
+/** @typedef {ReturnType<typeof import('./paipan.mjs').paipan>} PaipanResult */
+/** @typedef {ReturnType<typeof readingCall>} ReadingResult */
+/** @typedef {LegacyEvidenceResult | ReturnType<typeof knowledgeEvidence>} EvidenceResult */
+
+/**
+ * @typedef {object} ToolDefinition
+ * @property {string} name
+ * @property {string} description
+ * @property {Record<string, unknown>} inputSchema
+ * @property {Record<string, unknown>} [outputSchema]
+ * @property {Record<string, boolean>} [annotations]
+ */
+
 function typedBirthInput(tool) {
  const properties = tool.inputSchema.properties;
  const offset = properties.timezone_offset_minutes;
@@ -28,7 +109,61 @@ function typedBirthInput(tool) {
   },
  };
 }
+/** @returns {ToolDefinition[]} */
 export function toolDefinitions(){const tools=legacyDefinitions().map(typedBirthInput).map(t=>({...t,name:t.name.replace(/^wenzhen_/,'corplay_'),...(/_(analyze|report)$/.test(t.name)?{outputSchema:readingOutput,description:'中文分析短摘要；delivery.view=sections|claims|timeline|audit|reasoning|evidence_pack 分页。research 需显式 analysis_mode=research；逐页读取到 complete=true。',inputSchema:{...t.inputSchema,properties:{...t.inputSchema.properties,question:{type:'string',maxLength:500},analysis_mode:{enum:['strict','research'],default:'strict'},delivery:{type:'object',additionalProperties:false,properties:{view:{enum:['summary','sections','claims','timeline','audit','reasoning','research','knowledge','evidence_pack','legacy'],default:'summary'},section:{type:'string'},page_size:{type:'integer',minimum:1,maximum:3},cursor:{type:'string',maxLength:700}}}}}}:{})}));const evidenceIndex=tools.findIndex(tool=>tool.name==='corplay_evidence');tools[evidenceIndex]=evidenceDefinition(tools[evidenceIndex]);if(ziweiResearchAvailable())tools.push(ziweiResearchDefinition(),compareResearchDefinition(tools.find(tool=>tool.name==='corplay_paipan').inputSchema));if(divinationResearchEnabled)tools.push(divinationResearchDefinition());if(knowledgeResearchEnabled)tools.push(knowledgeResearchDefinition());return tools;}
+/**
+ * @overload
+ * @param {'corplay_paipan'} name
+ * @param {PaipanRequest} args
+ * @returns {PaipanResult}
+ */
+/**
+ * @overload
+ * @param {'corplay_analyze'|'corplay_report'} name
+ * @param {ReadingRequest} args
+ * @returns {ReadingResult}
+ */
+/**
+ * @overload
+ * @param {'corplay_evidence'} name
+ * @param {EvidenceRequest} args
+ * @returns {EvidenceResult}
+ */
+/**
+ * @overload
+ * @param {'corplay_knowledge'} name
+ * @param {KnowledgeFilters & {term?:string,topic?:string,question?:string,pillars?:string[]}} args
+ * @returns {ReturnType<typeof knowledgeResearchCall>}
+ */
+/**
+ * @overload
+ * @param {'corplay_divination'} name
+ * @param {Parameters<typeof divinationResearchCall>[0]} args
+ * @returns {ReturnType<typeof divinationResearchCall>}
+ */
+/**
+ * @overload
+ * @param {'corplay_ziwei'} name
+ * @param {Parameters<typeof ziweiResearchCall>[0]} args
+ * @returns {ReturnType<typeof ziweiResearchCall>}
+ */
+/**
+ * @overload
+ * @param {'corplay_compare'} name
+ * @param {Parameters<typeof compareResearchCall>[0]} args
+ * @returns {ReturnType<typeof compareResearchCall>}
+ */
+/**
+ * @overload
+ * @param {`wenzhen_${'paipan'|'analyze'|'report'|'evidence'}`} name
+ * @param {PaipanRequest|EvidenceRequest} args
+ * @returns {ReturnType<typeof legacyCall>}
+ */
+/**
+ * @param {string} name
+ * @param {object} args
+ * @returns {object}
+ */
 export function callTool(name,args){
  if(name==='corplay_knowledge'&&knowledgeResearchEnabled)return knowledgeResearchCall(args);
  if(name==='corplay_divination'&&divinationResearchEnabled)return divinationResearchCall(args);
@@ -61,6 +196,7 @@ const systemCatalog = [
  ['feng-shui','堪舆',null,'待形势与理气的可验输入'],
 ];
 
+/** @param {ToolDefinition[]} [definitions] */
 export function productCapabilities(definitions = toolDefinitions()) {
  const enabled = new Set(definitions.map(definition=>definition.name));
  return {
